@@ -135,8 +135,11 @@ export function SelectField({
           aria-invalid={!!error}
           aria-describedby={describedBy}
           className={cn(controlBase, error && 'border-error')}
-          defaultValue=""
           {...props}
+          // Uncontrolled selects start on the placeholder. A caller passing
+          // defaultValue={undefined} must not undo that, or the browser preselects the
+          // first real option and the lead arrives tagged with a value nobody chose.
+          {...(props.value === undefined ? { defaultValue: props.defaultValue ?? '' } : {})}
         >
           {placeholder ? (
             <option value="" disabled>

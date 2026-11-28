@@ -181,3 +181,34 @@ Live on the stable production URL: **https://centrifuge-nu.vercel.app** (auto-up
 
 ### Open TODO(verify) for the client (in content `todos` arrays)
 Brand model designations (most brands), two brand spellings (Contrubex, Veronesi), per-facility capability lists, case-study outcomes/timelines, cost/turnaround figures (kept as ranges), pharma/food/dairy certification claims, legal review, public email, social sameAs URLs, location geo coordinates.
+
+---
+
+## Repair service pages — copy and hero (2026-11-28)
+
+Pages: `/services/centrifuge-repair/`, `/services/basket-centrifuge-repair/`,
+`/services/disc-stack-centrifuge-repair/`, `/services/pusher-peeler-centrifuge-repair/`.
+
+**Done** — new `ServiceHero` (CTAs above the fold on all non-emergency service pages),
+long-form sections in `src/content/service-pages.ts`, rewritten CMS copy in
+`scripts/seed-services.ts` + `content-migration/services.json`, six shop photos from the
+client Dropbox, lead-form select fix, de-duplicated FAQPage/BreadcrumbList JSON-LD.
+
+**Verified locally (JSON fallback, no database):** one H1 per page; title ≤60 and
+description ≤155 characters; answer boxes 45–49 words; Service + FAQPage + BreadcrumbList
+JSON-LD each emitted once; every image has alt text; no horizontal overflow at 390 px or
+1440 px; hero CTA inside the first screen on both; typecheck, 68 unit tests, and the
+17-pair contrast check pass.
+
+**Not verified:** Lighthouse (not run locally); the pages against the production database.
+
+**Open for the client**
+- Reseed the four `services` docs in production so the rewritten H1s, answer boxes,
+  capabilities, FAQs, and meta go live (`tsx scripts/seed-services.ts <slug> …`). This
+  overwrites any `/admin` edits to those four docs.
+- `TODO(verify)`: typical repair turnaround ranges by machine class.
+- Confirm the basket before photo (two employees visible) is cleared for the site.
+
+**Deferred to BACKLOG.md:** long-form sections into Payload fields; same treatment for the
+decanter page; duplicate BreadcrumbList on other templates; photos into Payload media.
+

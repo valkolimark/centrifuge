@@ -2,37 +2,49 @@
   {
     "title": "Centrifuge Repair",
     "slug": "centrifuge-repair",
-    "h1": "Centrifuge Repair",
+    "h1": "Industrial Centrifuge Repair for Every Brand and Machine Type",
     "formType": "request_quote",
     "emergencyVariant": false,
     "answerBoxQuestion": "Who repairs industrial centrifuges?",
-    "answerBox": "Centrifuge World repairs and rebuilds industrial centrifuges of every major type and brand. Since 1939, from three US facilities, we handle decanter, basket, disc-stack, pusher, and peeler machines with in-shop repair, field service, balancing, and parts fabrication, backed by a 24/7 emergency line.",
-    "intro": "Whatever the machine and whatever the failure, our shop restores it to reliable service. We diagnose the real cause of a problem, then repair or rebuild to OEM specification and test-run before it ships back.",
-    "capabilitiesHeading": "What we do",
+    "answerBox": "Centrifuge World repairs industrial centrifuges of every brand and type. Since 1939, from three US facilities, we have repaired and rebuilt decanter, basket, disc stack, pusher, and peeler machines for plants in every industry, with in-house machining, dynamic balancing, test runs, nationwide field service, and a 24/7 emergency line.",
+    "intro": "One independent shop for every centrifuge in your plant. We find the root cause, repair or rebuild the machine to OEM specification, balance it, test-run it, and return it ready to install.",
+    "capabilitiesHeading": "What we repair",
     "capabilities": [
       {
-        "item": "All major centrifuge types",
-        "detail": "Decanter, basket, disc-stack, pusher, and peeler centrifuges."
+        "item": "Decanter centrifuges",
+        "detail": "Bowls, scroll conveyors, feed zones, gearboxes, and main bearings."
       },
       {
-        "item": "45+ OEM brands",
-        "detail": "We hold experience across the brands you run — not a single manufacturer."
+        "item": "Basket centrifuges",
+        "detail": "Baskets, spindles, bearing housings, plows, brakes, and drives."
+      },
+      {
+        "item": "Disc stack separators",
+        "detail": "Bowls, disc stacks, closing mechanisms, spindles, and gear or belt drives."
+      },
+      {
+        "item": "Pusher and peeler centrifuges",
+        "detail": "Pusher mechanisms, hydraulics, screens, peeler knives, and controls."
+      },
+      {
+        "item": "Gearboxes and drives",
+        "detail": "Planetary and cyclo gearboxes, back-drives, clutches, couplings, and motors."
+      },
+      {
+        "item": "Rotating assemblies",
+        "detail": "Bowls, scrolls, and baskets dynamically balanced on hard-bearing machines."
+      },
+      {
+        "item": "Wear surfaces",
+        "detail": "Hard-surfacing and carbide tiles on scroll flights, feed zones, and discharge ports."
+      },
+      {
+        "item": "Obsolete and backordered parts",
+        "detail": "Reverse-engineered and machined in our own shops when originals are unavailable."
       },
       {
         "item": "Root-cause diagnosis",
-        "detail": "Inspection-first so you fix the problem, not just the symptom."
-      },
-      {
-        "item": "In-house machining & fabrication",
-        "detail": "Parts are made and refit in our own shops when originals are unavailable."
-      },
-      {
-        "item": "Balancing & test-run",
-        "detail": "Every rotating assembly is balanced and verified before return."
-      },
-      {
-        "item": "24/7 emergency response",
-        "detail": "On-call technicians and expedited turnaround when you are down."
+        "detail": "Teardown inspection and failure analysis, so the repair fixes the cause and not only the symptom."
       }
     ],
     "processHeading": "How it works",
@@ -65,15 +77,35 @@
     "faqs": [
       {
         "question": "What types of centrifuges do you repair?",
-        "answer": "Decanter, basket (peeler and manual), disc-stack separators, and pusher and peeler centrifuges, across 45+ OEM brands."
+        "answer": "All of the common industrial types: decanter (solid bowl and screen bowl), basket, disc stack separators, pusher, and peeler centrifuges, along with the gearboxes and drives that run them."
       },
       {
-        "question": "Do you work on brands other than the original manufacturer?",
-        "answer": "Yes. We are an independent repair and rebuild specialist and service equipment from many manufacturers."
+        "question": "Do you repair all brands of centrifuges?",
+        "answer": "Yes. Centrifuge World is an independent repair specialist, not tied to one manufacturer. We service 45+ OEM brands, including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg, and we repair makes and models beyond that list."
       },
       {
-        "question": "Can you help if my machine is down right now?",
-        "answer": "Yes — our 24/7 emergency line reaches technicians who mobilize field service and expedite shop work."
+        "question": "Which industries do you serve?",
+        "answer": "Every industry that runs a centrifuge. That includes rendering, wastewater treatment, chemical, food and beverage, dairy, oil and gas, pharmaceutical, and mining and manufacturing, along with ethanol, pulp and paper, recycling, and power generation."
+      },
+      {
+        "question": "How much does centrifuge repair cost?",
+        "answer": "It depends on the machine type, its size, and what the inspection finds. We quote after inspection so the price reflects the actual work. A repair or rebuild typically costs a fraction of a new machine."
+      },
+      {
+        "question": "How long does a centrifuge repair take?",
+        "answer": "Turnaround depends on the size of the machine, the damage found, and parts. You get a schedule with the quote, and emergency jobs are expedited. TODO(verify: typical turnaround ranges by machine class with client before publishing numbers)."
+      },
+      {
+        "question": "Can you repair a centrifuge the manufacturer no longer supports?",
+        "answer": "Yes. When parts are obsolete or backordered, we reverse-engineer the component and machine it in-house, so an older machine can stay in service."
+      },
+      {
+        "question": "Do you repair on-site or in your shop?",
+        "answer": "Both. Most repairs come to one of our three facilities, where we can machine, balance, and test-run. Field technicians handle on-site inspection, vibration analysis, repair, and startup when the machine cannot leave the plant."
+      },
+      {
+        "question": "My centrifuge is down right now. Can you help?",
+        "answer": "Yes. Call the 24/7 emergency line. It reaches technicians who can mobilize field service and move your machine to the front of the shop schedule."
       }
     ],
     "relatedServices": [
@@ -82,11 +114,19 @@
         "href": "/services/centrifuge-rebuilds/"
       },
       {
-        "label": "Decanter Repair",
+        "label": "Decanter Centrifuge Repair",
         "href": "/services/decanter-centrifuge-repair/"
       },
       {
-        "label": "Inspections",
+        "label": "Emergency Centrifuge Service",
+        "href": "/services/emergency-centrifuge-service/"
+      },
+      {
+        "label": "Field Service",
+        "href": "/services/field-service/"
+      },
+      {
+        "label": "Centrifuge Inspections",
         "href": "/services/centrifuge-inspections/"
       }
     ],
@@ -102,6 +142,18 @@
       {
         "label": "GEA Westfalia",
         "href": "/brands/westfalia/"
+      },
+      {
+        "label": "Andritz",
+        "href": "/brands/andritz/"
+      },
+      {
+        "label": "Bird",
+        "href": "/brands/bird/"
+      },
+      {
+        "label": "Flottweg",
+        "href": "/brands/flottweg/"
       }
     ],
     "relatedIndustries": [
@@ -112,11 +164,35 @@
       {
         "label": "Wastewater Treatment",
         "href": "/industries/wastewater-treatment/"
+      },
+      {
+        "label": "Chemical",
+        "href": "/industries/chemical/"
+      },
+      {
+        "label": "Food & Beverage",
+        "href": "/industries/food-beverage/"
+      },
+      {
+        "label": "Dairy",
+        "href": "/industries/dairy/"
+      },
+      {
+        "label": "Oil & Gas",
+        "href": "/industries/oil-gas/"
+      },
+      {
+        "label": "Pharmaceutical",
+        "href": "/industries/pharmaceutical/"
+      },
+      {
+        "label": "Mining & Manufacturing",
+        "href": "/industries/mining-manufacturing/"
       }
     ],
     "seo": {
-      "title": "Centrifuge Repair | Centrifuge World",
-      "description": "Independent industrial centrifuge repair for decanter, basket, disc-stack, pusher, and peeler machines across 45+ OEM brands. Inspection-first, balanced"
+      "title": "Industrial Centrifuge Repair | All Brands | Centrifuge World",
+      "description": "Industrial centrifuge repair for every brand and type: decanter, basket, disc stack, pusher, and peeler. Machined, balanced, and test-run. 24/7 emergency."
     }
   },
   {
@@ -358,33 +434,49 @@
   {
     "title": "Basket Centrifuge Repair",
     "slug": "basket-centrifuge-repair",
-    "h1": "Basket Centrifuge Repair",
+    "h1": "Basket Centrifuge Repair and Rebuilds for Every Brand",
     "formType": "request_quote",
     "emergencyVariant": false,
     "answerBoxQuestion": "Do you repair basket centrifuges?",
-    "answerBox": "Yes. Centrifuge World repairs and rebuilds basket centrifuges, including peeler and manual-discharge machines. We service baskets, spindles, bearings, plows, and drives, then balance and test-run the assembly so your batch machine returns to dependable, vibration-free operation.",
-    "intro": "Basket machines depend on a true, balanced basket and a sound spindle. We restore the wear path and rotating assembly and verify the result before it ships.",
-    "capabilitiesHeading": "What we do",
+    "answerBox": "Yes. Centrifuge World repairs and rebuilds basket centrifuges of every brand: top-discharge, bottom-discharge, and peeler machines with perforate or imperforate baskets. We restore baskets, spindles, bearings, plows, brakes, and drives, then dynamically balance and test-run the machine so it returns to smooth, safe batch operation.",
+    "intro": "A basket centrifuge is only as good as its basket, its spindle, and its balance. We restore all three on any make and prove the result on a test run before the machine goes back to your plant.",
+    "capabilitiesHeading": "What we repair on a basket centrifuge",
     "capabilities": [
       {
-        "item": "Basket repair & replacement",
-        "detail": "Restore or replace baskets and liners."
+        "item": "Basket inspection and repair",
+        "detail": "Baskets checked for cracks, corrosion, and distortion, then repaired where that is sound or replaced where it is not."
       },
       {
-        "item": "Spindle & bearing service",
-        "detail": "Rebuild spindles and replace bearings."
+        "item": "Spindle and bearing housing",
+        "detail": "Spindles checked for runout and wear, bearing seats restored, and new bearings and seals fitted."
       },
       {
-        "item": "Plow / peeler mechanism",
-        "detail": "Service discharge plows and peeler assemblies."
+        "item": "Plow and unloader",
+        "detail": "Plow blades, shafts, pivots, actuators, and stops rebuilt and set to clear the cake without touching the filter media."
       },
       {
-        "item": "Drive & control repair",
-        "detail": "Restore drives and discharge controls."
+        "item": "Suspension and isolation",
+        "detail": "Links, buffers, and isolators renewed so the machine rides out normal load imbalance."
       },
       {
-        "item": "Balance & test-run",
-        "detail": "Balanced and verified before return."
+        "item": "Drive and brake",
+        "detail": "Belt, hydraulic, and direct drives, clutches and couplings, and brakes restored."
+      },
+      {
+        "item": "Housing and process connections",
+        "detail": "Curbs, covers, feed and wash pipes, and discharge chutes repaired or refabricated."
+      },
+      {
+        "item": "Screens and liners",
+        "detail": "Backing screens and liners replaced and perforations cleared."
+      },
+      {
+        "item": "Dynamic balancing",
+        "detail": "Every repaired basket balanced on a hard-bearing machine."
+      },
+      {
+        "item": "Test run",
+        "detail": "The assembled machine run and its vibration verified before it ships."
       }
     ],
     "processHeading": "How it works",
@@ -416,21 +508,41 @@
     ],
     "faqs": [
       {
-        "question": "Do you handle both peeler and manual basket machines?",
-        "answer": "Yes — peeler (automatic-discharge) and manual-discharge basket centrifuges."
+        "question": "Do you repair both manual and automatic basket centrifuges?",
+        "answer": "Yes. We repair top-discharge machines that are unloaded by hand, bottom-discharge machines with a plow, and peeler centrifuges that discharge with a knife while turning."
       },
       {
-        "question": "Can a worn basket be repaired?",
-        "answer": "Often yes; when wear or damage is beyond repair we replace the basket and restore the surrounding assembly."
+        "question": "Which basket centrifuge brands do you repair?",
+        "answer": "Every make. Tolhurst, Western States, Broadbent, Heinkel, Rousselet Robatel, Ametek, Ketema, and Sharples are among the basket machines we see most, and we service makes beyond that list."
       },
       {
-        "question": "Why is my basket machine vibrating?",
-        "answer": "Common causes include basket imbalance, spindle or bearing wear, or uneven cake buildup — inspection pinpoints which."
+        "question": "Can a cracked or corroded basket be repaired?",
+        "answer": "Sometimes. It depends on the material, where the damage is, and how far it has gone. A basket is a safety-critical part, so we inspect it first and recommend replacement when a repair would not be sound."
+      },
+      {
+        "question": "Why is my basket centrifuge vibrating?",
+        "answer": "The usual causes are an uneven cake from poor feed distribution or blinded filter media, a basket out of balance from corrosion or buildup, a bent spindle, worn bearings, or worn suspension parts. Inspection shows which one it is."
+      },
+      {
+        "question": "Do you rebalance the basket after a repair?",
+        "answer": "Always. Any weld, patch, or change in material shifts the balance, so every basket we work on is dynamically balanced and the machine is test-run before it ships."
+      },
+      {
+        "question": "Can you make parts for an obsolete basket centrifuge?",
+        "answer": "Yes. We reverse-engineer and machine spindles, housings, plow parts, and other components in-house, and we replace baskets when the original can no longer be repaired."
+      },
+      {
+        "question": "Do you buy or sell used basket centrifuges?",
+        "answer": "Yes. We buy basket centrifuges in most conditions and sell inspected, reconditioned machines. Ask us about current inventory or about selling a machine you no longer run."
+      },
+      {
+        "question": "What do you need to quote a basket centrifuge repair?",
+        "answer": "The brand, model, and serial number, the basket diameter and material if you know them, how the machine discharges, the symptoms, and photos of the nameplate and any visible damage."
       }
     ],
     "relatedServices": [
       {
-        "label": "Pusher & Peeler Repair",
+        "label": "Pusher & Peeler Centrifuge Repair",
         "href": "/services/pusher-peeler-centrifuge-repair/"
       },
       {
@@ -440,6 +552,14 @@
       {
         "label": "Centrifuge Inspections",
         "href": "/services/centrifuge-inspections/"
+      },
+      {
+        "label": "Parts & Fabrication",
+        "href": "/services/parts-fabrication/"
+      },
+      {
+        "label": "Used Basket Centrifuges",
+        "href": "/used-centrifuges/basket-centrifuges/"
       }
     ],
     "relatedBrands": [
@@ -448,8 +568,16 @@
         "href": "/brands/tolhurst/"
       },
       {
+        "label": "Western States",
+        "href": "/brands/western-states/"
+      },
+      {
         "label": "Broadbent",
         "href": "/brands/broadbent/"
+      },
+      {
+        "label": "Heinkel",
+        "href": "/brands/heinkel/"
       }
     ],
     "relatedIndustries": [
@@ -460,43 +588,67 @@
       {
         "label": "Pharmaceutical",
         "href": "/industries/pharmaceutical/"
+      },
+      {
+        "label": "Food & Beverage",
+        "href": "/industries/food-beverage/"
+      },
+      {
+        "label": "Mining & Manufacturing",
+        "href": "/industries/mining-manufacturing/"
       }
     ],
     "seo": {
-      "title": "Basket Centrifuge Repair | Centrifuge World",
-      "description": "Basket centrifuge repair and rebuilds — peeler and manual-discharge machines. Baskets, spindles, bearings, and plows restored, balanced, and test-run."
+      "title": "Basket Centrifuge Repair & Rebuilds | Centrifuge World",
+      "description": "Basket centrifuge repair for every brand. Baskets, spindles, bearings, plows, and drives rebuilt, balanced, and test-run. Top or bottom discharge."
     }
   },
   {
     "title": "Disc Stack Centrifuge Repair",
     "slug": "disc-stack-centrifuge-repair",
-    "h1": "Disc Stack Centrifuge Repair",
+    "h1": "Disc Stack Centrifuge Repair and Separator Rebuilds",
     "formType": "request_quote",
     "emergencyVariant": false,
     "answerBoxQuestion": "Do you repair disc stack centrifuges?",
-    "answerBox": "Yes. Centrifuge World repairs and rebuilds disc-stack (disc separator) centrifuges. We service bowls, disc stacks, distributors, spindles, and drives, replace bearings and seals, then balance and test-run the machine so your separator returns to clean, high-speed separation.",
-    "intro": "Disc-stack separators run at high speed and depend on a clean, balanced bowl. We restore the bowl and disc stack, rebuild the spindle and drive, and verify the result.",
-    "capabilitiesHeading": "What we do",
+    "answerBox": "Yes. Centrifuge World repairs and rebuilds disc stack centrifuges of every brand, including clarifiers, purifiers, concentrators, self-cleaning separators, and nozzle machines. We service bowls, disc stacks, sliding pistons, spindles, bearings, and gear or belt drives, then balance and test-run the separator so it returns to clean, high-speed separation.",
+    "intro": "Disc stack separators run at higher speeds and closer tolerances than most process equipment. We rebuild the bowl, spindle, and drive on any make, balance the bowl, and test-run the separator before it ships.",
+    "capabilitiesHeading": "What we repair on a disc stack separator",
     "capabilities": [
       {
-        "item": "Bowl & disc-stack service",
-        "detail": "Clean, inspect, and restore bowls and disc stacks."
+        "item": "Bowl inspection and repair",
+        "detail": "Bowl body, hood, and lock rings checked for erosion, corrosion, and thread wear, with sealing surfaces restored."
       },
       {
-        "item": "Spindle rebuild",
-        "detail": "Restore high-speed spindles and bearings."
+        "item": "Disc stack service",
+        "detail": "Every disc cleaned and inspected for erosion, cracks, and worn spacers, then restacked in order."
       },
       {
-        "item": "Seal & gasket replacement",
-        "detail": "New seals and gaskets throughout the bowl."
+        "item": "Self-cleaning mechanism",
+        "detail": "Sliding piston, seal rings, and operating-water valves rebuilt so the bowl opens fully and closes tight."
       },
       {
-        "item": "Drive & motor service",
-        "detail": "Restore drives, clutches, and motors."
+        "item": "Spindle and bearings",
+        "detail": "Vertical spindle, upper and lower bearings, and springs or buffers renewed."
       },
       {
-        "item": "Balance & test-run",
-        "detail": "High-speed balance and verification."
+        "item": "Gear and belt drives",
+        "detail": "Worm wheel and worm, flat-belt drives, clutches, fluid couplings, and brakes rebuilt."
+      },
+      {
+        "item": "Seals and gaskets",
+        "detail": "Bowl seal kits and gaskets replaced throughout, with paring discs and inlet and outlet parts inspected."
+      },
+      {
+        "item": "Nozzles",
+        "detail": "Nozzles and holders on nozzle separators inspected for wear and replaced as sets."
+      },
+      {
+        "item": "Bowl balancing",
+        "detail": "The bowl balanced as an assembly after any repair."
+      },
+      {
+        "item": "Test run",
+        "detail": "Speed, vibration, and discharge function verified before the separator ships."
       }
     ],
     "processHeading": "How it works",
@@ -528,16 +680,36 @@
     ],
     "faqs": [
       {
-        "question": "What separators do you service?",
-        "answer": "Disc-stack separators and clarifiers used for liquid–liquid and liquid–solid separation across many industries."
+        "question": "What kinds of disc stack separators do you service?",
+        "answer": "Clarifiers, purifiers, and concentrators, with solid-wall, self-cleaning, or nozzle bowls, in gear-driven and belt-driven designs. That covers liquid-solid and liquid-liquid duties across food, dairy, oil, and process industries."
       },
       {
-        "question": "Do you re-balance high-speed bowls?",
-        "answer": "Yes — disc-stack bowls are balanced for high-speed operation and test-run before return."
+        "question": "Which disc stack centrifuge brands do you repair?",
+        "answer": "Every make. Alfa Laval and GEA Westfalia separators are the ones we see most, and we also service Flottweg, Andritz, and other brands, including older models the manufacturer no longer supports."
       },
       {
-        "question": "Can you source disc-stack parts?",
-        "answer": "Yes; we fabricate or source wear parts and seals as part of the rebuild."
+        "question": "Do you rebalance separator bowls?",
+        "answer": "Yes. A disc stack bowl turns at several thousand RPM, so the bowl is balanced as an assembly after any repair and the separator is test-run before it is returned."
+      },
+      {
+        "question": "How often should a disc stack centrifuge be serviced?",
+        "answer": "Follow the service schedule for your model, which is normally set by operating hours and splits into routine and major services. We adjust the interval to your duty, your product, and the wear we find."
+      },
+      {
+        "question": "Why will my separator bowl not close or hold its seal?",
+        "answer": "Usually worn seal rings or sliding piston seals, or an operating-water supply that is weak or blocked. Scale in the water passages and worn valves cause the same symptom. All of it is addressed in a bowl rebuild."
+      },
+      {
+        "question": "Can a worn or eroded separator bowl be repaired?",
+        "answer": "It depends on where the wear is and how deep. The bowl is a safety-critical part, so we inspect and measure it first and tell you whether it can be restored or should be replaced."
+      },
+      {
+        "question": "Can you supply parts and seal kits for older separators?",
+        "answer": "Yes. We source or fabricate wear parts and seals as part of the rebuild, including parts for separators that are no longer in production."
+      },
+      {
+        "question": "What do you need to quote a disc stack centrifuge repair?",
+        "answer": "The brand, model, and serial number from the nameplate, the bowl type, what the separator processes, the symptoms, and the hours since its last major service if you know them."
       }
     ],
     "relatedServices": [
@@ -546,12 +718,20 @@
         "href": "/services/centrifuge-rebuilds/"
       },
       {
+        "label": "Balancing & Testing",
+        "href": "/services/balancing-testing/"
+      },
+      {
         "label": "Parts & Fabrication",
         "href": "/services/parts-fabrication/"
       },
       {
-        "label": "Balancing & Testing",
-        "href": "/services/balancing-testing/"
+        "label": "Preventive Maintenance",
+        "href": "/services/preventive-maintenance/"
+      },
+      {
+        "label": "Used Disc-Stack Separators",
+        "href": "/used-centrifuges/disc-stack-separators/"
       }
     ],
     "relatedBrands": [
@@ -562,9 +742,21 @@
       {
         "label": "GEA Westfalia",
         "href": "/brands/westfalia/"
+      },
+      {
+        "label": "Flottweg",
+        "href": "/brands/flottweg/"
+      },
+      {
+        "label": "Andritz",
+        "href": "/brands/andritz/"
       }
     ],
     "relatedIndustries": [
+      {
+        "label": "Dairy",
+        "href": "/industries/dairy/"
+      },
       {
         "label": "Food & Beverage",
         "href": "/industries/food-beverage/"
@@ -572,43 +764,63 @@
       {
         "label": "Pharmaceutical",
         "href": "/industries/pharmaceutical/"
+      },
+      {
+        "label": "Oil & Gas",
+        "href": "/industries/oil-gas/"
       }
     ],
     "seo": {
-      "title": "Disc Stack Centrifuge Repair | Centrifuge World",
-      "description": "Disc-stack centrifuge and separator repair — bowls, disc stacks, spindles, seals, and drives restored, high-speed balanced and test-run."
+      "title": "Disc Stack Centrifuge Repair | Separators | Centrifuge World",
+      "description": "Disc stack centrifuge and separator repair for every brand. Bowls, disc stacks, spindles, and drives rebuilt, balanced, and test-run. 24/7 emergency."
     }
   },
   {
     "title": "Pusher & Peeler Centrifuge Repair",
     "slug": "pusher-peeler-centrifuge-repair",
-    "h1": "Pusher & Peeler Centrifuge Repair",
+    "h1": "Pusher and Peeler Centrifuge Repair and Rebuilds",
     "formType": "request_quote",
     "emergencyVariant": false,
     "answerBoxQuestion": "Do you repair pusher and peeler centrifuges?",
-    "answerBox": "Yes. Centrifuge World repairs and rebuilds pusher and peeler centrifuges. We service baskets, pusher mechanisms, peeler plows, hydraulics, bearings, and drives, then balance and test-run the machine so continuous and batch filtration returns to reliable throughput.",
-    "intro": "Pusher and peeler machines have moving discharge mechanisms that wear. We rebuild the pusher and peeler assemblies along with the rotating parts and verify smooth operation.",
-    "capabilitiesHeading": "What we do",
+    "answerBox": "Yes. Centrifuge World repairs and rebuilds pusher and peeler centrifuges of every brand. We service pusher plates, hydraulic pusher drives, baskets, wedge-wire screens, peeler knives, discharge chutes, bearings, and drives, then balance and test-run the machine so continuous and batch filtration returns to full throughput and dry cake.",
+    "intro": "Filtering centrifuges earn their keep on cake dryness and uptime. We rebuild the pusher drive, the baskets and screens, and the peeler knife and hydraulics on any make, then balance and test-run the machine.",
+    "capabilitiesHeading": "What we repair on pusher and peeler centrifuges",
     "capabilities": [
       {
-        "item": "Pusher mechanism rebuild",
-        "detail": "Restore pusher plates, rods, and hydraulics."
+        "item": "Pusher mechanism",
+        "detail": "Pusher plate, push shaft, piston, cylinder, and reversing valves rebuilt for full stroke length and rate."
       },
       {
-        "item": "Peeler plow service",
-        "detail": "Rebuild peeler plows and discharge systems."
+        "item": "Hydraulic system",
+        "detail": "Pumps, coolers, seals, and controls serviced, with pressure and stroke verified."
       },
       {
-        "item": "Basket & screen repair",
-        "detail": "Restore baskets and filtration screens."
+        "item": "Baskets and screens",
+        "detail": "Wedge-wire and slotted screens replaced, with basket seats and retaining rings restored."
       },
       {
-        "item": "Bearing & drive service",
-        "detail": "Replace bearings and restore drives."
+        "item": "Multi-stage baskets",
+        "detail": "Each basket stage rebuilt and the assembly balanced."
       },
       {
-        "item": "Balance & test-run",
-        "detail": "Balanced and verified before return."
+        "item": "Peeler knife and discharge",
+        "detail": "Knife, knife carrier, actuator, and chute or screw discharge rebuilt and set for a thin, even heel."
+      },
+      {
+        "item": "Feed and wear parts",
+        "detail": "Feed distributors, wear rings, and collecting housing surfaces restored."
+      },
+      {
+        "item": "Bearings and shaft seals",
+        "detail": "Main bearings replaced and the seals between process and oil renewed."
+      },
+      {
+        "item": "Drive",
+        "detail": "Belt drives, couplings, and motors restored."
+      },
+      {
+        "item": "Balance and test run",
+        "detail": "The rotating assembly balanced and the machine test-run before it ships."
       }
     ],
     "processHeading": "How it works",
@@ -640,16 +852,36 @@
     ],
     "faqs": [
       {
-        "question": "What is the difference between a pusher and a peeler?",
-        "answer": "A pusher discharges cake continuously with a reciprocating plate; a peeler discharges batch cake with a plow. We service both."
+        "question": "What is the difference between a pusher and a peeler centrifuge?",
+        "answer": "Both filter a slurry through a rotating basket. A pusher is continuous: a reciprocating plate moves the cake along the screen and out. A peeler is a batch machine that fills, washes, spins dry, and cuts the cake out with a knife. We repair both."
       },
       {
-        "question": "Do you rebuild the hydraulics?",
-        "answer": "Yes — pusher hydraulics and controls are part of the rebuild scope."
+        "question": "Which pusher and peeler brands do you repair?",
+        "answer": "Every make. Krauss-Maffei, Ferrum, Siebtechnik, Heinkel, and Rousselet Robatel are among the filtering centrifuges we see most, and we service makes and models beyond that list."
       },
       {
-        "question": "Can you repair worn filtration screens?",
-        "answer": "Yes; screens and baskets are restored or replaced as needed."
+        "question": "Do you rebuild pusher centrifuge hydraulics?",
+        "answer": "Yes. The hydraulic drive that makes the stroke is part of the rebuild: the piston and cylinder, the reversing valves, the pump, the cooler, and the seals."
+      },
+      {
+        "question": "Why is my pusher centrifuge discharging wet cake?",
+        "answer": "Common causes are screens that are blinded or worn wide, a stroke that has become short or slow, or a feed that is too dilute for the basket to drain. Inspection separates a machine problem from a process change."
+      },
+      {
+        "question": "Why does my peeler leave a thick or uneven heel?",
+        "answer": "Usually a worn or misadjusted knife, wear in the knife carrier, or a weak actuator. We rebuild the knife assembly and reset its travel so it cuts close without touching the filter media."
+      },
+      {
+        "question": "Can you replace worn wedge-wire screens?",
+        "answer": "Yes. Screens are replaced, and the basket seats and retaining rings that hold them are restored so the new screens seat and seal correctly."
+      },
+      {
+        "question": "Do you service multi-stage pusher centrifuges?",
+        "answer": "Yes. We repair single-stage and multi-stage pushers, rebuilding each basket stage and balancing the rotating assembly."
+      },
+      {
+        "question": "What do you need to quote a pusher or peeler repair?",
+        "answer": "The brand, model, and serial number, whether it is a pusher or a peeler, the number of stages or the knife type, what it processes, the symptoms, and photos of the nameplate, screens, and discharge."
       }
     ],
     "relatedServices": [
@@ -662,18 +894,34 @@
         "href": "/services/parts-fabrication/"
       },
       {
+        "label": "Balancing & Testing",
+        "href": "/services/balancing-testing/"
+      },
+      {
         "label": "Field Service",
         "href": "/services/field-service/"
+      },
+      {
+        "label": "Used Pusher & Peeler Centrifuges",
+        "href": "/used-centrifuges/pusher-peeler-centrifuges/"
       }
     ],
     "relatedBrands": [
       {
-        "label": "Tolhurst",
-        "href": "/brands/tolhurst/"
+        "label": "Krauss-Maffei",
+        "href": "/brands/krauss-maffei/"
       },
       {
-        "label": "Broadbent",
-        "href": "/brands/broadbent/"
+        "label": "Ferrum",
+        "href": "/brands/ferrum/"
+      },
+      {
+        "label": "Siebtechnik",
+        "href": "/brands/siebtechnik/"
+      },
+      {
+        "label": "Heinkel",
+        "href": "/brands/heinkel/"
       }
     ],
     "relatedIndustries": [
@@ -682,13 +930,21 @@
         "href": "/industries/chemical/"
       },
       {
+        "label": "Pharmaceutical",
+        "href": "/industries/pharmaceutical/"
+      },
+      {
         "label": "Mining & Manufacturing",
         "href": "/industries/mining-manufacturing/"
+      },
+      {
+        "label": "Food & Beverage",
+        "href": "/industries/food-beverage/"
       }
     ],
     "seo": {
       "title": "Pusher & Peeler Centrifuge Repair | Centrifuge World",
-      "description": "Pusher and peeler centrifuge repair — pusher mechanisms, peeler plows, baskets, screens, hydraulics, and drives restored, balanced, and test-run."
+      "description": "Pusher and peeler centrifuge repair for every brand. Pusher drives, hydraulics, screens, baskets, and peeler knives rebuilt, balanced, and test-run."
     }
   },
   {
