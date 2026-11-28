@@ -3,6 +3,26 @@
 All notable changes to the Centrifuge.com rebuild are recorded here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are ISO (YYYY-MM-DD).
 
+## 2026-11-28
+
+### Repair service pages (centrifuge, basket, disc stack, pusher and peeler)
+
+**Added**
+- **New service hero** (`ServiceHero`) on every non-emergency service page: keyword H1, lead paragraph, a "Request a Quote" button that jumps to the on-page form, a call button for the main line, the 24/7 line, and a proof strip (since 1939, 45+ brands, 3 US shops, 24/7). Service pages previously had no CTA in the hero. On phones the buttons sit above the proof points so they stay in the first screen.
+- **Long-form content on four pages** — `/services/centrifuge-repair/`, `/services/basket-centrifuge-repair/`, `/services/disc-stack-centrifuge-repair/`, `/services/pusher-peeler-centrifuge-repair/` each gain: a symptom guide (symptom, likely cause, what we do), technical sections on how the machine wears and which types we repair, an industries block linking all eight industry pages, a brands block (names resolved from `data/oem-brands.json`) with the independent-specialist disclosure, a quote checklist beside the form, a sticky "Talk to a specialist" card, and a mid-page CTA. Content lives in `src/content/service-pages.ts`.
+- **Rewritten CMS copy for the same four pages** in `scripts/seed-services.ts` and the `content-migration/services.json` fallback: H1, title tag, meta description, answer box, intro, nine capabilities, and eight FAQs each. All titles are 60 characters or fewer, descriptions 155 or fewer, answer boxes 45 to 49 words.
+- **Real shop photos from the client Dropbox** in `public/images/services/`: basket centrifuge before and after a rebuild, pusher centrifuge before and after a rebuild, and two disc stack separator photos. Hero media: shop fly-through video (repair), rebuilt basket photo (basket), bowl-balance video (disc stack), rebuilt pusher photo (pusher and peeler).
+- GA4 `cta_click` / `phone_click` locations: `service_hero_<slug>`, `service_symptoms_<slug>`, `service_sidebar_<slug>`.
+- `scripts/seed-services.ts` accepts slugs, so a reseed can touch only the named pages.
+
+**Fixed**
+- **Lead forms preselected values nobody chose.** Every select on the lead forms (equipment type, brand, urgency) opened on its first real option instead of the placeholder, so a visitor who skipped them submitted "Decanter", the first brand in the list, and "Emergency – down now". `SelectField` now keeps the placeholder unless a value is passed. The basket and disc stack pages preselect their own equipment type.
+- **Duplicate FAQPage and BreadcrumbList JSON-LD on service pages** — each type was emitted twice (once by the page, once by the component). Each is now emitted once.
+
+**Notes**
+- Production reads the CMS first. The new hero and long-form sections ship with the deploy, but the rewritten H1, answer box, capabilities, FAQs, and meta for the four pages only go live once those four `services` docs are reseeded (or edited in `/admin`).
+- No turnaround times, prices, certifications, or client names were added. One FAQ carries a `TODO(verify)` for turnaround ranges.
+
 ## 2026-11-26
 
 ### Build / deploys

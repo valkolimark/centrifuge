@@ -27,3 +27,12 @@ Ideas and follow-ups deferred from a cycle's scope (CLAUDE.md rule 6).
 - **Three homepage bands** may be one too many; consider a single "Explore in 3D" band with all three machines.
 - **Isolating a part is pointer-only.** Double-click / double-tap has no keyboard equivalent yet; offer an "isolate" action from the parts list.
 
+## Repair service pages (2026-11-28)
+- **Move the long-form service sections into Payload.** The symptom guide, technical sections, industries, brands, and quote checklist for the four repair pages live in `src/content/service-pages.ts`, so they are not editable in `/admin`. Adding fields to the `services` collection needs a schema push to production before the deploy.
+- **Give the decanter repair page the same treatment.** It kept its short copy; it now has the new hero with CTAs but no symptom guide or long-form sections.
+- **Duplicate BreadcrumbList JSON-LD on other templates.** `<Breadcrumbs>` emits the schema and most page files emit it again. Fixed on the service template only.
+- **Move the new shop photos into Payload media / Vercel Blob.** They are committed under `public/images/services/` for now.
+- **No pusher or peeler video on the channel.** That page uses a photo in the hero and has no video section.
+- **`pnpm lint` cannot run.** There is no `eslint.config.*` file, which ESLint 9 requires.
+- **Confirm the before/after photo of the basket rebuild is cleared for the website.** It shows two shop employees; it was already used in email campaigns.
+
