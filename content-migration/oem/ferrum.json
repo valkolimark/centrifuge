@@ -2,9 +2,9 @@
   "slug": "ferrum",
   "name": "Ferrum",
   "archiveUrl": "https://web.archive.org/web/20240525165529/https://centrifuge.com/ferrum/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Ferrum decanter and basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your Ferrum equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Ferrum decanter and basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your Ferrum equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
   "intro": "Centrifuge World provides comprehensive repair, rebuild, and parts services for Ferrum decanter and basket centrifuges, restoring high efficiency and optimal performance while reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Ferrum.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Ferrum.",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Basket"],
   "capabilities": [
@@ -41,7 +41,7 @@
     {"label": "Food & Beverage", "href": "/industries/food-beverage/"}
   ],
   "seoTitle": "Ferrum Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Ferrum decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Ferrum decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: no specific Ferrum model numbers were listed on the legacy page; confirm the Ferrum decanter and basket series serviced before adding models)"
   ],

@@ -12,7 +12,7 @@ Rules: every service/OEM/industry/how-it-works page opens with an ANSWER BOX —
 - Can you inspect a centrifuge before quoting? → Yes — inspection-first process; free/paid terms TODO(verify).
 - Can you fabricate custom centrifuge parts? → Yes — in-house machining and fabrication incl. hard-surfacing/carbide tiles, gearbox parts.
 - Do you buy and sell used centrifuges? → Yes — sell via /sell-your-centrifuge/, buy via inventory.centrifuge.com.
-- Are you the OEM? → No — independent repair/rebuild specialist servicing OEM equipment; positioning must be clean and non-infringing on every brand page.
+- Are you the OEM? → No — repair/rebuild specialist servicing OEM equipment; positioning must be clean and non-infringing on every brand page.
 
 ## Per-page primary answer-box questions
 - /services/centrifuge-repair/ → "Who repairs industrial centrifuges?"

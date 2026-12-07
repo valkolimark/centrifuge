@@ -2,9 +2,9 @@
   "slug": "alfa-laval",
   "name": "Alfa Laval",
   "archiveUrl": "https://web.archive.org/web/20240525164255/https://centrifuge.com/alfa-laval/",
-  "answerBox": "Centrifuge World repairs and rebuilds Alfa Laval decanter centrifuges and disc-stack separators. As an independent specialist serving industry since 1939, we inspect, recondition, hard-surface, balance, and full-speed test Alfa Laval equipment, then return it to peak separation performance while minimizing downtime.",
+  "answerBox": "Centrifuge World repairs and rebuilds Alfa Laval decanter centrifuges and disc-stack separators. As a specialist serving industry since 1939, we inspect, recondition, hard-surface, balance, and full-speed test Alfa Laval equipment, then return it to peak separation performance while minimizing downtime.",
   "intro": "Centrifuge World delivers quick, dependable service for Alfa Laval decanter centrifuges and disc-stack separators, restoring output yield and reliability across your process.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Alfa Laval.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Alfa Laval.",
   "modelsServiced": ["Lynx 300"],
   "typesServiced": ["Decanter", "Disc-stack", "Pusher", "Peeler"],
   "capabilities": [
@@ -44,7 +44,7 @@
     {"label": "Food & Beverage", "href": "/industries/food-beverage/"}
   ],
   "seoTitle": "Alfa Laval Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Alfa Laval decanter and disc-stack separator repair, rebuilds, hard-surfacing, balancing, and full-speed testing. Fast, dependable service.",
+  "seoDescription": "Alfa Laval decanter and disc-stack separator repair, rebuilds, hard-surfacing, balancing, and full-speed testing. Fast, dependable service.",
   "todos": [
     "TODO(verify: legacy page states 8,000 operating hours / 12-month service interval as a general recommendation — confirm before presenting as our standard guidance)",
     "TODO(verify: 'Lynx 300' model appears via an on-page product image, not body prose — confirm we actively service this model before featuring it prominently)"

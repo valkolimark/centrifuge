@@ -2,9 +2,9 @@
   "slug": "atm-delaval",
   "name": "ATM (DeLaval)",
   "archiveUrl": "http://web.archive.org/web/20240614212317/https://centrifuge.com/delaval-atm/",
-  "answerBox": "Centrifuge World repairs and rebuilds ATM (DeLaval) decanter and basket centrifuges. As an independent specialist since 1939, we inspect, recondition, weld, refit wear parts, balance, and test-run these machines at our Houston and Chicago shops, and fabricate hard-to-find parts to keep your process running.",
-  "intro": "ATM and DeLaval decanter and basket centrifuges serve dewatering, clarification, and solids-handling duties across a range of industries. Centrifuge World is an independent shop that inspects, rebuilds, and returns these machines to peak performance, backed by in-house parts fabrication when OEM stock runs long.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with ATM (DeLaval).",
+  "answerBox": "Centrifuge World repairs and rebuilds ATM (DeLaval) decanter and basket centrifuges. As a specialist since 1939, we inspect, recondition, weld, refit wear parts, balance, and test-run these machines at our Houston and Chicago shops, and fabricate hard-to-find parts to keep your process running.",
+  "intro": "ATM and DeLaval decanter and basket centrifuges serve dewatering, clarification, and solids-handling duties across a range of industries. Centrifuge World is a shop that inspects, rebuilds, and returns these machines to peak performance, backed by in-house parts fabrication when OEM stock runs long.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with ATM (DeLaval).",
   "modelsServiced": [],
   "typesServiced": ["Decanter centrifuges", "Basket centrifuges"],
   "capabilities": [
@@ -22,7 +22,7 @@
     "We keep a large inventory of parts for DeLaval/ATM centrifuges, and when a part is hard to find or facing a long backlog we have the knowledge to reverse-engineer it and the equipment to fabricate it, often turning it around in just a few days so your rebuild stays on schedule."
   ],
   "faqs": [
-    { "question": "Who repairs ATM (DeLaval) centrifuges?", "answer": "Centrifuge World, an independent centrifuge repair and rebuild specialist operating since 1939. We service DeLaval/ATM decanter and basket centrifuges at our Houston and Chicago facilities and are not affiliated with DeLaval." },
+    { "question": "Who repairs ATM (DeLaval) centrifuges?", "answer": "Centrifuge World, a centrifuge repair and rebuild specialist operating since 1939. We service DeLaval/ATM decanter and basket centrifuges at our Houston and Chicago facilities and are not affiliated with DeLaval." },
     { "question": "Do you service both DeLaval decanters and basket centrifuges?", "answer": "Yes. We recondition and rebuild both DeLaval/ATM decanter and basket machines, including inspection, welding, wear-part refitting, balancing, and a test run before the unit is returned to your plant." },
     { "question": "What happens after my DeLaval/ATM centrifuge is inspected?", "answer": "After our non-destructive testing and inspection you receive a detailed report with recommended services and a parts list. Once you approve the quote, we complete the repairs and return the machine in top condition at peak performance." }
   ],
@@ -42,7 +42,7 @@
     { "label": "Dairy", "href": "/industries/dairy/" }
   ],
   "seoTitle": "ATM (DeLaval) Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent ATM (DeLaval) decanter and basket centrifuge repair. Reconditioning, welding, balancing, testing, and parts fabrication in Houston and Chicago.",
+  "seoDescription": "ATM (DeLaval) decanter and basket centrifuge repair. Reconditioning, welding, balancing, testing, and parts fabrication in Houston and Chicago.",
   "todos": [
     "TODO(verify: confirm specific ATM/DeLaval model numbers serviced; legacy page listed decanter and basket types only. One legacy image is a 48-inch DeLaval basket centrifuge.)",
     "TODO(verify: /atm-delaval/ had no archived snapshot; content sourced from the /delaval-atm/ snapshot. Both legacy slugs 301 to /brands/atm-delaval/.)"

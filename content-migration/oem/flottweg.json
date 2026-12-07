@@ -2,9 +2,9 @@
   "slug": "flottweg",
   "name": "Flottweg",
   "archiveUrl": "https://web.archive.org/web/20240614232117/https://centrifuge.com/flottweg/",
-  "answerBox": "Centrifuge World repairs and rebuilds Flottweg decanter centrifuges, Tricanter three-phase decanters, and disc-stack separators. As an independent specialist serving industry since 1939, we inspect, recondition, balance, test, and supply parts for Flottweg equipment at our Houston and Chicago service centers.",
+  "answerBox": "Centrifuge World repairs and rebuilds Flottweg decanter centrifuges, Tricanter three-phase decanters, and disc-stack separators. As a specialist serving industry since 1939, we inspect, recondition, balance, test, and supply parts for Flottweg equipment at our Houston and Chicago service centers.",
   "intro": "Centrifuge World provides repair, rebuild, and parts support for Flottweg decanter centrifuges, Tricanter separators, and disc-stack machines, restoring reliable, efficient operation.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Flottweg.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Flottweg.",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Tricanter", "Disc-stack"],
   "capabilities": [
@@ -43,7 +43,7 @@
     {"label": "Food & Beverage", "href": "/industries/food-beverage/"}
   ],
   "seoTitle": "Flottweg Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Flottweg decanter, Tricanter, and disc-stack centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Flottweg decanter, Tricanter, and disc-stack centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: legacy Flottweg page had no substantive body copy — page built from standard service sections. Confirm which Flottweg lines (decanter, Tricanter, Sedicanter, AC disc-stack, belt press) Centrifuge World actively services and add any real model numbers.)"
   ],

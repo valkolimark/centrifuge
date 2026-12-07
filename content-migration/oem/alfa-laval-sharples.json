@@ -2,9 +2,9 @@
   "slug": "alfa-laval-sharples",
   "name": "Alfa Laval / Sharples",
   "archiveUrl": "http://web.archive.org/web/20240525181636/https://centrifuge.com/alfa-laval-sharples/",
-  "answerBox": "Centrifuge World repairs Alfa Laval and Sharples centrifuges, covering both Sharples decanters and Alfa Laval disc-stack separators. As an independent specialist since 1939, we inspect, recondition, balance, and hydraulically test these machines at our Houston and Chicago shops so your separation process returns to peak performance.",
-  "intro": "Alfa Laval and Sharples share a long separation heritage, spanning Sharples decanter centrifuges and Alfa Laval high-speed disc-stack separators. Centrifuge World is an independent shop that services both, from bowl and disc-stack reconditioning to balancing and full hydraulic testing. This page consolidates into our main Alfa Laval brand page.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Alfa Laval / Sharples.",
+  "answerBox": "Centrifuge World repairs Alfa Laval and Sharples centrifuges, covering both Sharples decanters and Alfa Laval disc-stack separators. As a specialist since 1939, we inspect, recondition, balance, and hydraulically test these machines at our Houston and Chicago shops so your separation process returns to peak performance.",
+  "intro": "Alfa Laval and Sharples share a long separation heritage, spanning Sharples decanter centrifuges and Alfa Laval high-speed disc-stack separators. Centrifuge World is a shop that services both, from bowl and disc-stack reconditioning to balancing and full hydraulic testing. This page consolidates into our main Alfa Laval brand page.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Alfa Laval / Sharples.",
   "modelsServiced": ["BRPX 717 SFV", "Lynx 300"],
   "typesServiced": ["Decanter centrifuges", "Disc-stack separators", "High-speed separators"],
   "capabilities": [
@@ -21,7 +21,7 @@
     "We offer flexible service levels to match different budgets, from an annual check-up by factory-trained specialists who inspect, clean, and replace gaskets, seals, and genuine parts, through to full disc-stack reconditioning, bowl balancing, and bearing and gear replacement. As a general guide, we recommend servicing each high-speed separator at least once every 8,000 operating hours or every 12 months, regardless of application."
   ],
   "faqs": [
-    { "question": "Who repairs Alfa Laval and Sharples centrifuges?", "answer": "Centrifuge World, an independent centrifuge repair and rebuild specialist operating since 1939. We service both Sharples decanters and Alfa Laval disc-stack separators at our Houston and Chicago facilities, and we are not affiliated with Alfa Laval." },
+    { "question": "Who repairs Alfa Laval and Sharples centrifuges?", "answer": "Centrifuge World, a centrifuge repair and rebuild specialist operating since 1939. We service both Sharples decanters and Alfa Laval disc-stack separators at our Houston and Chicago facilities, and we are not affiliated with Alfa Laval." },
     { "question": "How often should an Alfa Laval separator be serviced?", "answer": "We recommend servicing each high-speed separator at least once every 8,000 operating hours or every 12 months, regardless of application. Regular intervals help maintain separation efficiency and reduce the risk of unplanned production stops." },
     { "question": "Do you service both decanters and disc-stack separators?", "answer": "Yes. We recondition Sharples decanter centrifuges and Alfa Laval disc-stack and high-speed separators, including bowl and disc-stack cleaning, hard-surfacing, welding, balancing, and full hydraulic testing before the unit is returned." }
   ],
@@ -42,7 +42,7 @@
     { "label": "Food & Beverage", "href": "/industries/food-beverage/" }
   ],
   "seoTitle": "Alfa Laval / Sharples Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Alfa Laval and Sharples centrifuge repair. Decanter and disc-stack separator reconditioning, hard-surfacing, balancing, and hydraulic testing.",
+  "seoDescription": "Alfa Laval and Sharples centrifuge repair. Decanter and disc-stack separator reconditioning, hard-surfacing, balancing, and hydraulic testing.",
   "todos": [
     "TODO(verify: confirm whether this page should 301-merge into /brands/alfa-laval/ or remain distinct; dedicated Alfa Laval and Sharples pages already exist. mergeInto set to alfa-laval.)"
   ],

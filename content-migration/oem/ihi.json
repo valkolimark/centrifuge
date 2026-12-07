@@ -2,9 +2,9 @@
   "slug": "ihi",
   "name": "IHI",
   "archiveUrl": "https://web.archive.org/web/20240715171639/https://centrifuge.com/i-h-i/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for IHI decanter and basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your IHI equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for IHI decanter and basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your IHI equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
   "intro": "Centrifuge World provides comprehensive repair, rebuild, and parts services for IHI decanter and basket centrifuges, restoring high efficiency and optimal performance while reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with IHI.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with IHI.",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Basket"],
   "capabilities": [
@@ -42,7 +42,7 @@
     {"label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/"}
   ],
   "seoTitle": "IHI Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent IHI decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "IHI decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: no specific IHI model numbers were listed on the legacy page; confirm the IHI decanter and basket series serviced before adding models)"
   ],

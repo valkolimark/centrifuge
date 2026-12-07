@@ -2,9 +2,9 @@
   "slug": "ketema",
   "name": "Ketema",
   "archiveUrl": "https://web.archive.org/web/20240525181315/https://centrifuge.com/ketema/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Ketema and Ketema/Tolhurst basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Ketema and Ketema/Tolhurst basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support.",
   "intro": "Centrifuge World provides comprehensive repair, rebuild, and parts services for Ketema and Ketema/Tolhurst basket centrifuges, restoring high efficiency and optimal performance while reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Ketema.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Ketema.",
   "modelsServiced": [],
   "typesServiced": ["Basket"],
   "capabilities": [
@@ -41,7 +41,7 @@
     {"label": "Chemical", "href": "/industries/chemical/"}
   ],
   "seoTitle": "Ketema Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Ketema and Ketema/Tolhurst basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Ketema and Ketema/Tolhurst basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: no specific Ketema or Ketema/Tolhurst model numbers were listed on the legacy page; confirm the basket centrifuge series serviced before adding models)"
   ],

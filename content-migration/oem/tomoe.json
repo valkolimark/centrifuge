@@ -3,8 +3,8 @@
   "name": "Tomoe",
   "archiveUrl": "https://web.archive.org/web/20240614213217/https://centrifuge.com/tomoe/",
   "answerBox": "Centrifuge World repairs and rebuilds Tomoe decanter and basket centrifuges at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to restore Tomoe equipment to peak separation performance and reduce unplanned process downtime.",
-  "intro": "Tomoe decanter and basket centrifuges are engineered for continuous solid-liquid separation, and Centrifuge World keeps them producing well beyond their original service life. As an independent centrifuge repair specialist since 1939, we inspect, repair, rebuild, and supply parts for Tomoe machines from our Houston, Texas and Chicago, Illinois shops.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Tomoe.",
+  "intro": "Tomoe decanter and basket centrifuges are engineered for continuous solid-liquid separation, and Centrifuge World keeps them producing well beyond their original service life. As a centrifuge repair specialist since 1939, we inspect, repair, rebuild, and supply parts for Tomoe machines from our Houston, Texas and Chicago, Illinois shops.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Tomoe.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -42,7 +42,7 @@
   "faqs": [
     {
       "question": "Who repairs Tomoe centrifuges?",
-      "answer": "Centrifuge World repairs Tomoe decanter and basket centrifuges as an independent specialist. We are not the OEM, but we have serviced Tomoe and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs Tomoe decanter and basket centrifuges as a specialist. We are not the OEM, but we have serviced Tomoe and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you supply parts for a Tomoe centrifuge?",
@@ -75,7 +75,7 @@
     { "label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/" }
   ],
   "seoTitle": "Tomoe Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Tomoe centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
+  "seoDescription": "Tomoe centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
   "todos": [
     "TODO(verify: confirm the Tomoe centrifuge types and any specific models the client services; legacy page named only decanter and basket)"
   ],

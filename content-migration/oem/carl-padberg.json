@@ -2,9 +2,9 @@
   "slug": "carl-padberg",
   "name": "Carl Padberg",
   "archiveUrl": "http://web.archive.org/web/20240525175659/https://centrifuge.com/carl-padberg/",
-  "answerBox": "Centrifuge World repairs and rebuilds Carl Padberg (CEPA) centrifuges, including the vertical LS series and other high-speed separation equipment. As an independent specialist serving industrial plants since 1939, we handle inspection, reconditioning, parts fabrication, and dynamic balancing from our Texas and Illinois service centers with 24/7 emergency support.",
-  "intro": "Carl Padberg Zentrifugenbau GmbH, known in the industry as CEPA, builds precision separation equipment used across chemical, pharmaceutical, and process applications. Centrifuge World provides independent repair, rebuild, and maintenance services for Carl Padberg machines, restoring worn or damaged units to original operating tolerances without the cost and lead time of OEM service.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Carl Padberg.",
+  "answerBox": "Centrifuge World repairs and rebuilds Carl Padberg (CEPA) centrifuges, including the vertical LS series and other high-speed separation equipment. As a specialist serving industrial plants since 1939, we handle inspection, reconditioning, parts fabrication, and dynamic balancing from our Texas and Illinois service centers with 24/7 emergency support.",
+  "intro": "Carl Padberg Zentrifugenbau GmbH, known in the industry as CEPA, builds precision separation equipment used across chemical, pharmaceutical, and process applications. Centrifuge World provides repair, rebuild, and maintenance services for Carl Padberg machines, restoring worn or damaged units to original operating tolerances without the cost and lead time of OEM service.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Carl Padberg.",
   "modelsServiced": ["LS series"],
   "typesServiced": [
     "Vertical centrifuges (LS series)",
@@ -26,7 +26,7 @@
     "We maintain a large inventory of parts for Carl Padberg centrifuges and can reverse engineer and fabricate hard-to-find components when the OEM supply chain is slow. With service centers in the Houston, Texas and Chicago, Illinois areas and 24/7 emergency response, Centrifuge World keeps your CEPA equipment running with minimal downtime."
   ],
   "faqs": [
-    {"question": "Do you repair Carl Padberg (CEPA) LS series centrifuges?", "answer": "Yes. Centrifuge World repairs and rebuilds the Carl Padberg LS series vertical centrifuges along with the brand's disc-stack, decanter, pusher, and peeler equipment. We handle inspection, reconditioning, balancing, and parts fabrication as an independent specialist."},
+    {"question": "Do you repair Carl Padberg (CEPA) LS series centrifuges?", "answer": "Yes. Centrifuge World repairs and rebuilds the Carl Padberg LS series vertical centrifuges along with the brand's disc-stack, decanter, pusher, and peeler equipment. We handle inspection, reconditioning, balancing, and parts fabrication as a specialist."},
     {"question": "Can you supply parts for Carl Padberg centrifuges?", "answer": "We keep a large inventory of parts for Carl Padberg equipment. When a component is obsolete or backordered, our shop reverse engineers and fabricates it in-house, frequently delivering the finished part within a few days."},
     {"question": "How does the repair process start?", "answer": "Call Centrifuge World to schedule an inspection. We arrange pickup and transport to our shop, perform a full non-destructive teardown inspection, and send you a condition report with recommended repairs and a parts list before any work begins."}
   ],
@@ -46,7 +46,7 @@
     {"label": "Chemical Processing", "href": "/industries/chemical/"}
   ],
   "seoTitle": "Carl Padberg (CEPA) Centrifuge Repair & Rebuild",
-  "seoDescription": "Independent Carl Padberg (CEPA) centrifuge repair and rebuilds. LS series, disc-stack, decanter, pusher and peeler equipment restored and balanced.",
+  "seoDescription": "Carl Padberg (CEPA) centrifuge repair and rebuilds. LS series, disc-stack, decanter, pusher and peeler equipment restored and balanced.",
   "todos": [],
   "mergeInto": null
 }

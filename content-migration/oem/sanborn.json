@@ -2,9 +2,9 @@
   "slug": "sanborn",
   "name": "Sanborn",
   "archiveUrl": "http://web.archive.org/web/20240422083201/https://centrifuge.com/sanborn/",
-  "answerBox": "Centrifuge World is an independent specialist that repairs, rebuilds, and supplies parts for Sanborn decanter and basket centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Sanborn machine to peak performance.",
-  "intro": "Sanborn decanter and basket centrifuges handle demanding dewatering and separation duties. Centrifuge World provides independent repair, rebuild, and reverse-engineered parts support to keep these machines running at high efficiency with minimal downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Sanborn.",
+  "answerBox": "Centrifuge World is a specialist that repairs, rebuilds, and supplies parts for Sanborn decanter and basket centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Sanborn machine to peak performance.",
+  "intro": "Sanborn decanter and basket centrifuges handle demanding dewatering and separation duties. Centrifuge World provides repair, rebuild, and reverse-engineered parts support to keep these machines running at high efficiency with minimal downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Sanborn.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuge",
@@ -43,7 +43,7 @@
     { "label": "Wastewater Treatment", "href": "/industries/wastewater-treatment" }
   ],
   "seoTitle": "Sanborn Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Sanborn decanter and basket centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
+  "seoDescription": "Sanborn decanter and basket centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
   "todos": [
     "TODO(verify: confirm specific Sanborn centrifuge model designations to populate modelsServiced)",
     "TODO(verify: no product images were present on the archived Sanborn page; source a Sanborn machine photo before publishing)"

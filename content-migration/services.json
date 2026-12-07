@@ -7,7 +7,7 @@
     "emergencyVariant": false,
     "answerBoxQuestion": "Who repairs industrial centrifuges?",
     "answerBox": "Centrifuge World repairs industrial centrifuges of every brand and type. Since 1939, from three US facilities, we have repaired and rebuilt decanter, basket, disc stack, pusher, and peeler machines for plants in every industry, with in-house machining, dynamic balancing, test runs, nationwide field service, and a 24/7 emergency line.",
-    "intro": "One independent shop for every centrifuge in your plant. We find the root cause, repair or rebuild the machine to OEM specification, balance it, test-run it, and return it ready to install.",
+    "intro": "One shop for every centrifuge in your plant. We find the root cause, repair or rebuild the machine to OEM specification, balance it, test-run it, and return it ready to install.",
     "capabilitiesHeading": "What we repair",
     "capabilities": [
       {
@@ -81,7 +81,7 @@
       },
       {
         "question": "Do you repair all brands of centrifuges?",
-        "answer": "Yes. Centrifuge World is an independent repair specialist, not tied to one manufacturer. We service 45+ OEM brands, including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg, and we repair makes and models beyond that list."
+        "answer": "Yes. Centrifuge World is a repair specialist, not tied to one manufacturer. We service 45+ OEM brands, including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg, and we repair makes and models beyond that list."
       },
       {
         "question": "Which industries do you serve?",

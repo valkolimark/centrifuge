@@ -3,8 +3,8 @@
   "name": "US Centrifuge",
   "archiveUrl": "https://web.archive.org/web/20240525163108/https://centrifuge.com/us-centrifuge/",
   "answerBox": "Centrifuge World repairs and rebuilds US Centrifuge decanter and basket machines at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to restore US Centrifuge equipment to peak separation performance and reduce process downtime.",
-  "intro": "US Centrifuge decanter and basket machines are built for continuous solid-liquid separation, and Centrifuge World keeps them productive long after commissioning. As an independent centrifuge repair specialist since 1939, we inspect, repair, rebuild, and supply parts for US Centrifuge equipment from our Houston, Texas and Chicago, Illinois shops.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with US Centrifuge.",
+  "intro": "US Centrifuge decanter and basket machines are built for continuous solid-liquid separation, and Centrifuge World keeps them productive long after commissioning. As a centrifuge repair specialist since 1939, we inspect, repair, rebuild, and supply parts for US Centrifuge equipment from our Houston, Texas and Chicago, Illinois shops.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with US Centrifuge.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -42,7 +42,7 @@
   "faqs": [
     {
       "question": "Who repairs US Centrifuge machines?",
-      "answer": "Centrifuge World repairs US Centrifuge decanter and basket machines as an independent specialist. We are not the OEM, but we have serviced US Centrifuge and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs US Centrifuge decanter and basket machines as a specialist. We are not the OEM, but we have serviced US Centrifuge and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you supply parts for a US Centrifuge machine?",
@@ -71,7 +71,7 @@
     { "label": "Oil & Gas", "href": "/industries/oil-gas/" }
   ],
   "seoTitle": "US Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent US Centrifuge decanter and basket repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service.",
+  "seoDescription": "US Centrifuge decanter and basket repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service.",
   "todos": [
     "TODO(verify: confirm the US Centrifuge machine types and any specific models the client services; legacy page named only decanter and basket)",
     "TODO(verify: confirm correct corporate/brand identity for 'US Centrifuge' with client to avoid ambiguity)"

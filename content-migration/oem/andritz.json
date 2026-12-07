@@ -2,9 +2,9 @@
   "slug": "andritz",
   "name": "Andritz",
   "archiveUrl": "https://web.archive.org/web/20240525164816/https://centrifuge.com/andritz/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Andritz decanter and basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, balance, test, and support upgrades for Andritz Separation equipment at our Houston and Chicago service centers.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Andritz decanter and basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, balance, test, and support upgrades for Andritz Separation equipment at our Houston and Chicago service centers.",
   "intro": "Centrifuge World is a full-service source for Andritz decanter and basket centrifuges, covering spare parts, local servicing, repairs, upgrades, and modernization.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Andritz.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Andritz.",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Basket", "Disc-stack", "Pusher", "Peeler"],
   "capabilities": [
@@ -44,7 +44,7 @@
     {"label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/"}
   ],
   "seoTitle": "Andritz Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Andritz decanter and basket centrifuge repair, rebuilds, parts, and upgrade support. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Andritz decanter and basket centrifuge repair, rebuilds, parts, and upgrade support. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: legacy page cites specific Andritz upgrade product names (SmartSIM, TurboJet weir plate, HP2) and OEM performance figures such as up to 30% power/cooling-water savings — confirm before restating any specific numbers or trademarked program names)"
   ],

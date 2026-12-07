@@ -2,9 +2,9 @@
   "slug": "broadbent",
   "name": "Broadbent",
   "archiveUrl": "http://web.archive.org/web/20211203163101/https://centrifuge.com/broadbent/",
-  "answerBox": "Centrifuge World repairs and rebuilds Broadbent centrifuges, including high-speed disc machines, decanters, pushers and peelers. As an independent specialist operating since 1939, we inspect, machine, balance and reassemble Broadbent equipment at our Houston and Chicago service centers to restore separation performance and reduce plant downtime.",
-  "intro": "Broadbent industrial centrifuges span high-speed disc machines, decanters, pusher centrifuges and peeler centrifuges used across chemical, sugar and process industries. Centrifuge World is an independent repair and rebuild specialist that keeps this equipment running when parts and factory support are hard to source.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Broadbent.",
+  "answerBox": "Centrifuge World repairs and rebuilds Broadbent centrifuges, including high-speed disc machines, decanters, pushers and peelers. As a specialist operating since 1939, we inspect, machine, balance and reassemble Broadbent equipment at our Houston and Chicago service centers to restore separation performance and reduce plant downtime.",
+  "intro": "Broadbent industrial centrifuges span high-speed disc machines, decanters, pusher centrifuges and peeler centrifuges used across chemical, sugar and process industries. Centrifuge World is a repair and rebuild specialist that keeps this equipment running when parts and factory support are hard to source.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Broadbent.",
   "modelsServiced": [],
   "typesServiced": [
     "Disc-stack centrifuges",
@@ -52,7 +52,7 @@
     },
     {
       "question": "Is Centrifuge World affiliated with Broadbent?",
-      "answer": "No. Centrifuge World is an independent repair and rebuild specialist and is not affiliated with Broadbent. We service Broadbent equipment but are not the original equipment manufacturer."
+      "answer": "No. Centrifuge World is a repair and rebuild specialist and is not affiliated with Broadbent. We service Broadbent equipment but are not the original equipment manufacturer."
     }
   ],
   "images": [
@@ -96,7 +96,7 @@
     }
   ],
   "seoTitle": "Broadbent Centrifuge Repair & Rebuilds | Centrifuge World",
-  "seoDescription": "Independent Broadbent centrifuge repair, rebuilds and parts fabrication for disc, decanter, pusher and peeler machines in Houston and Chicago.",
+  "seoDescription": "Broadbent centrifuge repair, rebuilds and parts fabrication for disc, decanter, pusher and peeler machines in Houston and Chicago.",
   "todos": [
     "TODO(verify: specific Broadbent model designations serviced)",
     "TODO(verify: source a Broadbent-specific hero image on S3 rather than legacy centrifuge.com-hosted originals)"

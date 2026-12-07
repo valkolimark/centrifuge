@@ -2,9 +2,9 @@
   "slug": "bird-andritz",
   "name": "Bird / Andritz",
   "archiveUrl": "http://web.archive.org/web/20240715170939/https://centrifuge.com/bird-andritz/",
-  "answerBox": "Centrifuge World repairs and rebuilds Bird and Andritz decanter centrifuges. As an independent specialist since 1939, we repair, retrofit, and modify Bird machines on-site or at our Texas and Illinois shops, restoring years of productivity while minimizing downtime. This page consolidates into our main Bird brand page.",
-  "intro": "Bird is one of the oldest names in solid-liquid separation, and its decanter line continued under Andritz after a 2003 acquisition. Centrifuge World is an independent shop that repairs, retrofits, and rebuilds Bird and Andritz centrifuges, adding years of productive life to machines that would otherwise be scrapped.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Bird / Andritz.",
+  "answerBox": "Centrifuge World repairs and rebuilds Bird and Andritz decanter centrifuges. As a specialist since 1939, we repair, retrofit, and modify Bird machines on-site or at our Texas and Illinois shops, restoring years of productivity while minimizing downtime. This page consolidates into our main Bird brand page.",
+  "intro": "Bird is one of the oldest names in solid-liquid separation, and its decanter line continued under Andritz after a 2003 acquisition. Centrifuge World is a shop that repairs, retrofits, and rebuilds Bird and Andritz centrifuges, adding years of productive life to machines that would otherwise be scrapped.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Bird / Andritz.",
   "modelsServiced": [],
   "typesServiced": ["Decanter centrifuges", "Solid-liquid separation centrifuges"],
   "capabilities": [
@@ -21,7 +21,7 @@
     "A note on the lineage: in October 1998, Bird Machine Company combined resources with two other Baker Hughes companies to form Baker Process. In June 2001, Baker Process was realigned into its three former legacy companies, and in October 2003 Bird Machine was acquired by Andritz AG, which is why Bird decanters are often referenced today as Bird/Andritz machines."
   ],
   "faqs": [
-    { "question": "Who repairs Bird and Andritz centrifuges?", "answer": "Centrifuge World, an independent decanter centrifuge repair and rebuild specialist operating since 1939. We repair, retrofit, and rebuild Bird and Andritz machines on-site or at our Texas and Illinois shops, and we are not affiliated with Andritz." },
+    { "question": "Who repairs Bird and Andritz centrifuges?", "answer": "Centrifuge World, a decanter centrifuge repair and rebuild specialist operating since 1939. We repair, retrofit, and rebuild Bird and Andritz machines on-site or at our Texas and Illinois shops, and we are not affiliated with Andritz." },
     { "question": "Are Bird and Andritz centrifuges the same?", "answer": "They share a lineage. Bird Machine Company was acquired by Andritz AG in October 2003, so many Bird decanters are now referenced as Bird/Andritz machines. We service both under the same rebuild program." },
     { "question": "Can you repair a Bird centrifuge on-site?", "answer": "Yes. Our crews can repair, retrofit, and modify Bird machines on-site or at our manufacturing and service locations in Texas and Illinois, with full inspection documentation and commissioning logs provided on completion." }
   ],
@@ -40,7 +40,7 @@
     { "label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/" }
   ],
   "seoTitle": "Bird / Andritz Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Bird and Andritz decanter centrifuge repair, retrofit, and rebuild on-site or in-shop in Texas and Illinois, with full test documentation.",
+  "seoDescription": "Bird and Andritz decanter centrifuge repair, retrofit, and rebuild on-site or in-shop in Texas and Illinois, with full test documentation.",
   "todos": [
     "TODO(verify: confirm whether this page should 301-merge into /brands/bird/ or remain distinct; dedicated Bird and Andritz pages already exist. mergeInto set to bird.)",
     "TODO(verify: confirm the '150 years of OEM experience' and 'installed base of more than 35,000 machines' claims from legacy copy before publishing; these were rewritten generically and not asserted as specific numbers.)",

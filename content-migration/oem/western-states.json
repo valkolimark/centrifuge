@@ -3,8 +3,8 @@
   "name": "Western States",
   "archiveUrl": null,
   "answerBox": "Centrifuge World repairs and rebuilds Western States basket centrifuges at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to restore Western States equipment to peak separation performance and reduce unplanned process downtime.",
-  "intro": "Western States basket centrifuges are built for heavy-duty batch and continuous separation service, and Centrifuge World keeps them productive well beyond their original service life. As an independent centrifuge repair and rebuild specialist since 1939, we inspect, repair, rebuild, and supply parts for Western States machines from our Houston, Texas and Chicago, Illinois shops.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Western States.",
+  "intro": "Western States basket centrifuges are built for heavy-duty batch and continuous separation service, and Centrifuge World keeps them productive well beyond their original service life. As a centrifuge repair and rebuild specialist since 1939, we inspect, repair, rebuild, and supply parts for Western States machines from our Houston, Texas and Chicago, Illinois shops.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Western States.",
   "modelsServiced": [],
   "typesServiced": [
     "Basket centrifuges"
@@ -41,7 +41,7 @@
   "faqs": [
     {
       "question": "Who repairs Western States centrifuges?",
-      "answer": "Centrifuge World repairs Western States basket centrifuges as an independent specialist. We are not the OEM, but we have serviced Western States and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs Western States basket centrifuges as a specialist. We are not the OEM, but we have serviced Western States and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you supply parts for a Western States centrifuge?",
@@ -65,7 +65,7 @@
     { "label": "Food & Beverage", "href": "/industries/food-beverage/" }
   ],
   "seoTitle": "Western States Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Western States basket centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service in the US.",
+  "seoDescription": "Western States basket centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service in the US.",
   "todos": [
     "TODO(verify: confirm the Western States centrifuge types and any specific models the client services; basket listed as the primary type, no legacy content was available to source model numbers)",
     "TODO(no archived snapshot found for centrifuge.com/western-states/ — this page was built entirely from standard sections; review with client before publish)"

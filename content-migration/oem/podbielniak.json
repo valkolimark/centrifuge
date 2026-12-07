@@ -2,9 +2,9 @@
   "slug": "podbielniak",
   "name": "Podbielniak",
   "archiveUrl": "http://web.archive.org/web/20240525172647/https://centrifuge.com/podbielniak/",
-  "answerBox": "Centrifuge World is an independent specialist that repairs, rebuilds, and supplies parts for Baker Perkins Podbielniak centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Podbielniak machine to peak performance.",
-  "intro": "Baker Perkins Podbielniak centrifuges serve chemical processing and liquid separation duties. Centrifuge World provides independent repair, rebuild, and reverse-engineered parts support to keep these machines running at high efficiency with minimal downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Podbielniak.",
+  "answerBox": "Centrifuge World is a specialist that repairs, rebuilds, and supplies parts for Baker Perkins Podbielniak centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Podbielniak machine to peak performance.",
+  "intro": "Baker Perkins Podbielniak centrifuges serve chemical processing and liquid separation duties. Centrifuge World provides repair, rebuild, and reverse-engineered parts support to keep these machines running at high efficiency with minimal downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Podbielniak.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuge"
@@ -45,7 +45,7 @@
     { "label": "Chemical", "href": "/industries/chemical" }
   ],
   "seoTitle": "Podbielniak Centrifuge Repair & Parts | Centrifuge World",
-  "seoDescription": "Independent Baker Perkins Podbielniak centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
+  "seoDescription": "Baker Perkins Podbielniak centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
   "todos": [
     "TODO(verify: legacy page describes Podbielniak as a decanter centrifuge; historically Podbielniak is known for centrifugal contactors/extractors used in liquid-liquid extraction. Confirm which machine types Centrifuge World services before expanding typesServiced and modelsServiced)"
   ],

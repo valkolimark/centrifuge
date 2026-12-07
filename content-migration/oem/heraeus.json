@@ -2,9 +2,9 @@
   "slug": "heraeus",
   "name": "Heraeus",
   "archiveUrl": "https://web.archive.org/web/20240422084613/https://centrifuge.com/heraeus/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Heraeus centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support for emergency breakdowns.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Heraeus centrifuges. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers, with 24/7 rush support for emergency breakdowns.",
   "intro": "Centrifuge World delivers dependable repair, rebuild, and parts services for Heraeus centrifuges, keeping your equipment running at optimal performance and reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Heraeus.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Heraeus.",
   "modelsServiced": [],
   "typesServiced": [],
   "capabilities": [
@@ -39,7 +39,7 @@
     {"label": "Pharmaceutical", "href": "/industries/pharmaceutical/"}
   ],
   "seoTitle": "Heraeus Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Heraeus centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago, with 24/7 rush support.",
+  "seoDescription": "Heraeus centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago, with 24/7 rush support.",
   "todos": [
     "TODO(verify: the legacy Heraeus page contained only generic boilerplate with no Heraeus-specific model numbers or centrifuge types; confirm which Heraeus centrifuge lines and models are serviced before adding modelsServiced or typesServiced)"
   ],

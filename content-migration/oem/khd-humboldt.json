@@ -2,9 +2,9 @@
   "slug": "khd-humboldt",
   "name": "KHD Humboldt",
   "archiveUrl": "http://web.archive.org/web/20240613225148/https://centrifuge.com/khd-humboldt/",
-  "answerBox": "Centrifuge World is an independent specialist that repairs, rebuilds, and supplies parts for KHD Humboldt Wedag decanter centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, bowl and scroll welding, gearbox service, precision balancing, and reverse-engineered parts to restore your KHD Humboldt machine to peak performance.",
-  "intro": "KHD Humboldt Wedag decanter centrifuges are used across wastewater, mining, and industrial dewatering applications. Centrifuge World provides independent repair, rebuild, and parts support to keep these decanters running at high efficiency with minimal downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with KHD Humboldt.",
+  "answerBox": "Centrifuge World is a specialist that repairs, rebuilds, and supplies parts for KHD Humboldt Wedag decanter centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, bowl and scroll welding, gearbox service, precision balancing, and reverse-engineered parts to restore your KHD Humboldt machine to peak performance.",
+  "intro": "KHD Humboldt Wedag decanter centrifuges are used across wastewater, mining, and industrial dewatering applications. Centrifuge World provides repair, rebuild, and parts support to keep these decanters running at high efficiency with minimal downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with KHD Humboldt.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuge",
@@ -46,7 +46,7 @@
     { "label": "Wastewater Treatment", "href": "/industries/wastewater-treatment" }
   ],
   "seoTitle": "KHD Humboldt Decanter Repair | Centrifuge World",
-  "seoDescription": "Independent KHD Humboldt Wedag decanter centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
+  "seoDescription": "KHD Humboldt Wedag decanter centrifuge repair, rebuild, and parts. Inspection, welding, balancing, and rush service in Houston and Chicago.",
   "todos": [
     "TODO(verify: confirm specific KHD Humboldt Wedag decanter model designations to populate modelsServiced)"
   ],

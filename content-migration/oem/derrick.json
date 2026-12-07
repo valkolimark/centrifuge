@@ -2,9 +2,9 @@
   "slug": "derrick",
   "name": "Derrick",
   "archiveUrl": "http://web.archive.org/web/20240525181451/https://centrifuge.com/derrick/",
-  "answerBox": "Centrifuge World is an independent specialist in Derrick centrifuge repair and rebuilds, servicing decanter and basket equipment for oil, gas, and process applications. Since 1939 we have inspected, reconditioned, balanced, and fabricated parts from our Texas and Illinois service centers, backed by 24/7 emergency response and in-house parts fabrication.",
-  "intro": "Derrick equipment is used in demanding solid-liquid separation across oil, gas, and industrial processing. Centrifuge World provides independent inspection, repair, rebuild, and maintenance for Derrick decanter and basket centrifuges, restoring worn units to peak performance and reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Derrick.",
+  "answerBox": "Centrifuge World is a specialist in Derrick centrifuge repair and rebuilds, servicing decanter and basket equipment for oil, gas, and process applications. Since 1939 we have inspected, reconditioned, balanced, and fabricated parts from our Texas and Illinois service centers, backed by 24/7 emergency response and in-house parts fabrication.",
+  "intro": "Derrick equipment is used in demanding solid-liquid separation across oil, gas, and industrial processing. Centrifuge World provides inspection, repair, rebuild, and maintenance for Derrick decanter and basket centrifuges, restoring worn units to peak performance and reducing process downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Derrick.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -29,7 +29,7 @@
     }
   ],
   "body": [
-    "Derrick decanter and basket centrifuges handle high-throughput solid-liquid separation in oil, gas, and process environments. When bowls, baskets, bearings, seals, or drives wear, precise reconditioning is essential to restore separation performance and cut process downtime. Centrifuge World provides independent repair and rebuild services for Derrick equipment and returns each machine to reliable operation.",
+    "Derrick decanter and basket centrifuges handle high-throughput solid-liquid separation in oil, gas, and process environments. When bowls, baskets, bearings, seals, or drives wear, precise reconditioning is essential to restore separation performance and cut process downtime. Centrifuge World provides repair and rebuild services for Derrick equipment and returns each machine to reliable operation.",
     "Our process begins with a non-destructive teardown inspection. Our highly qualified service engineers assess the unit and develop the right plan to rebuild it, then provide a written condition report with recommended repairs and a complete parts list so you can approve the scope before work begins. Repairs are completed in our service centers in the Houston, Texas and Chicago, Illinois areas.",
     "Once approved, our scope for Derrick rotating equipment typically includes standard maintenance when field service is not practical, weld repair of areas damaged by mechanical, chemical, or erosion attack, refitting of wear parts such as O-rings and gaskets, replacement of worn or damaged items, engineered upgrades, static and dynamic balancing, and a test run. Every unit is returned in top condition, operating at peak performance.",
     "We maintain a large inventory of parts for Derrick centrifuges and can reverse engineer and fabricate hard-to-find components in-house, frequently within a few days. Combined with 24/7 emergency response, Centrifuge World keeps your Derrick equipment running with minimal downtime."
@@ -37,7 +37,7 @@
   "faqs": [
     {
       "question": "Does Centrifuge World repair Derrick centrifuges?",
-      "answer": "Yes. Centrifuge World is an independent specialist in Derrick decanter and basket centrifuge repair and rebuilds, handling inspection, reconditioning, balancing, and parts fabrication."
+      "answer": "Yes. Centrifuge World is a specialist in Derrick decanter and basket centrifuge repair and rebuilds, handling inspection, reconditioning, balancing, and parts fabrication."
     },
     {
       "question": "How does the Derrick repair process begin?",
@@ -93,7 +93,7 @@
     }
   ],
   "seoTitle": "Derrick Centrifuge Repair & Rebuild Specialists",
-  "seoDescription": "Independent Derrick decanter and basket centrifuge repair and rebuilds for oil and gas. Reconditioning, balancing, parts fabrication.",
+  "seoDescription": "Derrick decanter and basket centrifuge repair and rebuilds for oil and gas. Reconditioning, balancing, parts fabrication.",
   "todos": [
     "TODO(verify: confirm specific Derrick centrifuge model designations serviced with client; legacy page listed no model numbers)"
   ],
