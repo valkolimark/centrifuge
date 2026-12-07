@@ -2,9 +2,9 @@
   "slug": "centrisys",
   "name": "Centrisys",
   "archiveUrl": "http://web.archive.org/web/20240614224113/https://centrifuge.com/centrisys-repair-rebuilding/",
-  "answerBox": "Centrifuge World repairs and rebuilds Centrisys decanter centrifuges used for dewatering, sludge thickening and separation. As an independent specialist, we measure scrolls and wear components to Centrisys specifications, perform high-speed dynamic balancing and vibration analysis, and return your machine to service quickly from our Houston and Chicago centers.",
-  "intro": "Centrisys decanter centrifuges are widely used for municipal and industrial dewatering, sludge thickening and liquid-solid separation. Centrifuge World is an independent repair and rebuild specialist that restores these machines to reliable performance and minimizes the downtime a failure creates.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Centrisys.",
+  "answerBox": "Centrifuge World repairs and rebuilds Centrisys decanter centrifuges used for dewatering, sludge thickening and separation. As a specialist, we measure scrolls and wear components to Centrisys specifications, perform high-speed dynamic balancing and vibration analysis, and return your machine to service quickly from our Houston and Chicago centers.",
+  "intro": "Centrisys decanter centrifuges are widely used for municipal and industrial dewatering, sludge thickening and liquid-solid separation. Centrifuge World is a repair and rebuild specialist that restores these machines to reliable performance and minimizes the downtime a failure creates.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Centrisys.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -43,7 +43,7 @@
   "faqs": [
     {
       "question": "Who repairs Centrisys decanter centrifuges?",
-      "answer": "Centrifuge World repairs and rebuilds Centrisys decanter centrifuges as an independent specialist. We measure to Centrisys specifications, repair scrolls and flights, balance rotating assemblies and return machines to service from our Houston and Chicago centers."
+      "answer": "Centrifuge World repairs and rebuilds Centrisys decanter centrifuges as a specialist. We measure to Centrisys specifications, repair scrolls and flights, balance rotating assemblies and return machines to service from our Houston and Chicago centers."
     },
     {
       "question": "Do you repair conveyor scrolls and flights on Centrisys machines?",
@@ -91,7 +91,7 @@
     }
   ],
   "seoTitle": "Centrisys Centrifuge Repair & Rebuilds | Centrifuge World",
-  "seoDescription": "Independent Centrisys decanter centrifuge repair and rebuilds for dewatering and separation. Scroll and flight repair, balancing and vibration analysis.",
+  "seoDescription": "Centrisys decanter centrifuge repair and rebuilds for dewatering and separation. Scroll and flight repair, balancing and vibration analysis.",
   "todos": [
     "TODO(verify: ISO 9001:2015 certification claim listed on the legacy Centrisys page)",
     "TODO(verify: specific Centrisys model designations serviced)"

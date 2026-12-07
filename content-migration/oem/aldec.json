@@ -2,9 +2,9 @@
   "slug": "aldec",
   "name": "Aldec (Alfa Laval)",
   "archiveUrl": null,
-  "answerBox": "Centrifuge World repairs and rebuilds Aldec (Alfa Laval) decanter centrifuges. As an independent specialist serving industrial plants since 1939, we inspect, recondition, and rebuild Aldec bowls, scrolls, gearboxes, and bearings at our Houston and Chicago shops, then balance and hydraulically test each unit before return to minimize your downtime.",
-  "intro": "The Aldec line is Alfa Laval's family of high-performance decanter centrifuges used for continuous solid-liquid separation, dewatering, and thickening across municipal and industrial processes. Centrifuge World is an independent shop that keeps Aldec decanters running through inspection, repair, rebuild, and hard-surfacing, without the lead times of factory service.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Aldec (Alfa Laval).",
+  "answerBox": "Centrifuge World repairs and rebuilds Aldec (Alfa Laval) decanter centrifuges. As a specialist serving industrial plants since 1939, we inspect, recondition, and rebuild Aldec bowls, scrolls, gearboxes, and bearings at our Houston and Chicago shops, then balance and hydraulically test each unit before return to minimize your downtime.",
+  "intro": "The Aldec line is Alfa Laval's family of high-performance decanter centrifuges used for continuous solid-liquid separation, dewatering, and thickening across municipal and industrial processes. Centrifuge World is a shop that keeps Aldec decanters running through inspection, repair, rebuild, and hard-surfacing, without the lead times of factory service.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Aldec (Alfa Laval).",
   "modelsServiced": ["ALDEC G2", "ALDEC G3"],
   "typesServiced": ["Decanter centrifuges", "High-solids dewatering decanters"],
   "capabilities": [
@@ -22,7 +22,7 @@
     "When a genuine part is on long backorder, our shop reverse-engineers and fabricates the component, keeping your rebuild on schedule. For plants that cannot afford extended outages, we also offer field service and 24/7 emergency support to get an Aldec decanter back online quickly."
   ],
   "faqs": [
-    { "question": "Who repairs Aldec centrifuges?", "answer": "Centrifuge World, an independent decanter centrifuge repair and rebuild specialist operating since 1939. We service Aldec (Alfa Laval) decanters at our Houston and Chicago facilities, including bowl, scroll, gearbox, and bearing rebuilds, and we are not affiliated with Alfa Laval." },
+    { "question": "Who repairs Aldec centrifuges?", "answer": "Centrifuge World, a decanter centrifuge repair and rebuild specialist operating since 1939. We service Aldec (Alfa Laval) decanters at our Houston and Chicago facilities, including bowl, scroll, gearbox, and bearing rebuilds, and we are not affiliated with Alfa Laval." },
     { "question": "How often should an Aldec decanter be serviced?", "answer": "Service intervals depend on feed abrasiveness and duty cycle, but scheduling inspection at regular intervals helps prevent unplanned production stops. Rising vibration, reduced cake dryness, or falling throughput are signs your Aldec decanter should be inspected." },
     { "question": "Can you supply Aldec wear parts and gearbox components?", "answer": "Yes. We stock common decanter wear parts and can reverse-engineer and fabricate hard-to-find Aldec components in house, which shortens lead times when factory parts are backordered. We also overhaul and test decanter gearboxes." }
   ],
@@ -39,7 +39,7 @@
     { "label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/" }
   ],
   "seoTitle": "Aldec (Alfa Laval) Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Aldec (Alfa Laval) decanter centrifuge repair and rebuild. Bowl, scroll, gearbox, and bearing service with balancing and testing.",
+  "seoDescription": "Aldec (Alfa Laval) decanter centrifuge repair and rebuild. Bowl, scroll, gearbox, and bearing service with balancing and testing.",
   "todos": [
     "TODO(verify: no archived /aldec/ page was found; page built from standard sections. Confirm body copy with client before publishing.)",
     "TODO(verify: confirm which Aldec models Centrifuge World actively services. ALDEC G2 and ALDEC G3 are documented Alfa Laval decanter model families but were not evidenced on a legacy page.)"

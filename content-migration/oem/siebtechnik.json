@@ -3,8 +3,8 @@
   "name": "Siebtechnik",
   "archiveUrl": "https://web.archive.org/web/20240525180903/https://centrifuge.com/siebtechnik/",
   "answerBox": "Centrifuge World repairs and rebuilds Siebtechnik decanter and basket centrifuges at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to restore Siebtechnik equipment to peak separation performance and reduce your process downtime.",
-  "intro": "Siebtechnik decanter and basket centrifuges are built for demanding solid-liquid separation duty, and Centrifuge World keeps them running long after the original warranty ends. As an independent specialist working on every major industrial centrifuge platform since 1939, we inspect, repair, rebuild, and supply parts for Siebtechnik machines from our Houston, Texas and Chicago, Illinois shops.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Siebtechnik.",
+  "intro": "Siebtechnik decanter and basket centrifuges are built for demanding solid-liquid separation duty, and Centrifuge World keeps them running long after the original warranty ends. As a specialist working on every major industrial centrifuge platform since 1939, we inspect, repair, rebuild, and supply parts for Siebtechnik machines from our Houston, Texas and Chicago, Illinois shops.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Siebtechnik.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -44,7 +44,7 @@
   "faqs": [
     {
       "question": "Who repairs Siebtechnik centrifuges?",
-      "answer": "Centrifuge World repairs Siebtechnik decanter and basket centrifuges as an independent specialist. We are not the OEM, but we have serviced Siebtechnik and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs Siebtechnik decanter and basket centrifuges as a specialist. We are not the OEM, but we have serviced Siebtechnik and comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you supply parts for a Siebtechnik centrifuge?",
@@ -77,7 +77,7 @@
     { "label": "Chemical Processing", "href": "/industries/chemical/" }
   ],
   "seoTitle": "Siebtechnik Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Siebtechnik centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
+  "seoDescription": "Siebtechnik centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
   "todos": [
     "TODO(verify: confirm the full list of Siebtechnik centrifuge types and any specific models the client services; legacy page named only decanter and basket)"
   ],

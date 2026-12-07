@@ -2,9 +2,9 @@
   "slug": "tolhurst",
   "name": "Tolhurst",
   "archiveUrl": "http://web.archive.org/web/20240715182359/https://centrifuge.com/tolhurst/",
-  "answerBox": "Centrifuge World repairs and rebuilds Tolhurst basket centrifuges. As an independent specialist, we inspect each machine, weld and machine damaged components, refit wear parts, and dynamically balance and test-run the assembly at our Houston and Chicago service centers to restore separation performance and reduce downtime.",
-  "intro": "Tolhurst basket centrifuges are long-serving batch separation machines found across chemical, pharmaceutical and process plants. Centrifuge World is an independent repair and rebuild specialist that keeps these machines running when factory support and spare parts are difficult to obtain.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Tolhurst.",
+  "answerBox": "Centrifuge World repairs and rebuilds Tolhurst basket centrifuges. As a specialist, we inspect each machine, weld and machine damaged components, refit wear parts, and dynamically balance and test-run the assembly at our Houston and Chicago service centers to restore separation performance and reduce downtime.",
+  "intro": "Tolhurst basket centrifuges are long-serving batch separation machines found across chemical, pharmaceutical and process plants. Centrifuge World is a repair and rebuild specialist that keeps these machines running when factory support and spare parts are difficult to obtain.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Tolhurst.",
   "modelsServiced": [],
   "typesServiced": [
     "Basket centrifuges"
@@ -41,7 +41,7 @@
   "faqs": [
     {
       "question": "Who repairs Tolhurst basket centrifuges?",
-      "answer": "Centrifuge World repairs and rebuilds Tolhurst basket centrifuges as an independent specialist. We inspect, weld and machine damaged parts, refit wear components and balance the assembly at our Houston and Chicago service centers."
+      "answer": "Centrifuge World repairs and rebuilds Tolhurst basket centrifuges as a specialist. We inspect, weld and machine damaged parts, refit wear components and balance the assembly at our Houston and Chicago service centers."
     },
     {
       "question": "How does the Tolhurst inspection process work?",
@@ -89,7 +89,7 @@
     }
   ],
   "seoTitle": "Tolhurst Centrifuge Repair & Rebuilds | Centrifuge World",
-  "seoDescription": "Independent Tolhurst basket centrifuge repair, rebuilds and parts fabrication. Inspection, welding, balancing and rush service from Houston and Chicago.",
+  "seoDescription": "Tolhurst basket centrifuge repair, rebuilds and parts fabrication. Inspection, welding, balancing and rush service from Houston and Chicago.",
   "todos": [
     "TODO(verify: specific Tolhurst model designations serviced)"
   ],

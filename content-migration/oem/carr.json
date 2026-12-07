@@ -2,9 +2,9 @@
   "slug": "carr",
   "name": "Carr",
   "archiveUrl": "http://web.archive.org/web/20240525180607/https://centrifuge.com/carr/",
-  "answerBox": "Centrifuge World is an independent specialist in Carr centrifuge repair and rebuilds, servicing high-speed disc-stack machines, decanters, and separators. Since 1939 we have inspected, reconditioned, balanced, and fabricated parts for industrial centrifuges from our Texas and Illinois service centers, backed by 24/7 emergency response and in-house parts fabrication.",
-  "intro": "Carr centrifuges are used for demanding high-speed separation and clarification duties across pharmaceutical, biotech, and process industries. Centrifuge World provides independent repair, rebuild, and maintenance for Carr equipment, returning worn units to peak efficiency without the cost and lead time of OEM service.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Carr.",
+  "answerBox": "Centrifuge World is a specialist in Carr centrifuge repair and rebuilds, servicing high-speed disc-stack machines, decanters, and separators. Since 1939 we have inspected, reconditioned, balanced, and fabricated parts for industrial centrifuges from our Texas and Illinois service centers, backed by 24/7 emergency response and in-house parts fabrication.",
+  "intro": "Carr centrifuges are used for demanding high-speed separation and clarification duties across pharmaceutical, biotech, and process industries. Centrifuge World provides repair, rebuild, and maintenance for Carr equipment, returning worn units to peak efficiency without the cost and lead time of OEM service.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Carr.",
   "modelsServiced": [],
   "typesServiced": [
     "Disc-stack centrifuges",
@@ -38,7 +38,7 @@
   "faqs": [
     {
       "question": "Does Centrifuge World repair Carr centrifuges?",
-      "answer": "Yes. Centrifuge World is an independent specialist in Carr centrifuge repair and rebuilds, servicing high-speed disc-stack machines, decanters, and separators, including inspection, reconditioning, balancing, and parts fabrication."
+      "answer": "Yes. Centrifuge World is a specialist in Carr centrifuge repair and rebuilds, servicing high-speed disc-stack machines, decanters, and separators, including inspection, reconditioning, balancing, and parts fabrication."
     },
     {
       "question": "What if a Carr part is obsolete or backordered?",
@@ -77,7 +77,7 @@
     }
   ],
   "seoTitle": "Carr Centrifuge Repair & Rebuild Specialists",
-  "seoDescription": "Independent Carr centrifuge repair and rebuilds. Disc-stack machines, decanters, separators reconditioned, balanced, and fabricated.",
+  "seoDescription": "Carr centrifuge repair and rebuilds. Disc-stack machines, decanters, separators reconditioned, balanced, and fabricated.",
   "todos": [
     "TODO(verify: confirm specific Carr / Carr Powerfuge model designations serviced with client; legacy page listed no model numbers)"
   ],

@@ -3,8 +3,8 @@
   "name": "Tema",
   "archiveUrl": "https://web.archive.org/web/20240525180223/https://centrifuge.com/tema/",
   "answerBox": "Centrifuge World repairs and rebuilds Tema decanter and basket centrifuges at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to return Tema equipment to peak separation performance and minimize costly process downtime.",
-  "intro": "Tema decanter and basket centrifuges handle continuous solid-liquid separation across many industrial processes, and Centrifuge World keeps that equipment productive well beyond its original service life. As an independent centrifuge specialist since 1939, we inspect, repair, rebuild, and supply parts for Tema machines from our Houston, Texas and Chicago, Illinois shops.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Tema.",
+  "intro": "Tema decanter and basket centrifuges handle continuous solid-liquid separation across many industrial processes, and Centrifuge World keeps that equipment productive well beyond its original service life. As a centrifuge specialist since 1939, we inspect, repair, rebuild, and supply parts for Tema machines from our Houston, Texas and Chicago, Illinois shops.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Tema.",
   "modelsServiced": [],
   "typesServiced": [
     "Decanter centrifuges",
@@ -42,7 +42,7 @@
   "faqs": [
     {
       "question": "Who repairs Tema centrifuges?",
-      "answer": "Centrifuge World repairs Tema decanter and basket centrifuges as an independent specialist. We are not the OEM, but we have serviced Tema and similar industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs Tema decanter and basket centrifuges as a specialist. We are not the OEM, but we have serviced Tema and similar industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you get parts for a Tema centrifuge?",
@@ -71,7 +71,7 @@
     { "label": "Chemical Processing", "href": "/industries/chemical/" }
   ],
   "seoTitle": "Tema Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Tema centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
+  "seoDescription": "Tema centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service from our US shops.",
   "todos": [
     "TODO(verify: confirm the Tema centrifuge types and any specific models the client services; legacy page named only decanter and basket)"
   ],

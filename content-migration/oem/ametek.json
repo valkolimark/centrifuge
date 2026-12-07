@@ -2,9 +2,9 @@
   "slug": "ametek",
   "name": "Ametek",
   "archiveUrl": "http://web.archive.org/web/20240422093506/https://centrifuge.com/ametek/",
-  "answerBox": "Centrifuge World repairs and rebuilds Ametek basket centrifuges. As an independent specialist since 1939, we service every Ametek basket type, including top and bottom discharge, horizontal and vertical pusher and peeler machines, with reconditioning, welding, wear-part refitting, balancing, and test runs at our Houston and Chicago shops.",
-  "intro": "Ametek basket centrifuges are workhorses for batch and continuous filtration across chemical, pharmaceutical, and process industries. Centrifuge World is an independent shop that reconditions and repairs the full range of Ametek basket machines so they keep running at high efficiency with minimal downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Ametek.",
+  "answerBox": "Centrifuge World repairs and rebuilds Ametek basket centrifuges. As a specialist since 1939, we service every Ametek basket type, including top and bottom discharge, horizontal and vertical pusher and peeler machines, with reconditioning, welding, wear-part refitting, balancing, and test runs at our Houston and Chicago shops.",
+  "intro": "Ametek basket centrifuges are workhorses for batch and continuous filtration across chemical, pharmaceutical, and process industries. Centrifuge World is a shop that reconditions and repairs the full range of Ametek basket machines so they keep running at high efficiency with minimal downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Ametek.",
   "modelsServiced": [],
   "typesServiced": ["Basket centrifuges", "Top-discharge basket centrifuges", "Bottom-discharge basket centrifuges", "Horizontal pusher and peeler centrifuges", "Vertical pusher and peeler centrifuges"],
   "capabilities": [
@@ -22,7 +22,7 @@
     "We also carry a large inventory of parts for Ametek centrifuges. When a part is hard to find or facing a long backlog, our shop can fabricate the component you need and turn it around in just a few days, keeping your repair on schedule and your process online."
   ],
   "faqs": [
-    { "question": "Who repairs Ametek centrifuges?", "answer": "Centrifuge World, an independent basket centrifuge repair and rebuild specialist operating since 1939. We service all Ametek basket types at our Houston and Chicago facilities and are not affiliated with Ametek." },
+    { "question": "Who repairs Ametek centrifuges?", "answer": "Centrifuge World, a basket centrifuge repair and rebuild specialist operating since 1939. We service all Ametek basket types at our Houston and Chicago facilities and are not affiliated with Ametek." },
     { "question": "Which Ametek basket centrifuge types do you service?", "answer": "We service every Ametek basket type, including top-discharge and bottom-discharge machines and horizontal and vertical pusher and peeler centrifuges, with reconditioning, welding, wear-part refitting, upgrades, and balancing." },
     { "question": "Can you supply or make Ametek parts?", "answer": "Yes. We keep a large inventory of parts for Ametek centrifuges, and when a part is hard to find or backordered we can fabricate it in house and turn it around in just a few days." }
   ],
@@ -39,7 +39,7 @@
     { "label": "Pharmaceutical", "href": "/industries/pharmaceutical/" }
   ],
   "seoTitle": "Ametek Basket Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Ametek basket centrifuge repair. Top and bottom discharge, pusher and peeler reconditioning, welding, balancing, and parts fabrication.",
+  "seoDescription": "Ametek basket centrifuge repair. Top and bottom discharge, pusher and peeler reconditioning, welding, balancing, and parts fabrication.",
   "todos": [
     "TODO(verify: confirm specific Ametek basket centrifuge model numbers Centrifuge World services; legacy page listed types only, no model numbers.)"
   ],

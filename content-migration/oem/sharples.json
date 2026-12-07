@@ -2,9 +2,9 @@
   "slug": "sharples",
   "name": "Sharples",
   "archiveUrl": "https://web.archive.org/web/20240525173618/https://centrifuge.com/sharples/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Sharples decanter and basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, balance, and test Sharples equipment at our Houston and Chicago service centers, then return it to peak operating performance.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Sharples decanter and basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, balance, and test Sharples equipment at our Houston and Chicago service centers, then return it to peak operating performance.",
   "intro": "Centrifuge World provides complete repair, rebuild, and parts support for Sharples decanter and basket centrifuges, restoring worn equipment to reliable, efficient operation.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Sharples.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Sharples.",
   "modelsServiced": ["P3400", "P5000", "PM75000"],
   "typesServiced": ["Decanter", "Basket"],
   "capabilities": [
@@ -43,7 +43,7 @@
     {"label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/"}
   ],
   "seoTitle": "Sharples Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Sharples decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Sharples decanter and basket centrifuge repair, rebuilds, and parts. Inspection, balancing, and testing in Houston and Chicago.",
   "todos": [],
   "mergeInto": null
 }

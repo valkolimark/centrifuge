@@ -2,9 +2,9 @@
   "slug": "escher-wyss",
   "name": "Escher Wyss (Ferrum)",
   "archiveUrl": null,
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Escher Wyss centrifuges, whose centrifuge line is now part of Ferrum. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Escher Wyss centrifuges, whose centrifuge line is now part of Ferrum. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your equipment at our Houston, Texas and Chicago, Illinois service centers.",
   "intro": "Centrifuge World provides comprehensive repair, rebuild, and parts services for Escher Wyss centrifuges, now part of the Ferrum centrifuge line, restoring high efficiency and optimal performance while reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Escher Wyss (Ferrum).",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Escher Wyss (Ferrum).",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Basket"],
   "capabilities": [
@@ -39,7 +39,7 @@
     {"label": "Chemical", "href": "/industries/chemical/"}
   ],
   "seoTitle": "Escher Wyss (Ferrum) Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Escher Wyss and Ferrum centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Escher Wyss and Ferrum centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: no archived legacy page was available for /escher-wyss-ferrum/, so this page was built from standard service sections; confirm the specific Escher Wyss centrifuge types and models serviced and the exact Escher Wyss/Ferrum relationship wording)",
     "TODO(verify: no brand-specific image was recovered; source an Escher Wyss or Ferrum centrifuge photo if desired)"

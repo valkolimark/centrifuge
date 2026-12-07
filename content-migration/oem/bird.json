@@ -2,9 +2,9 @@
   "slug": "bird",
   "name": "Bird",
   "archiveUrl": "https://web.archive.org/web/20240614225909/https://centrifuge.com/bird/",
-  "answerBox": "Centrifuge World repairs and rebuilds Bird decanter centrifuges, now part of the Andritz line. As an independent specialist serving industry since 1939, we inspect, hard-surface, rebuild gearboxes, balance, and test Bird equipment at our Houston and Chicago service centers, restoring OEM-level performance.",
+  "answerBox": "Centrifuge World repairs and rebuilds Bird decanter centrifuges, now part of the Andritz line. As a specialist serving industry since 1939, we inspect, hard-surface, rebuild gearboxes, balance, and test Bird equipment at our Houston and Chicago service centers, restoring OEM-level performance.",
   "intro": "Centrifuge World specializes in Bird decanter centrifuge repair, servicing all types of Bird and Bird/Andritz machines from high-speed decanters to pushers and peelers.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Bird.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Bird.",
   "modelsServiced": [],
   "typesServiced": ["Decanter", "Pusher", "Peeler"],
   "capabilities": [
@@ -44,7 +44,7 @@
     {"label": "Wastewater Treatment", "href": "/industries/wastewater-treatment/"}
   ],
   "seoTitle": "Bird Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Bird (Andritz) decanter centrifuge repair and rebuilds. Conveyor hard-surfacing, gearbox rebuilds, balancing, and testing.",
+  "seoDescription": "Bird (Andritz) decanter centrifuge repair and rebuilds. Conveyor hard-surfacing, gearbox rebuilds, balancing, and testing.",
   "todos": [
     "TODO(verify: legacy page advertises a 12-month warranty on Bird repairs — confirm current warranty terms before publishing)"
   ],

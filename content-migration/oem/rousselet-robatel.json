@@ -2,9 +2,9 @@
   "slug": "rousselet-robatel",
   "name": "Rousselet Robatel",
   "archiveUrl": null,
-  "answerBox": "Centrifuge World is an independent specialist that repairs, rebuilds, and supplies parts for Rousselet Robatel centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Rousselet Robatel machine to peak performance.",
-  "intro": "Rousselet Robatel centrifuges are used in pharmaceutical, fine chemical, and process separation applications. Centrifuge World provides independent repair, rebuild, and reverse-engineered parts support to keep these machines running at optimal efficiency.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Rousselet Robatel.",
+  "answerBox": "Centrifuge World is a specialist that repairs, rebuilds, and supplies parts for Rousselet Robatel centrifuges. Our Houston and Chicago service centers deliver full non-destructive inspection, structural welding, wear-part refitting, precision balancing, and reverse-engineered parts to restore your Rousselet Robatel machine to peak performance.",
+  "intro": "Rousselet Robatel centrifuges are used in pharmaceutical, fine chemical, and process separation applications. Centrifuge World provides repair, rebuild, and reverse-engineered parts support to keep these machines running at optimal efficiency.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Rousselet Robatel.",
   "modelsServiced": [],
   "typesServiced": [
     "Basket centrifuge",
@@ -27,7 +27,7 @@
     "OEM-equivalent parts for your Rousselet Robatel centrifuge are available from Centrifuge World. When a part is hard to source or carries a long lead time, our shop can reverse engineer and fabricate it, frequently turning parts around in a matter of days. For emergency breakdowns, rush service is available around the clock."
   ],
   "faqs": [
-    { "question": "Does Centrifuge World service Rousselet Robatel centrifuges?", "answer": "Yes. As an independent specialist, we repair and rebuild Rousselet Robatel centrifuges at our Houston and Chicago service centers, including non-destructive inspection, welding, wear-part replacement, and balancing." },
+    { "question": "Does Centrifuge World service Rousselet Robatel centrifuges?", "answer": "Yes. As a specialist, we repair and rebuild Rousselet Robatel centrifuges at our Houston and Chicago service centers, including non-destructive inspection, welding, wear-part replacement, and balancing." },
     { "question": "Can you supply parts for a Rousselet Robatel centrifuge?", "answer": "We supply OEM-equivalent parts and can reverse engineer and fabricate hard-to-find or long-lead components in-house, often within days." },
     { "question": "What types of Rousselet Robatel machines do you repair?", "answer": "We service filtering and extraction machines, including basket centrifuges, peeler centrifuges, and centrifugal extractors. Contact us with your model to confirm scope." }
   ],
@@ -44,7 +44,7 @@
     { "label": "Pharmaceutical", "href": "/industries/pharmaceutical" }
   ],
   "seoTitle": "Rousselet Robatel Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Rousselet Robatel centrifuge repair, rebuild, and parts for basket, peeler, and extraction machines. Inspection, welding, and balancing.",
+  "seoDescription": "Rousselet Robatel centrifuge repair, rebuild, and parts for basket, peeler, and extraction machines. Inspection, welding, and balancing.",
   "todos": [
     "TODO(verify: no Wayback snapshot existed for /rousselet-robatel/; page built from standard sections)",
     "TODO(verify: confirm Rousselet Robatel model designations and which centrifuge types Centrifuge World actually services before publishing typesServiced)"

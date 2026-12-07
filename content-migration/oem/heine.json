@@ -2,9 +2,9 @@
   "slug": "heine",
   "name": "Heine",
   "archiveUrl": "https://web.archive.org/web/20240715163826/https://centrifuge.com/heine/",
-  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Heine basket centrifuges. As an independent specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your Heine equipment at our Houston, Texas and Chicago, Illinois service centers, with rush support for emergency breakdowns.",
+  "answerBox": "Centrifuge World repairs, rebuilds, and supplies parts for Heine basket centrifuges. As a specialist serving industry since 1939, we inspect, recondition, weld-repair, balance, and test your Heine equipment at our Houston, Texas and Chicago, Illinois service centers, with rush support for emergency breakdowns.",
   "intro": "Centrifuge World provides comprehensive repair, rebuild, and parts services for Heine basket centrifuges, restoring high efficiency and optimal performance while reducing process downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Heine.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Heine.",
   "modelsServiced": [],
   "typesServiced": ["Basket"],
   "capabilities": [
@@ -41,7 +41,7 @@
     {"label": "Chemical", "href": "/industries/chemical/"}
   ],
   "seoTitle": "Heine Centrifuge Repair | Centrifuge World",
-  "seoDescription": "Independent Heine basket centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago.",
+  "seoDescription": "Heine basket centrifuge repair, rebuilds, and parts. Inspection, weld repair, balancing, and testing in Houston and Chicago.",
   "todos": [
     "TODO(verify: no specific Heine model numbers were listed on the legacy page; confirm the Heine centrifuge series serviced before adding models)"
   ],

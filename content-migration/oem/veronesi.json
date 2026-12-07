@@ -3,8 +3,8 @@
   "name": "Veronesi",
   "archiveUrl": null,
   "answerBox": "Centrifuge World repairs and rebuilds Veronesi industrial centrifuges at our US service centers in Houston and Chicago. Since 1939 our engineers have delivered inspection, non-destructive testing, rotating-assembly rebuilds, precision balancing, and reverse-engineered replacement parts to restore Veronesi equipment to peak separation performance and reduce unplanned process downtime.",
-  "intro": "Centrifuge World keeps Veronesi industrial centrifuges running long after their original service life. As an independent centrifuge repair and rebuild specialist since 1939, we inspect, repair, rebuild, and supply parts for Veronesi machines from our Houston, Texas and Chicago, Illinois shops, restoring separation performance and reducing downtime.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Veronesi.",
+  "intro": "Centrifuge World keeps Veronesi industrial centrifuges running long after their original service life. As a centrifuge repair and rebuild specialist since 1939, we inspect, repair, rebuild, and supply parts for Veronesi machines from our Houston, Texas and Chicago, Illinois shops, restoring separation performance and reducing downtime.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Veronesi.",
   "modelsServiced": [],
   "typesServiced": [],
   "capabilities": [
@@ -39,7 +39,7 @@
   "faqs": [
     {
       "question": "Who repairs Veronesi centrifuges?",
-      "answer": "Centrifuge World repairs Veronesi industrial centrifuges as an independent specialist. We are not the OEM, but we have serviced comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
+      "answer": "Centrifuge World repairs Veronesi industrial centrifuges as a specialist. We are not the OEM, but we have serviced comparable industrial centrifuges since 1939 from our Houston and Chicago facilities."
     },
     {
       "question": "Can you supply parts for a Veronesi centrifuge?",
@@ -63,7 +63,7 @@
     { "label": "Chemical Processing", "href": "/industries/chemical/" }
   ],
   "seoTitle": "Veronesi Centrifuge Repair & Rebuild | Centrifuge World",
-  "seoDescription": "Independent Veronesi centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service in the US.",
+  "seoDescription": "Veronesi centrifuge repair and rebuilds since 1939. Inspection, balancing, parts fabrication and 24/7 emergency service in the US.",
   "todos": [
     "TODO(verify: confirm brand spelling with client — legacy site spells it \"Varonesi\"; page published here as \"Veronesi\". Keep the legacy /varonesi/ slug in the redirect map either way)",
     "TODO(verify: confirm the Veronesi centrifuge types and any specific models the client services; no legacy content was available to source these)",

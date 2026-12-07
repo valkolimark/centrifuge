@@ -2,9 +2,9 @@
   "slug": "heinkel",
   "name": "Heinkel",
   "archiveUrl": "http://web.archive.org/web/20240525162702/https://centrifuge.com/heinkel/",
-  "answerBox": "Centrifuge World repairs and rebuilds Heinkel centrifuges, including peeler and basket-type filtering machines. As an independent specialist, we inspect each machine, weld and machine worn components, refit wear parts, and dynamically balance and test-run the assembly at our Houston and Chicago service centers to restore performance and reduce downtime.",
-  "intro": "Heinkel filtering centrifuges, including peeler and inverting-filter designs, are used for high-value solids recovery in pharmaceutical, fine-chemical and process applications. Centrifuge World is an independent repair and rebuild specialist that keeps this equipment running when parts and factory support are hard to source.",
-  "disclosure": "Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with Heinkel.",
+  "answerBox": "Centrifuge World repairs and rebuilds Heinkel centrifuges, including peeler and basket-type filtering machines. As a specialist, we inspect each machine, weld and machine worn components, refit wear parts, and dynamically balance and test-run the assembly at our Houston and Chicago service centers to restore performance and reduce downtime.",
+  "intro": "Heinkel filtering centrifuges, including peeler and inverting-filter designs, are used for high-value solids recovery in pharmaceutical, fine-chemical and process applications. Centrifuge World is a repair and rebuild specialist that keeps this equipment running when parts and factory support are hard to source.",
+  "disclosure": "Centrifuge World is a repair and rebuild specialist. We are not affiliated with Heinkel.",
   "modelsServiced": [],
   "typesServiced": [
     "Peeler centrifuges",
@@ -43,7 +43,7 @@
   "faqs": [
     {
       "question": "Who repairs Heinkel centrifuges?",
-      "answer": "Centrifuge World repairs and rebuilds Heinkel filtering centrifuges, including peeler and basket-type machines, as an independent specialist. We inspect, weld, machine, balance and reassemble these machines at our Houston and Chicago service centers."
+      "answer": "Centrifuge World repairs and rebuilds Heinkel filtering centrifuges, including peeler and basket-type machines, as a specialist. We inspect, weld, machine, balance and reassemble these machines at our Houston and Chicago service centers."
     },
     {
       "question": "Can you rebuild a Heinkel peeler centrifuge?",
@@ -91,7 +91,7 @@
     }
   ],
   "seoTitle": "Heinkel Centrifuge Repair & Rebuilds | Centrifuge World",
-  "seoDescription": "Independent Heinkel centrifuge repair and rebuilds for peeler and basket filtering machines. Inspection, balancing, parts fabrication and rush service.",
+  "seoDescription": "Heinkel centrifuge repair and rebuilds for peeler and basket filtering machines. Inspection, balancing, parts fabrication and rush service.",
   "todos": [
     "TODO(verify: specific Heinkel model designations serviced, e.g. inverting-filter HF series)",
     "TODO(verify: whether Heinkel inverting filter centrifuges are within service scope)"
