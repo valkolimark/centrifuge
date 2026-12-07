@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return buildMetadata(
     {
       title: c?.seoTitle || `${brand.name} Centrifuge Repair | Centrifuge World`,
-      description: c?.seoDescription || `Independent repair and rebuilding of ${brand.name} centrifuges by Centrifuge World.`,
+      description: c?.seoDescription || `Repair and rebuilding of ${brand.name} centrifuges by Centrifuge World.`,
       // Publish (indexable) once we have real harvested content; stubs stay noindex.
       noindex: !c,
     },
@@ -74,7 +74,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
     `Centrifuge World repairs and rebuilds ${name} centrifuges. Since 1939 we have serviced 45+ OEM brands with in-shop repair, field service, balancing, and parts fabrication, backed by a 24/7 emergency line.`
   const disclosure =
     c?.disclosure ||
-    `Centrifuge World is an independent repair and rebuild specialist. We are not affiliated with ${name}.`
+    `Centrifuge World is a repair and rebuild specialist. We are not affiliated with ${name}.`
   const usedCat = usedCategoryFor(c?.typesServiced)
   const buyFaq = {
     question: `Can I buy or sell a used ${name} centrifuge?`,
@@ -119,7 +119,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
         variant="interior"
         eyebrow="Brands we service"
         title={`${name} centrifuge repair & rebuilds`}
-        subtitle={c?.intro || 'Independent repair, rebuilds, balancing, and parts for your machine.'}
+        subtitle={c?.intro || 'Repair, rebuilds, balancing, and parts for your machine.'}
         image={hero}
       />
 

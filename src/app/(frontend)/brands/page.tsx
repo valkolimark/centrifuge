@@ -9,7 +9,7 @@ import { buildMetadata } from '@/lib/seo'
 
 // Interim brands index (Cycle 2). The full A–Z filterable library is Cycle 3.
 export const metadata: Metadata = buildMetadata(
-  { title: 'Centrifuge Repair by Brand — 45+ OEMs | Centrifuge World', description: 'Independent repair and rebuilding for 45+ centrifuge brands including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg.' },
+  { title: 'Centrifuge Repair by Brand — 45+ OEMs | Centrifuge World', description: 'Repair and rebuilding for 45+ centrifuge brands including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg.' },
   '/brands/',
 )
 
@@ -22,7 +22,7 @@ export default function BrandsIndex() {
         <div className="max-w-2xl">
           <h1>Centrifuge repair by brand</h1>
           <p className="mt-3 text-steel-700">
-            We are an independent specialist servicing 45+ OEM centrifuge brands. Featured brands:{' '}
+            We are a specialist servicing 45+ OEM centrifuge brands. Featured brands:{' '}
             {featuredBrands.map((b) => b.name).join(', ')}.
           </p>
         </div>

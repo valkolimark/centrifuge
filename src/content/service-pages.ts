@@ -126,7 +126,7 @@ export const SERVICE_PAGE_EXTRAS: Record<string, ServicePageExtras> = {
       {
         heading: 'One repair shop for every brand and model',
         body: [
-          'Centrifuge World is an independent repair and rebuild specialist. We are not tied to one manufacturer, so we repair the machine you own, whatever nameplate is on it. That covers current production models, machines that are decades old, and brands that have been merged, renamed, or discontinued.',
+          'Centrifuge World is a repair and rebuild specialist. We are not tied to one manufacturer, so we repair the machine you own, whatever nameplate is on it. That covers current production models, machines that are decades old, and brands that have been merged, renamed, or discontinued.',
           'When a manufacturer no longer supports a model, or quotes a parts lead time your production cannot absorb, we reverse-engineer the part and machine it in our own shop. For a plant with a mixed fleet, that means one vendor, one process, and one set of repair records for every centrifuge on site.',
         ],
         links: [
