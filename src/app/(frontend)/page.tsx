@@ -65,7 +65,7 @@ const PROCESS = [
 
 const WHY = [
   { title: 'Serving industry since 1939', body: 'Decades of centrifuge repair and rebuild experience across every major machine type.' },
-  { title: 'Independent — every brand', body: 'We service 45+ OEM brands, not a single manufacturer, so you get one shop for your whole fleet.' },
+  { title: 'Many Brands, One Group', body: 'We service 45+ OEM brands, not a single manufacturer, so you get one shop for your whole fleet.' },
   { title: 'In-house machining', body: 'We fabricate wear parts and hard-surfacing ourselves, so long OEM lead times don’t keep you down.' },
   { title: 'Balanced & test-run', body: 'Every rotating assembly is dynamically balanced and verified before it ships.' },
   { title: '24/7 emergency response', body: 'On-call technicians and expedited shop turnaround when production is stopped.' },
@@ -90,7 +90,7 @@ const HOME_FAQS = [
   {
     question: 'Do you work on brands other than the original manufacturer?',
     answer:
-      'Yes. Centrifuge World is an independent repair and rebuild specialist servicing 45+ OEM brands, including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg.',
+      'Yes. Centrifuge World is a repair and rebuild specialist servicing 45+ OEM brands, including Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and Flottweg.',
   },
   {
     question: 'How much can a rebuild save versus a new machine?',
