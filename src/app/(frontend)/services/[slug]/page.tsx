@@ -469,7 +469,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </li>
             </ul>
             <p className="mt-5 max-w-3xl text-sm text-steel-500">
-              Centrifuge World is an independent repair and rebuild specialist and is not affiliated with these
+              Centrifuge World is a repair and rebuild specialist and is not affiliated with these
               manufacturers. Brand names identify the equipment we service.
             </p>
           </div>

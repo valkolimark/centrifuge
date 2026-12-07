@@ -262,7 +262,7 @@ export const emailLandingPages: Record<string, EmailLandingContent> = {
         "items": [
           "**Maintenance managers:** repair or rebuild, plus parts and field service, from one shop.",
           "**Engineering managers:** one shop for decanter, basket, disc-stack, pusher and peeler designs.",
-          "**Plant managers:** an independent shop with in-house fabrication behind the rebuild, part of a group operating since 1939.",
+          "**Plant managers:** a shop with in-house fabrication behind the rebuild, part of a group operating since 1939.",
           "**Purchasing managers:** one supplier across more than 45 centrifuge brands."
         ]
       },

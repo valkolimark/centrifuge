@@ -41,7 +41,7 @@ const sections: LegalSection[] = [
         The site content, including text, graphics, logos, and images, is owned by or licensed to{' '}
         {org.name} and is protected by applicable intellectual-property laws. Brand names and marks
         referenced on the site are the property of their respective owners; we service equipment from
-        those manufacturers as an independent specialist and are not affiliated with them.
+        those manufacturers as a specialist and are not affiliated with them.
       </p>
     ),
   },
