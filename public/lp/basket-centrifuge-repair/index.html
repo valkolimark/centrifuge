@@ -245,21 +245,70 @@ details[open] summary::after{transform:rotate(-135deg)}
  .sn{background:#11161C}
  .s4b-cta:hover{color:#11161C}
 }
+.chip--lt{border-color:var(--acc);color:var(--acc)}
+.s4-pair{margin-top:28px}
+.s4-pair .pair{align-items:flex-start}
+.s4-detail{margin-top:24px;max-width:360px}
+.s4-detail figcaption{color:var(--muted)}
+@media (max-width:679px){.s4-detail{margin-inline:auto}.s4-pair .pair{flex-direction:column;gap:20px}.s4-pair .pair-fig{flex:none!important;width:100%}}
+.s6--intro .s6-intro h2{margin-bottom:4px}
+.s6--intro .s6-intro p{margin-top:16px;max-width:48ch}
+@media (min-width:1024px){.s6-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:start}.s6--intro .gallery{margin-top:0}}
+.twoview{display:grid;gap:12px}
+.twoview .tv-cap{grid-column:1 / -1;margin-top:0}
+@media (max-width:679px){.twoview .tv .photo{max-height:150px;object-fit:cover;object-position:center}}
+@media (min-width:680px) and (max-width:1023px){.p-brevini-slewing-drives .hero .single .photo{max-height:480px;width:auto;max-width:100%;margin-inline:auto}}
+@media (min-width:680px) and (max-width:1023px){.pair--inset{flex-direction:column;align-items:center;gap:20px;max-width:520px}.pair--inset .pair-fig{flex:none!important;width:100%}}
+@media (max-width:679px){
+ .pair--inset{display:block;position:relative}
+ .pair--inset .pair-fig--after{width:100%}
+ .pair--inset .pair-fig--before{position:absolute;left:10px;bottom:44px;width:40%;z-index:2}
+ .pair--inset .pair-fig--before .photo{border:2px solid #FFFFFF;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+ .pair--inset .pair-fig--after figcaption{justify-content:flex-end}
+ .pair--inset .pair-fig--before figcaption{margin-top:6px}
+}
+@media (max-width:359px){.trigger{font-size:.9375rem;padding-inline:10px;white-space:nowrap}}
+@media (min-width:1024px){
+ .p-decanter-centrifuge-repair .hero--split .hero-grid{grid-template-columns:450px minmax(0,1fr);column-gap:48px}
+ .p-basket-centrifuge-repair .hero--split .hero-grid{grid-template-columns:minmax(0,6fr) minmax(0,6fr);column-gap:48px}
+ .hero--split .hero-grid{column-gap:48px}
+ .p-screw-and-barrel .hero--split .hero-grid{grid-template-areas:"media eyebrow" "media h1" "media support" "media cta" "media .";grid-template-rows:auto auto auto auto 1fr;row-gap:20px;grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+ .p-screw-and-barrel .twoview .tv--detail{max-width:540px}
+ .p-screw-and-barrel .hero-media{margin:0}
+}
+@media (min-width:1440px){
+ .p-decanter-centrifuge-repair .hero--split .hero-grid{grid-template-columns:520px minmax(0,1fr)}
+ .p-decanter-centrifuge-repair .hero--split .single{max-width:520px!important}
+}
+@media (min-width:1024px) and (max-width:1279px){
+ .p-baker-perkins-mixer-service .hero h1,.p-surplus-equipment .hero h1{font-size:48px}
+}
+@media (min-width:1024px){
+ .p-surplus-equipment .hero--split .hero-grid{grid-template-columns:minmax(0,5fr) minmax(480px,6fr)}
+ .p-baker-perkins-mixer-service .proof-grid,.p-screw-and-barrel .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p-baker-perkins-mixer-service .proof-grid li,.p-screw-and-barrel .proof-grid li{border-bottom:1px solid var(--line)}
+}
+@media (min-width:1280px){
+ .p-baker-perkins-mixer-service .proof-grid,.p-screw-and-barrel .proof-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.s4-pair--below{margin-top:40px}
+.s4-pair--below .pair{max-width:1120px;margin-inline:auto}
+@media (min-width:1600px){.p-gearbox-repair .hero .pair--inset{--ph:516px !important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you repair both manual and automatic basket centrifuges?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We repair top-discharge machines that are unloaded by hand, bottom-discharge machines with a plow, and peeler centrifuges that discharge with a knife while turning."}}, {"@type": "Question", "name": "Which basket centrifuge brands do you repair?", "acceptedAnswer": {"@type": "Answer", "text": "Every make. Tolhurst, Western States, Broadbent, Heinkel, Rousselet Robatel, Ametek, Ketema, and Sharples are among the basket machines we see most, and we service makes beyond that list."}}, {"@type": "Question", "name": "Can a cracked or corroded basket be repaired?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. It depends on the material, where the damage is, and how far it has gone. A basket is a safety-critical part, so we inspect it first and recommend replacement when a repair would not be sound."}}, {"@type": "Question", "name": "Can you make parts for an obsolete basket centrifuge?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We reverse-engineer and machine spindles, housings, plow parts, and other components in-house, and we replace baskets when the original can no longer be repaired."}}, {"@type": "Question", "name": "Why is my basket centrifuge vibrating?", "acceptedAnswer": {"@type": "Answer", "text": "Basket centrifuge vibration can come from an uneven cake caused by poor feed distribution or blinded filter media, a basket out of balance from corrosion or buildup, a bent spindle, worn bearings or worn suspension parts. Inspection shows which one it is."}}, {"@type": "Question", "name": "What should I send about a basket centrifuge repair?", "acceptedAnswer": {"@type": "Answer", "text": "Send the brand, model and serial number, the basket diameter and material if you know them, how the machine discharges, the symptoms, where it is, and photos of the nameplate and any visible damage. Call Centrifuge World at (800) 208-6075."}}]}</script>
 </head>
-<body class="b-cw" style="--pchars:9.5">
+<body class="b-cw p-basket-centrifuge-repair" style="--pchars:9.5">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-row">
 <a class="logo-chip" href="https://centrifuge.com/"><img src="assets/img/logo.png" width="313" height="96" alt="Centrifuge World"></a>
 <a class="top-tel" href="tel:+18002086075" data-cta-position="header"><span class="vh">Call toll-free </span>1 (800) 208-6075</a>
 </div></header>
 <main id="main">
-<section class="hero hero--stack" aria-labelledby="h1">
+<section class="hero hero--split" aria-labelledby="h1">
 <div class="wrap hero-grid">
 <p class="eyebrow">Centrifuge World</p>
 <h1 id="h1">Basket Centrifuge Repair</h1>
-<div class="hero-media"><div class="pair" style="--rs:2.4519;--ph:min(46vh, 480px, 592px)"><figure class="pair-fig" style="flex:1.3201 1 0"><picture><source type="image/webp" srcset="assets/img/cw-basket-before-480.webp 480w, assets/img/cw-basket-before-800.webp 800w, assets/img/cw-basket-before-1200.webp 1200w, assets/img/cw-basket-before-1600.webp 1600w" sizes="(min-width: 680px) calc(1.320 * min(46vh, 480px, 592px)), calc((100vw - 44px) * 0.538)"><img class="photo" src="assets/img/cw-basket-before-1200.jpg" width="1200" height="909" alt="Worn light green basket centrifuge on a shop floor, rigged with a chain, people in frame blurred" loading="eager" fetchpriority="high"></picture><figcaption><span class="chip">Before</span></figcaption></figure><figure class="pair-fig" style="flex:1.1318 1 0"><picture><source type="image/webp" srcset="assets/img/cw-basket-after-480.webp 480w, assets/img/cw-basket-after-800.webp 800w, assets/img/cw-basket-after-1200.webp 1200w, assets/img/cw-basket-after-1340.webp 1340w" sizes="(min-width: 680px) calc(1.132 * min(46vh, 480px, 592px)), calc((100vw - 44px) * 0.462)"><img class="photo" src="assets/img/cw-basket-after-1200.jpg" width="1200" height="1060" alt="Basket centrifuge repainted green, standing on a shop floor" loading="eager" fetchpriority="high"></picture><figcaption><span class="chip">After</span></figcaption></figure></div></div>
+<div class="hero-media"><figure class="single"><picture><source type="image/webp" srcset="assets/img/cw-basket-after-480.webp 480w, assets/img/cw-basket-after-800.webp 800w, assets/img/cw-basket-after-1200.webp 1200w, assets/img/cw-basket-after-1340.webp 1340w" sizes="(min-width: 1024px) min(680px, 56vw), (min-width: 680px) calc(100vw - 80px), calc(100vw - 32px)"><img class="photo" src="assets/img/cw-basket-after-1200.jpg" width="1200" height="1060" alt="Basket centrifuge repainted green, standing on a shop floor" loading="eager" fetchpriority="high"></picture></figure></div>
 <div class="hero-cta" id="hero-call"><a class="phone" href="tel:+18002086075" data-cta-position="hero"><span class="phone-label"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call toll-free</span></span><span class="phone-num">1 (800) 208-6075</span></a><a class="trigger" href="#quote" data-cta-position="hero_form">Request a Quote</a><p class="oncall">We are on call 24/7.</p></div>
 <div class="hero-support"><p>A basket centrifuge is only as good as its basket, its spindle, and its balance.</p></div>
 </div></section>
@@ -271,7 +320,7 @@ details[open] summary::after{transform:rotate(-135deg)}
 <p class="prefer">Prefer to talk? Call toll-free <a href="tel:+18002086075" data-cta-position="form_alt">1 (800) 208-6075</a></p></div><div class="ready"><h3>What to have ready for a basket repair</h3><ul class="checks"><li>Brand, model and serial number, if you know them</li><li>Photos of the nameplate and any visible damage</li><li>What it is doing, and how the machine discharges</li><li>Where the machine is (city and state)</li></ul></div></div></section>
 <section class="s4" aria-labelledby="s4-h"><div class="wrap s4-grid"><div class="s4-copy">
 <h2 id="s4-h">Do you repair basket centrifuges?</h2><p>Centrifuge World repairs and rebuilds basket centrifuges of every brand: top-discharge, bottom-discharge, and peeler machines with perforate or imperforate baskets.</p><p>We restore baskets, spindles, bearings, plows, brakes, and drives, then dynamically balance and test-run the machine so it returns to smooth, safe batch operation.</p></div>
-<div class="s4-spec"><table class="spec" aria-labelledby="s4-h"><tbody><tr><th scope="row">Basket</th><td>Baskets checked for cracks, corrosion, and distortion, then repaired where that is sound or replaced where it is not.</td></tr><tr><th scope="row">Shop work</th><td>Baskets, spindles, bearings, plows, and drives rebuilt in our own shop</td></tr><tr><th scope="row">Balance</th><td>Every repaired basket balanced on a hard-bearing machine.</td></tr><tr><th scope="row">Test run</th><td>The assembled machine run and its vibration verified before it ships.</td></tr></tbody></table></div></div></section>
+<div class="s4-spec"><table class="spec" aria-labelledby="s4-h"><tbody><tr><th scope="row">Basket</th><td>Baskets checked for cracks, corrosion, and distortion, then repaired where that is sound or replaced where it is not.</td></tr><tr><th scope="row">Shop work</th><td>Baskets, spindles, bearings, plows, and drives rebuilt in our own shop</td></tr><tr><th scope="row">Balance</th><td>Every repaired basket balanced on a hard-bearing machine.</td></tr><tr><th scope="row">Test run</th><td>The assembled machine run and its vibration verified before it ships.</td></tr></tbody></table></div></div><figure class="s4-pair s4-pair--below"><div class="pair" style="--rs:2.4519;--ph:min(46vh, 480px, 592px)"><figure class="pair-fig" style="flex:1.3201 1 0"><picture><source type="image/webp" srcset="assets/img/cw-basket-before-480.webp 480w, assets/img/cw-basket-before-800.webp 800w, assets/img/cw-basket-before-1200.webp 1200w, assets/img/cw-basket-before-1600.webp 1600w" sizes="(min-width: 1024px) 580px, (min-width: 680px) calc((100vw - 80px) * 0.54), calc(100vw - 32px)"><img class="photo" src="assets/img/cw-basket-before-1200.jpg" width="1200" height="909" alt="Worn light green basket centrifuge on a shop floor, rigged with a chain, people in frame blurred" loading="lazy" decoding="async"></picture><figcaption><span class="chip chip--lt">Before</span></figcaption></figure><figure class="pair-fig" style="flex:1.1318 1 0"><picture><source type="image/webp" srcset="assets/img/cw-basket-after-480.webp 480w, assets/img/cw-basket-after-800.webp 800w, assets/img/cw-basket-after-1200.webp 1200w, assets/img/cw-basket-after-1340.webp 1340w" sizes="(min-width: 1024px) 500px, (min-width: 680px) calc((100vw - 80px) * 0.46), calc(100vw - 32px)"><img class="photo" src="assets/img/cw-basket-after-1200.jpg" width="1200" height="1060" alt="Basket centrifuge repainted green, standing on a shop floor" loading="lazy" decoding="async"></picture><figcaption><span class="chip chip--lt">After</span></figcaption></figure></div></figure></section>
 <section class="s5" aria-labelledby="s5-h"><div class="wrap"><h2 id="s5-h">How it works</h2><ol class="rail n4"><li><span class="sn">01</span><h3>Inspect</h3><p>Full teardown inspection and failure analysis to find the root cause.</p></li><li><span class="sn">02</span><h3>Rebuild</h3><p>Repair or rebuild worn components to restore OEM performance.</p></li><li><span class="sn">03</span><h3>Test</h3><p>Run-test to verify vibration and performance before shipment.</p></li><li><span class="sn">04</span><h3>Return</h3><p>Documented, crated, and returned ready to install.</p></li></ol></div></section>
 <section class="s7" aria-labelledby="s7-h"><div class="wrap s7-grid"><h2 id="s7-h">FAQs</h2><div class="faq"><details><summary><span>Do you repair both manual and automatic basket centrifuges?</span></summary><div class="ans"><p>Yes. We repair top-discharge machines that are unloaded by hand, bottom-discharge machines with a plow, and peeler centrifuges that discharge with a knife while turning.</p></div></details><details><summary><span>Which basket centrifuge brands do you repair?</span></summary><div class="ans"><p>Every make. Tolhurst, Western States, Broadbent, Heinkel, Rousselet Robatel, Ametek, Ketema, and Sharples are among the basket machines we see most, and we service makes beyond that list.</p><p class="na">Not affiliated with or endorsed by Tolhurst, Western States, Broadbent, Heinkel, Rousselet Robatel, Ametek, Ketema or Sharples.</p></div></details><details><summary><span>Can a cracked or corroded basket be repaired?</span></summary><div class="ans"><p>Sometimes. It depends on the material, where the damage is, and how far it has gone. A basket is a safety-critical part, so we inspect it first and recommend replacement when a repair would not be sound.</p></div></details><details><summary><span>Can you make parts for an obsolete basket centrifuge?</span></summary><div class="ans"><p>Yes. We reverse-engineer and machine spindles, housings, plow parts, and other components in-house, and we replace baskets when the original can no longer be repaired.</p></div></details><details><summary><span>Why is my basket centrifuge vibrating?</span></summary><div class="ans"><p>Basket centrifuge vibration can come from an uneven cake caused by poor feed distribution or blinded filter media, a basket out of balance from corrosion or buildup, a bent spindle, worn bearings or worn suspension parts. Inspection shows which one it is.</p></div></details><details><summary><span>What should I send about a basket centrifuge repair?</span></summary><div class="ans"><p>Send the brand, model and serial number, the basket diameter and material if you know them, how the machine discharges, the symptoms, where it is, and photos of the nameplate and any visible damage. Call Centrifuge World at (800) 208-6075.</p></div></details></div></div></section>
 <section class="s8" aria-labelledby="s8-h" id="closing"><div class="wrap"><div class="band"><h2 id="s8-h">Ready to get your centrifuge back in service?</h2><div class="band-cta"><a class="phone" href="tel:+18002086075" data-cta-position="closing"><span class="phone-label"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call toll-free</span></span><span class="phone-num">1 (800) 208-6075</span></a><a class="s8-link" href="#quote" data-cta-position="closing_form">Request a Quote</a></div></div></div></section>
@@ -279,7 +328,7 @@ details[open] summary::after{transform:rotate(-135deg)}
 <footer class="foot"><div class="wrap">
 <div class="locs">
 <div class="loc"><h2 class="fh">Chicago Location</h2><p>9212 Cherry Ave, Franklin Park, IL 60131</p><p>T 1-773-617-0937</p><img class="map" src="assets/img/map-chicago.webp" width="800" height="564" alt="Map of the Chicago area" loading="lazy" decoding="async"></div>
-<div class="loc"><h2 class="fh">Houston Location</h2><p>7650 CR 48 unit C, Rosharon, TX 77583</p><p><a href="tel:+18002086075" data-cta-position="footer">T 1 (800) 208-6075</a></p><img class="map" src="assets/img/map-houston.webp" width="800" height="564" alt="Map of the Houston area" loading="lazy" decoding="async"></div>
+<div class="loc"><h2 class="fh">Houston Location</h2><p>7650 CR 48 unit C, Rosharon, TX 77583</p><p>T 1 (800) 208-6075</p><img class="map" src="assets/img/map-houston.webp" width="800" height="564" alt="Map of the Houston area" loading="lazy" decoding="async"></div>
 </div>
 <div class="foot-meta"><p><a class="foot-tel" href="tel:+18002086075" data-cta-position="footer_tollfree">Toll-free 1 (800) 208-6075</a></p>
 <p class="copy">© Centrifuge World · Since 1939</p></div></div></footer>
