@@ -51,14 +51,12 @@ h2{font-size:clamp(1.625rem,1.2rem + 1.8vw,2.5rem);line-height:1.12;letter-spaci
 h3{font-size:clamp(1.125rem,1rem + .5vw,1.3125rem);line-height:1.25;font-weight:700}
 p{margin:0}
 .fine{font-size:.875rem;color:var(--muted);margin-top:16px;max-width:72ch}
-/* S0 header: part of the stage */
 .top{background:var(--stage);color:#FFFFFF;border-bottom:1px solid var(--dots)}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
 .logo-chip{display:flex;align-items:center;background:#FFFFFF;border-radius:var(--r-btn);padding:6px 10px;min-height:44px}
 .logo-chip img{height:32px;width:auto}
 .top-tel{color:#FFFFFF;text-decoration:none;font-weight:800;font-size:1rem;font-variant-numeric:lining-nums tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;white-space:nowrap}
 .top-tel:hover{text-decoration:underline}
-/* S1 hero stage */
 .hero{background-color:var(--stage);color:#FFFFFF;padding-block:24px clamp(40px,6vw,72px);}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "h1" "media" "cta" "support";gap:16px}
 .eyebrow{grid-area:eyebrow;font-size:.8125rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--eb);display:flex;align-items:center;gap:10px}
@@ -105,7 +103,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
  .hero-support{font-size:1.0625rem}
 }
 @media (min-width:1024px){body{font-size:1.0625rem}}
-/* entrance: one hero entrance only */
 @media (prefers-reduced-motion:no-preference){
  .hero-media{animation:lift .45s cubic-bezier(.22,1,.36,1) both}
  .hero h1,.hero .eyebrow{animation:lift .45s cubic-bezier(.22,1,.36,1) .08s both}
@@ -113,7 +110,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
  @keyframes lift{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-/* S2 proof */
 .proof{background:var(--bg);border-bottom:1px solid var(--line)}
 .proof-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr}
 .proof-grid li{padding:20px 12px 20px 0;display:flex;flex-direction:column;gap:4px;border-bottom:1px solid var(--line)}
@@ -130,7 +126,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
  .proof-grid.n3 li:nth-child(2){border-bottom:0}
  .proof-grid li:first-child{border-left:0;padding-left:0}
 }
-/* S3 form section */
 .s3{background:var(--alt);padding-block:var(--sec)}
 .s3-grid{display:grid;gap:32px}
 .panel{background:#FFFFFF;color:#1D1D2B;border-radius:var(--r-card);padding:20px;box-shadow:var(--shadow);min-width:0}
@@ -160,7 +155,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
  .s3--solo .panel{grid-column:1;max-width:760px}
  .cog-wrap{min-height:690px}
 }
-/* Cognito seamless embed: scoped styling within Cognito's limits (doc section 5). Fields are never hidden or reordered. */
 .cog-wrap .cog-form,.cog-wrap .cog-form *{font-family:var(--ff)}
 .cog-wrap .cog-label{font-weight:700;color:#1D1D2B}
 .cog-wrap input:not([type=checkbox]):not([type=radio]):not([type=file]),.cog-wrap select{height:48px!important}
@@ -170,7 +164,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
 .cog-wrap .cog-button--submit:hover{background:var(--callh)!important}
 .cog-wrap .cog-error-message{color:#B42318!important;font-size:14px!important}
 @media (max-width:679px){.cog-wrap .cog-button--submit,.cog-wrap button[type=submit]{width:100%!important}.cog-wrap .cog-button-group,.cog-wrap .cog-page__navigation{display:block!important}}
-/* S4 */
 .s4{padding-block:var(--sec)}
 .s4-grid{display:grid;gap:32px}
 .s4-copy p{margin-top:16px;max-width:62ch}
@@ -180,7 +173,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
 .spec th{font-size:.8125rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-right:16px;width:38%}
 @media (max-width:479px){.spec th,.spec td{display:block;width:auto}.spec td{border-top:0;padding-top:0}.spec th{padding-bottom:4px}}
 @media (min-width:1024px){.s4-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}}
-/* S4b buyer path (GF) */
 .s4b{background:var(--bg);padding-block:64px;border-top:1px solid var(--line)}
 .s4b-grid{display:grid;gap:24px}
 .eyebrow-dark{font-size:.8125rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
@@ -190,7 +182,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
 .s4b-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
 .s4b-list li{padding:12px 8px 12px 0;border-bottom:1px solid var(--line);font-weight:700}
 @media (min-width:1024px){.s4b-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}.s4b-list{grid-template-columns:repeat(3,1fr)}}
-/* S5 */
 .s5{background:var(--alt);padding-block:64px}
 .rail{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:0;counter-reset:s}
 .rail li{position:relative;padding:0 0 28px 64px;border-left:2px solid var(--line);margin-left:20px}
@@ -206,7 +197,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
  .rail li:last-child{border-top-color:var(--line)}
  .sn{left:0;top:-21px}
 }
-/* S6 */
 .s4 + .s6{border-top:1px solid var(--line)}
 .s6{padding-block:var(--sec)}
 .gallery{margin-top:32px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
@@ -218,7 +208,6 @@ figcaption{font-size:.875rem;line-height:1.45;margin-top:8px}
 }
 .gallery figure{min-width:0}
 .gallery.n1{max-width:463px}
-/* S7 */
 .s7{background:var(--alt);padding-block:var(--sec)}
 .s7-grid{display:grid;gap:24px}
 .faq{border-top:1px solid var(--line)}
@@ -230,13 +219,11 @@ details[open] summary::after{transform:rotate(-135deg)}
 .ans{padding:0 0 20px}
 .ans p{max-width:68ch;color:var(--muted)}
 @media (min-width:1024px){.s7-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}}
-/* S8 */
 .s8{padding-block:var(--sec)}
 .band{background:var(--stage);color:#FFFFFF;border-radius:var(--r-card);padding:clamp(24px,5vw,56px);display:grid;gap:24px}
 .band-cta{container-type:inline-size;display:flex;flex-direction:column;gap:12px}
 .s8-link{color:#FFFFFF;display:inline-flex;align-items:center;min-height:44px}
 @media (min-width:1024px){.band{grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center}}
-/* S9 footer */
 .foot{border-top:1px solid var(--line);padding-block:48px 96px;font-size:1rem}
 .locs{display:grid;gap:32px}
 .fh{font-size:1.125rem;margin-bottom:8px}
@@ -247,11 +234,9 @@ details[open] summary::after{transform:rotate(-135deg)}
 .notaff,.copy{font-size:.875rem;color:var(--muted)}
 @media (min-width:680px){.locs{grid-template-columns:1fr 1fr}.foot{padding-bottom:48px}}
 @media (max-width:399px){.phone{--pp:8px}.phone-num{letter-spacing:-.02em}}
-/* sticky mobile call bar */
 .sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--call);color:#FFFFFF;text-decoration:none;font-weight:800;font-size:1.0625rem;font-variant-numeric:lining-nums tabular-nums}
 .sticky-call[hidden]{display:none}
 @media (min-width:680px){.sticky-call{display:none!important}}
-/* dark mode: light sections only; the stage keeps its brand color */
 @media (prefers-color-scheme:dark){
  :root{--ink:#E9EDF2;--muted:#AAB4BF;--line:#2A3440;--bg:#11161C;--alt:#1A2129;--acc:#7CC4EC}
  .panel{background:#FFFFFF}
@@ -301,20 +286,16 @@ details[open] summary::after{transform:rotate(-135deg)}
 <a class="sticky-call" id="sticky-call" href="tel:+18002086075" data-cta-position="sticky" hidden><svg class="ico" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call toll-free 1 (800) 208-6075</span></a>
 <script nowprocket>
 (function(){'use strict';
-/* lead_created helper (DRAFT from pixel.md). Inert until the Pixel base snippet runs with a real ID: it only fires when window.oaiq exists.
-   Counting tel: clicks as lead_created is OUR choice (Mark via Nehemiah, Dec 14); OpenAI's doc has no phone event. */
 var last=0;
 function fireLead(){var n=Date.now();if(n-last<3000)return;last=n;if(typeof window.oaiq!=='function')return;try{window.oaiq('measure','lead_created',{type:'customer_action'})}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="tel:"]'):null;if(a)fireLead()},true);
 var COG=1;
-/* UTM capture and Cognito prefill (internal field names, case sensitive), as on the Nov 30 pages */
 var K=['utm_source','utm_medium','utm_campaign','utm_content'],u={},q=new URLSearchParams(location.search);
 K.forEach(function(k){var v=q.get(k);try{if(v)sessionStorage.setItem('lp_'+k,v);else v=sessionStorage.getItem('lp_'+k)}catch(e){}u[k]=v||''});
 function payload(){var p={},map={utm_source:'Utmsource',utm_medium:'Utmmedium',utm_campaign:'Utmcampaign',utm_content:'Utmcontent'};K.forEach(function(k){if(u[k])p[map[k]]=u[k]});return p}
 function prefill(){var d=payload();if(!Object.keys(d).length)return;try{if(window.Cognito&&typeof Cognito.prefill==='function')Cognito.prefill(d)}catch(e){}}
 function bind(){if(window.Cognito&&typeof Cognito.on==='function'){prefill();Cognito.on('ready',prefill);Cognito.on('afterSubmit',fireLead);return true}return false}
 if(COG&&!bind()){var t=0,iv=setInterval(function(){if(bind()||++t>40)clearInterval(iv)},500)}
-/* sticky call bar: below 680 only; shows after the hero phone leaves view; hides while the form section or closing band is in view */
 var bar=document.getElementById('sticky-call'),hero=document.getElementById('hero-call'),s3=document.getElementById('quote'),s8=document.getElementById('closing');
 if(bar&&hero&&'IntersectionObserver' in window){
  var st={hero:true,s3:false,s8:false};
