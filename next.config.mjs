@@ -1,5 +1,5 @@
 import { withPayload } from '@payloadcms/next/withPayload'
-import { securityHeaders } from './src/lib/security-headers.mjs'
+import { securityHeaders, lpSecurityHeaders } from './src/lib/security-headers.mjs'
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -45,10 +45,27 @@ const nextConfig = {
   async headers() {
     return [
       {
-        source: '/:path*',
+        // Everything except the ChatGPT Ads landing pages (/lp/), which carry their own CSP below.
+        source: '/:path((?!lp/).*)',
         headers: securityHeaders,
       },
+      {
+        // Staged ChatGPT Ads landing pages (static HTML in public/lp/). Preview only, never indexed.
+        source: '/lp/:path*',
+        headers: lpSecurityHeaders,
+      },
     ]
+  },
+  async rewrites() {
+    // Static, self-contained landing pages in public/lp/<slug>/index.html served at /lp/<slug>/.
+    return {
+      beforeFiles: [
+        { source: '/lp/decanter-centrifuge-repair/', destination: '/lp/decanter-centrifuge-repair/index.html' },
+        { source: '/lp/basket-centrifuge-repair/', destination: '/lp/basket-centrifuge-repair/index.html' },
+      ],
+      afterFiles: [],
+      fallback: [],
+    }
   },
   async redirects() {
     // Retired HubSpot/SiteGround subdomains → their equivalent on the main site. Each host is
