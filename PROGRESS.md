@@ -226,7 +226,11 @@ errors are unchanged); lint clean; the simulator runs in a same-origin iframe at
 width with no script errors; the page wheel scrolls past it; hover names parts; the web
 bundle passes the identifier scan.
 
-**Not verified:** the page itself in `next dev`. Starting dev against the configured
-database stopped at a Payload schema-push prompt ("delete login_attempts / lock_until
-columns in users"). It was declined, nothing was pushed, and dev was not run again.
-Lighthouse not run; the facade adds only a lazy poster image before the click.
+**Verified in `next dev` with the database URLs pointed at a closed local port** (the JSON
+fallback, so no Neon connection and no schema push are possible): one H1; the section renders;
+clicking the button fires `cta_click` and loads the simulator; no page errors; no horizontal
+overflow at 390 px.
+
+**Do not run plain `next dev` with `.env.local` as it is.** It points at the Neon database, and
+`push: true` in dev offers to drop `users.login_attempts` / `lock_until`. Use a Neon dev branch,
+or override the DB variables as above. Lighthouse not run.

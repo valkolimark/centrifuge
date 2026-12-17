@@ -50,11 +50,12 @@ export function InteractiveFacade({ item, location, className }: { item: Interac
               className="object-cover"
             />
             <span className="absolute inset-0 bg-blue-deep/20 transition-colors group-hover:bg-blue-deep/10" />
-            <span className="absolute left-1/2 top-1/2 inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-pill bg-blue px-5 py-3 font-semibold text-white shadow-lg transition-transform group-hover:scale-105">
+            <span className="absolute left-1/2 top-1/2 inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 whitespace-nowrap rounded-pill bg-blue px-4 py-2 text-sm font-semibold text-white sm:px-5 sm:py-3 sm:text-base shadow-lg transition-transform group-hover:scale-105">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M8 5v14l11-7z" />
               </svg>
-              Launch interactive 3D model
+              <span className="sm:hidden">Launch 3D model</span>
+              <span className="hidden sm:inline">Launch interactive 3D model</span>
             </span>
           </button>
         )}
