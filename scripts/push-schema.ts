@@ -1,6 +1,6 @@
 // Boots Payload once so drizzle pushes the current schema to Neon (creates the
 // new `inventory` table). Additive-only, so the push is non-interactive.
-// Run: pnpm tsx scripts/push-schema.ts   (reads .env.local)
+// Run: PAYLOAD_PUSH=1 pnpm tsx scripts/push-schema.ts   (reads .env.local; push is opt-in, see payload.config.ts)
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -24,6 +24,10 @@ function loadEnv() {
 
 async function main() {
   loadEnv()
+  if (process.env.PAYLOAD_PUSH !== '1') {
+    console.error('Schema push is opt-in: rerun with PAYLOAD_PUSH=1 (and check which database .env.local points at).')
+    process.exit(1)
+  }
   const { default: config } = await import('../src/payload.config.ts')
   const payload = await getPayload({ config })
   // Confirm the collection is queryable now that the table exists.
