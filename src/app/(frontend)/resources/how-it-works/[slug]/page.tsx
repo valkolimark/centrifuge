@@ -73,6 +73,17 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
 
       <Hero variant="interior" eyebrow="How centrifuges work" title={h.title} />
 
+      {INTERACTIVES[slug] ? (
+        <Section tone="subtle" id="interactive-3d" className="scroll-mt-24 pt-0!">
+          <div className="mx-auto max-w-6xl">
+            {/* The hero title already introduces the page, so the model sits right under it. */}
+            <h2 className="sr-only">{INTERACTIVES[slug].heading}</h2>
+            <InteractiveFacade item={INTERACTIVES[slug]} location={`how-it-works/${slug}`} priority />
+            <p className="mt-4 max-w-3xl text-steel-700">{INTERACTIVES[slug].intro}</p>
+          </div>
+        </Section>
+      ) : null}
+
       <Section>
         <div className="mx-auto max-w-3xl">
           {h.answerBox ? <AnswerBox question={h.title}>{h.answerBox}</AnswerBox> : null}
@@ -111,18 +122,6 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
           ) : null}
         </div>
       </Section>
-
-      {INTERACTIVES[slug] ? (
-        <Section tone="subtle" id="interactive-3d" className="scroll-mt-24">
-          <div className="mx-auto max-w-6xl">
-            <div className="mb-6 max-w-3xl">
-              <h2>{INTERACTIVES[slug].heading}</h2>
-              <p className="mt-2 text-steel-700">{INTERACTIVES[slug].intro}</p>
-            </div>
-            <InteractiveFacade item={INTERACTIVES[slug]} location={`how-it-works/${slug}`} />
-          </div>
-        </Section>
-      ) : null}
 
       {faqs.length ? (
         <Section tone="subtle">

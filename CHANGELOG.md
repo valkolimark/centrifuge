@@ -7,6 +7,9 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates ar
 
 ### Interactive 3D basket centrifuge on /resources/how-it-works/basket/
 
+**Changed**
+- The 3D model now sits directly under the page title, above the answer box, so its launch button is in the first screen on desktop and phone. The poster is no longer lazy-loaded there (it is the largest element on screen). The one-line description moved under the model; the section heading is kept for screen readers.
+
 **Added**
 - **"Run a basket centrifuge cycle in 3D" section** under the article on the basket how-it-works page. A 48" × 30" vertical basket centrifuge runs a full cycle (feed, spin up, wash, spin dry, slow to plow, plow, stop and open) with live cycle state, basket speed, G-force and cake panels; section and glass-curb cutaways; the safety interlocks; and a 10-step teardown plus a bearing-housing sub-explode. Every part is named on hover or click.
 - `InteractiveFacade` (`src/components/blocks/InteractiveFacade.tsx`): click-to-load, same pattern as `VideoFacade`. The page ships only a `next/image` poster; the 854 KB simulator page loads in a same-origin iframe after the click. Below 768 px the button opens the simulator full screen, because the 1600 × 900 console is unreadable in a phone-width frame. Full screen and open-in-new-tab links. GA4 `cta_click` with `cta_label` "Launch 3D basket centrifuge" and `cta_location` `how-it-works/basket`.
