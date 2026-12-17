@@ -212,3 +212,21 @@ JSON-LD each emitted once; every image has alt text; no horizontal overflow at 3
 **Deferred to BACKLOG.md:** long-form sections into Payload fields; same treatment for the
 decanter page; duplicate BreadcrumbList on other templates; photos into Payload media.
 
+
+---
+
+## 2026-12-17 — Interactive 3D basket centrifuge (branch `feat/basket-3d-teardown`)
+
+**Done**: click-to-load 3D simulator section on `/resources/how-it-works/basket/`
+(`InteractiveFacade`, `src/lib/interactives.ts`, static page in `public/teardown/`).
+It uses the Web Blue palette, with safety red kept out of it; warning states use the error red.
+
+**Verified locally:** typecheck clean for the new files (the 12 existing `flyapart-viewer.ts`
+errors are unchanged); lint clean; the simulator runs in a same-origin iframe at desktop
+width with no script errors; the page wheel scrolls past it; hover names parts; the web
+bundle passes the identifier scan.
+
+**Not verified:** the page itself in `next dev`. Starting dev against the configured
+database stopped at a Payload schema-push prompt ("delete login_attempts / lock_until
+columns in users"). It was declined, nothing was pushed, and dev was not run again.
+Lighthouse not run; the facade adds only a lazy poster image before the click.

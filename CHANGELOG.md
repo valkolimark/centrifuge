@@ -3,6 +3,20 @@
 All notable changes to the Centrifuge.com rebuild are recorded here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are ISO (YYYY-MM-DD).
 
+## 2026-12-17
+
+### Interactive 3D basket centrifuge on /resources/how-it-works/basket/
+
+**Added**
+- **"Run a basket centrifuge cycle in 3D" section** under the article on the basket how-it-works page. A 48" × 30" vertical basket centrifuge runs a full cycle (feed, spin up, wash, spin dry, slow to plow, plow, stop and open) with live cycle state, basket speed, G-force and cake panels; section and glass-curb cutaways; the safety interlocks; and a 10-step teardown plus a bearing-housing sub-explode. Every part is named on hover or click.
+- `InteractiveFacade` (`src/components/blocks/InteractiveFacade.tsx`): click-to-load, same pattern as `VideoFacade`. The page ships only a `next/image` poster; the 854 KB simulator page loads in a same-origin iframe after the click. Below 768 px the button opens the simulator full screen, because the 1600 × 900 console is unreadable in a phone-width frame. Full screen and open-in-new-tab links. GA4 `cta_click` with `cta_label` "Launch 3D basket centrifuge" and `cta_location` `how-it-works/basket`.
+- `src/lib/interactives.ts`: simulators keyed by how-it-works slug (no Payload schema change).
+- `public/teardown/basket-centrifuge-3d.html` (self-contained, `noindex`) and its poster `public/images/basket-3d/teardown-poster.jpg`.
+
+**Notes**
+- The model is generic: no manufacturer name, model, part numbers or drawing numbers, and no component vendor names. The simulator was built outside this repo with the teardown kit, and its build fails if any such identifier is left in the bundle.
+- Inside the page, the mouse wheel scrolls the page; zoom is Ctrl/⌘ + scroll or pinch. Drag orbits.
+
 ## 2026-11-28
 
 ### Repair service pages (centrifuge, basket, disc stack, pusher and peeler)
