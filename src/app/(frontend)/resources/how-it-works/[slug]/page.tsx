@@ -9,12 +9,14 @@ import { FAQAccordion } from '@/components/blocks/FAQAccordion'
 import { RelatedLinks } from '@/components/blocks/RelatedLinks'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { VideoFacade } from '@/components/blocks/VideoFacade'
+import { InteractiveFacade } from '@/components/blocks/InteractiveFacade'
 import { JsonLd } from '@/components/JsonLd'
 import { articleSchema, faqPageSchema, breadcrumbSchema, videoObjectSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import { SITE_URL } from '@/lib/site'
 import { getHowItWorks, getHowItWorksItem } from '@/lib/content'
 import { toVideoSource, youtubeEmbedUrl } from '@/lib/videos'
+import { INTERACTIVES } from '@/lib/interactives'
 
 export const revalidate = 86400
 
@@ -109,6 +111,18 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
           ) : null}
         </div>
       </Section>
+
+      {INTERACTIVES[slug] ? (
+        <Section tone="subtle" id="interactive-3d" className="scroll-mt-24">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-6 max-w-3xl">
+              <h2>{INTERACTIVES[slug].heading}</h2>
+              <p className="mt-2 text-steel-700">{INTERACTIVES[slug].intro}</p>
+            </div>
+            <InteractiveFacade item={INTERACTIVES[slug]} location={`how-it-works/${slug}`} />
+          </div>
+        </Section>
+      ) : null}
 
       {faqs.length ? (
         <Section tone="subtle">
