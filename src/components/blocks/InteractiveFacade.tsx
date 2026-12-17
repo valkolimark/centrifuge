@@ -10,7 +10,18 @@ import type { Interactive } from '@/lib/interactives'
 // fetched after the visitor clicks, so it costs nothing against the Lighthouse budget.
 // The simulator lays out a 1600 × 900 console, which is unreadable in a phone-width
 // frame, so below the md breakpoint the button opens it full screen instead.
-export function InteractiveFacade({ item, location, className }: { item: Interactive; location: string; className?: string }) {
+export function InteractiveFacade({
+  item,
+  location,
+  priority,
+  className,
+}: {
+  item: Interactive
+  location: string
+  /** Set when the facade sits in the first screen, so the poster is not lazy-loaded (LCP). */
+  priority?: boolean
+  className?: string
+}) {
   const [active, setActive] = useState(false)
   const frame = useRef<HTMLIFrameElement>(null)
 
@@ -46,6 +57,7 @@ export function InteractiveFacade({ item, location, className }: { item: Interac
               src={item.poster.src}
               alt={item.poster.alt}
               fill
+              priority={priority}
               sizes="(max-width: 1280px) 100vw, 1152px"
               className="object-cover"
             />
