@@ -17,6 +17,7 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates ar
 
 **Changed**
 - `/lp/*` Content-Security-Policy now also allows `static.cognitoforms.com` (needed by Cognito's script embed), GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
+- The nine campaign pages also allow `'unsafe-eval'` in `script-src`. Cognito's script embed needs it to draw the form; without it the form area is blank. The main site, `/admin` and the two ads pages do not get it.
 - `X-Robots-Tag: noindex, nofollow` now applies only to the two ChatGPT Ads pages (`/lp/decanter-centrifuge-repair/`, `/lp/basket-centrifuge-repair/`), which repeat the main service pages.
 
 ### Text message opt-in on every site form

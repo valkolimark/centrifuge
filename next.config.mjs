@@ -1,5 +1,5 @@
 import { withPayload } from '@payloadcms/next/withPayload'
-import { securityHeaders, lpSecurityHeaders, noindexHeaders } from './src/lib/security-headers.mjs'
+import { securityHeaders, lpSecurityHeaders, campaignCspHeaders, noindexHeaders } from './src/lib/security-headers.mjs'
 import { campaignPages } from './src/lib/campaign-pages.mjs'
 
 /** @type {import('next').NextConfig} */
@@ -54,6 +54,11 @@ const nextConfig = {
         // Static landing pages in public/lp/. The email campaign pages are open to search and AI crawlers.
         source: '/lp/:path*',
         headers: lpSecurityHeaders,
+      },
+      {
+        // Overrides the CSP above on the email campaign pages so the Cognito script embed can render.
+        source: `/lp/:page(${campaignPages.map((p) => p.slug).join('|')})/:path*`,
+        headers: campaignCspHeaders,
       },
       {
         // The two ChatGPT Ads pages stay out of search: they repeat the main service pages.

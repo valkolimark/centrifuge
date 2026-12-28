@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { campaignPages } from '../campaign-pages.mjs'
+import { campaignCspHeaders, lpSecurityHeaders } from '../security-headers.mjs'
 
 // The campaign landing pages are static HTML, so nothing else checks their search tags at build time.
 const text = (html: string) =>
@@ -40,6 +41,13 @@ describe.each(campaignPages)('/lp/$slug/', ({ slug, service }) => {
     expect(words).toBeGreaterThanOrEqual(40)
     expect(words).toBeLessThanOrEqual(60)
   })
+})
+
+it('allows Cognito to render the form on campaign pages only', () => {
+  const csp = (headers: { key: string; value: string }[]) => headers.find((h) => h.key === 'Content-Security-Policy')!.value
+  expect(csp(campaignCspHeaders)).toContain("script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.cognitoforms.com")
+  expect(csp(campaignCspHeaders)).toContain('https://static.cognitoforms.com')
+  expect(csp(lpSecurityHeaders)).not.toContain('unsafe-eval')
 })
 
 it('has unique titles', () => {

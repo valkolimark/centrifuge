@@ -69,14 +69,14 @@ export const securityHeaders = [
 const cognito =
   'https://www.cognitoforms.com https://services.cognitoforms.com https://static.cognitoforms.com'
 const openai = 'https://bzrcdn.openai.com https://bzr.openai.com'
-const lpCsp = [
+const lpCspFor = (extraScript = '') => [
   "default-src 'self'",
   "base-uri 'self'",
   "object-src 'none'",
   "frame-ancestors 'self'",
   "form-action 'self' https://www.cognitoforms.com https://services.cognitoforms.com",
   "img-src 'self' data: blob: " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
-  "script-src 'self' 'unsafe-inline' " + cognito + ' ' + openai + ' ' + gtm,
+  "script-src 'self' 'unsafe-inline' " + extraScript + cognito + ' ' + openai + ' ' + gtm,
   "style-src 'self' 'unsafe-inline' " + cognito,
   "font-src 'self' data: " + cognito,
   "connect-src 'self' " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
@@ -87,7 +87,7 @@ const lpCsp = [
 ].join('; ')
 
 export const lpSecurityHeaders = [
-  { key: 'Content-Security-Policy', value: lpCsp },
+  { key: 'Content-Security-Policy', value: lpCspFor() },
   ...(httpsDeploy
     ? [{ key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' }]
     : []),
@@ -95,6 +95,13 @@ export const lpSecurityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()' },
+]
+
+// Email campaign pages only. Cognito's script embed compiles its form templates in the browser with
+// new Function(), so without 'unsafe-eval' the form silently renders nothing. These are static pages with
+// no login or user data, and the exception does not reach the main site, /admin, or the two ads pages.
+export const campaignCspHeaders = [
+  { key: 'Content-Security-Policy', value: lpCspFor("'unsafe-eval' ") },
 ]
 
 export const noindexHeaders = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]
