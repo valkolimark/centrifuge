@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState, useTransition } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { getFormConfig, type FormConfig, type FormType } from '@/lib/forms/config'
+import { getFormConfig, SMS_OPT_IN, type FormConfig, type FormType } from '@/lib/forms/config'
 import type { MachineSnapshot } from '@/lib/inventory-machine'
-import { TextField, TextareaField, SelectField } from './Field'
+import { TextField, TextareaField, SelectField, CheckboxField } from './Field'
 import { FileUpload } from './FileUpload'
 import { Honeypot } from './Honeypot'
 import { Turnstile } from './Turnstile'
@@ -219,6 +219,10 @@ export function LeadForm({
             <FileUpload onChange={setPhotos} />
           </div>
         ) : null}
+
+        <div className="sm:col-span-2">
+          <CheckboxField label={SMS_OPT_IN.label} hint={SMS_OPT_IN.terms} name={SMS_OPT_IN.key} value="yes" />
+        </div>
 
         {state.status === 'error' && state.message ? (
           <p role="alert" className="sm:col-span-2 rounded-button bg-error/10 px-3 py-2 text-sm text-error">

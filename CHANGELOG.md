@@ -19,6 +19,15 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates ar
 - `/lp/*` Content-Security-Policy now also allows `static.cognitoforms.com` (needed by Cognito's script embed), GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
 - `X-Robots-Tag: noindex, nofollow` now applies only to the two ChatGPT Ads pages (`/lp/decanter-centrifuge-repair/`, `/lp/basket-centrifuge-repair/`), which repeat the main service pages.
 
+### Text message opt-in on every site form
+
+**Added**
+- **Optional "send me mobile notifications by text" checkbox** on all lead forms (quote, emergency, free inspection, sell, contact, send photos). Unchecked by default, never required, with consent terms (company name, STOP and HELP, message and data rates, not a condition of purchase). Wording lives in `SMS_OPT_IN` in `src/lib/forms/config.ts`.
+- The choice is saved as Yes or No in the lead and form submission `payload`, in the readable details, and shows as "Text messages" in the new lead email. No database change.
+
+**Notes**
+- This only records consent. Nothing sends a text.
+
 ## 2026-12-17
 
 ### Interactive 3D basket centrifuge on /resources/how-it-works/basket/

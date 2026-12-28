@@ -29,7 +29,7 @@ const URGENCY_TONE: Record<string, string> = { emergency: 'crit', 'this-week': '
 // Payload keys rendered in a dedicated spot, or never shown (anti-spam artifacts, internals).
 const HANDLED = new Set([
   'name', 'email', 'phone', 'company', 'location', 'message', 'whatHappened',
-  'equipment', 'brand', 'model', 'serviceNeeded', 'urgency', 'condition', 'askingPrice',
+  'equipment', 'brand', 'model', 'serviceNeeded', 'urgency', 'condition', 'askingPrice', 'smsOptIn',
   'formType', 'pageSource', 'source', 'machine', 'utm',
   'photoIds', 'photoCount', 'photoUrls',
   'cf-turnstile-response', 'company_website', 'contact_time',
@@ -114,6 +114,7 @@ export function buildLeadEmail(lead: AnyLead, ctx: LeadEmailContext) {
   add('Condition', optLabel(CONDITION_OPTIONS, p.condition))
   add('Asking price', p.askingPrice)
   add('Urgency', urgency, URGENCY_TONE[p.urgency] || '')
+  add('Text messages', p.smsOptIn === 'Yes' ? 'Yes, opted in' : p.smsOptIn)
   if (lead.estimatedValue) add('Est. value', `$${Number(lead.estimatedValue).toLocaleString('en-US')}`)
   // Any field added to a form later still shows up, instead of silently disappearing.
   for (const [k, v] of Object.entries(p)) {

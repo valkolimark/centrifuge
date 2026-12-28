@@ -242,6 +242,6 @@ or override the DB variables as above. Lighthouse not run.
 Nine static pages in `public/lp/` (see CHANGELOG 2026-12-28).
 
 **Open**
-- `/privacy-policy/` does not mention text messages. Add a section before text marketing is registered with carriers.
+- `/privacy-policy/` does not mention text messages, and every form now asks for texting consent. Add a section before text marketing is registered with carriers.
 - Photo on `/lp/basket-integrity/` shows an equipment tag. TODO(verify: customer is fine with it being public).
 - The two older ads pages (`/lp/decanter-centrifuge-repair/`, `/lp/basket-centrifuge-repair/`) embed form 34 as a plain iframe, so `window.Cognito` never exists there and the hidden UTM fields stay empty. Switching them to the script embed would fix it.

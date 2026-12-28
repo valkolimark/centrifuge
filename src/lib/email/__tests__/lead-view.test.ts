@@ -23,6 +23,14 @@ describe('new-lead email', () => {
     }
   })
 
+  it('shows the text message choice, and leaves it out for leads that predate it', () => {
+    const withChoice = (smsOptIn: string) =>
+      buildLeadEmail({ ...SAMPLE_LEADS.quote, payload: { ...SAMPLE_LEADS.quote.payload, smsOptIn } }, CTX).view.request
+    expect(withChoice('Yes')).toContainEqual({ label: 'Text messages', value: 'Yes, opted in', tone: '' })
+    expect(withChoice('No')).toContainEqual({ label: 'Text messages', value: 'No', tone: '' })
+    expect(buildLeadEmail(SAMPLE_LEADS.quote, CTX).view.request.map((r) => r.label)).not.toContain('Text messages')
+  })
+
   it('shows the customer message once, escaped, with line breaks kept', async () => {
     const { html, text } = await render('quote')
     expect(html).toContain('since last week&#39;s shutdown.<br />')

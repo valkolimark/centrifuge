@@ -1,6 +1,6 @@
 // Forms engine config (Cycle 2, task 2.1). Six form types are configurations over
 // one engine + one shared field library. NAP/brand data comes from /data via site.ts.
-import { brands } from '@/lib/site'
+import { brands, org } from '@/lib/site'
 import type { FormType } from '@/lib/analytics'
 
 export type { FormType }
@@ -51,6 +51,19 @@ export const BRAND_OPTIONS = [
   ...brands.map((b) => ({ value: b.slug, label: b.name })),
   { value: 'not-sure', label: 'Not sure' },
 ]
+
+// Optional text message opt-in, shown on every form. It must stay unchecked by default and never be required:
+// texting consent is separate from the request itself and from email.
+export const SMS_OPT_IN = {
+  key: 'smsOptIn',
+  label: 'Yes, send me mobile notifications by text (optional)',
+  terms: `By checking this box, I agree to receive text messages from ${org.name} about my request, service updates and offers at the number above. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase.`,
+} as const
+
+/** Stored value for the opt-in. Anything other than a checked box counts as No. */
+export function smsOptInValue(raw: unknown): 'Yes' | 'No' {
+  return raw === 'yes' ? 'Yes' : 'No'
+}
 
 export interface FieldConfig {
   key: FieldKey
