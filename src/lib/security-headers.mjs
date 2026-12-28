@@ -61,10 +61,10 @@ export const securityHeaders = [
   { key: 'X-DNS-Prefetch-Control', value: 'on' },
 ]
 
-// ChatGPT Ads landing pages (/lp/*): static HTML that embeds the Cognito seamless form and the
-// OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site, with
-// only those origins added, plus noindex so previews never reach search. The email campaign pages
-// in the same folder also load GTM on the live domain, so GTM/GA are allowed here too.
+// Static landing pages (/lp/*): HTML that embeds the Cognito seamless form and, on the two ChatGPT Ads
+// pages, the OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site,
+// with only those origins added. The email campaign pages in the same folder also load GTM on the live
+// domain, so GTM/GA are allowed here too. Only the two ads pages are kept out of search (noindexHeaders).
 // static.cognitoforms.com serves the script chunks for the seamless (script) embed. Without it the form is blank.
 const cognito =
   'https://www.cognitoforms.com https://services.cognitoforms.com https://static.cognitoforms.com'
@@ -95,5 +95,6 @@ export const lpSecurityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()' },
-  { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
 ]
+
+export const noindexHeaders = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]

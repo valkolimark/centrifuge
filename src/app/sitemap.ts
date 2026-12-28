@@ -4,6 +4,7 @@ import { INDUSTRIES } from '@/lib/stubs'
 import { getBrandContent, getHowItWorks, getCaseStudies, getBlogPosts, getServices } from '@/lib/content'
 import { USED_CATEGORIES } from '@/content/used-centrifuges'
 import { getInventory } from '@/lib/inventory'
+import { campaignPages } from '@/lib/campaign-pages.mjs'
 
 // Sitemap: static routes + published services + content routes (brands/industries/
 // how-it-works/case-studies/blog). Merged brands (redirects) are excluded.
@@ -20,6 +21,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Services (Payload-first, JSON fallback — so a DB outage can't empty the sitemap)
   for (const s of await getServices()) add(`/services/${s.slug}/`, 0.8)
+
+  // Repair guides from the 2027 email campaign (static pages in public/lp/)
+  for (const p of campaignPages) add(`/lp/${p.slug}/`, 0.7)
 
   // Brands with harvested content (skip merged → they redirect)
   for (const b of brands) {

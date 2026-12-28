@@ -14,6 +14,7 @@ import { ProcessSteps } from '@/components/blocks/ProcessSteps'
 import { EmergencyCallout } from '@/components/blocks/EmergencyCallout'
 import { FAQAccordion } from '@/components/blocks/FAQAccordion'
 import { RelatedLinks } from '@/components/blocks/RelatedLinks'
+import { campaignPages } from '@/lib/campaign-pages.mjs'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { QuoteForm } from '@/components/forms/QuoteForm'
 import { VideoFacade, type VideoSource } from '@/components/blocks/VideoFacade'
@@ -140,7 +141,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const faqs = (service.faqs ?? [])
     .filter((f) => f.question && f.answer)
     .map((f) => ({ question: f.question, answer: stripTodo(f.answer) }))
+  const guides = campaignPages.filter((p) => p.service === service.slug).map((p) => ({ label: p.label, href: `/lp/${p.slug}/` }))
   const relatedGroups = [
+    guides.length ? { heading: 'Repair guides', links: guides } : null,
     service.relatedServices?.length ? { heading: 'Related services', links: service.relatedServices } : null,
     service.relatedBrands?.length ? { heading: 'Brands we service', links: service.relatedBrands } : null,
     service.relatedIndustries?.length ? { heading: 'Industries', links: service.relatedIndustries } : null,
