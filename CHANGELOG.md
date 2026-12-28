@@ -3,6 +3,18 @@
 All notable changes to the Centrifuge.com rebuild are recorded here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are ISO (YYYY-MM-DD).
 
+## 2026-12-28
+
+### Landing pages for the 2027 repair email campaign
+
+**Added**
+- **Nine static landing pages** in `public/lp/`, one per Centrifuge World email: `worn-scroll`, `rebuild-or-replace`, `emergency-ready` (decanter); `when-it-shakes`, `basket-integrity`, `aging-equipment` (basket); `running-cloudy`, `bowl-wont-close`, `rebuilt-as-a-system` (disc stack). Same setup as the existing `/lp/` pages: static HTML, rewrites in `next.config.mjs`, `noindex, nofollow`, not in the sitemap or nav.
+- Each page embeds **Cognito form 35** ("Centrifuge World Email Campaign 2027", a copy of form 34 plus photo upload and an unchecked, optional text message opt-in). UTM tags from the URL are saved in the form's hidden UTM fields.
+- `public/lp/shared/`: logo and the site's own Archivo and Inter files.
+
+**Changed**
+- `/lp/*` Content-Security-Policy now also allows GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
+
 ## 2026-12-17
 
 ### Interactive 3D basket centrifuge on /resources/how-it-works/basket/

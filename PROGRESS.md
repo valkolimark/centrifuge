@@ -234,3 +234,13 @@ overflow at 390 px.
 **Do not run plain `next dev` with `.env.local` as it is.** It points at the Neon database, and
 `push: true` in dev offers to drop `users.login_attempts` / `lock_until`. Use a Neon dev branch,
 or override the DB variables as above. Lighthouse not run.
+
+---
+
+## 2027 repair email campaign landing pages (2026-12-28)
+
+Nine static pages in `public/lp/` (see CHANGELOG 2026-12-28).
+
+**Open**
+- `/privacy-policy/` does not mention text messages. Add a section before text marketing is registered with carriers.
+- Photo on `/lp/basket-integrity/` shows an equipment tag. TODO(verify: customer is fine with it being public).

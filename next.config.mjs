@@ -1,6 +1,19 @@
 import { withPayload } from '@payloadcms/next/withPayload'
 import { securityHeaders, lpSecurityHeaders } from './src/lib/security-headers.mjs'
 
+// Static landing pages for the 2027 repair email campaign, in public/lp/<slug>/index.html.
+const emailCampaignPages = [
+  'worn-scroll',
+  'rebuild-or-replace',
+  'emergency-ready',
+  'when-it-shakes',
+  'basket-integrity',
+  'aging-equipment',
+  'running-cloudy',
+  'bowl-wont-close',
+  'rebuilt-as-a-system',
+]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -62,6 +75,11 @@ const nextConfig = {
       beforeFiles: [
         { source: '/lp/decanter-centrifuge-repair/', destination: '/lp/decanter-centrifuge-repair/index.html' },
         { source: '/lp/basket-centrifuge-repair/', destination: '/lp/basket-centrifuge-repair/index.html' },
+        // 2027 repair email campaign: one page per email (CHANGELOG 2026-12-28).
+        ...emailCampaignPages.map((slug) => ({
+          source: `/lp/${slug}/`,
+          destination: `/lp/${slug}/index.html`,
+        })),
       ],
       afterFiles: [],
       fallback: [],

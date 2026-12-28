@@ -63,7 +63,8 @@ export const securityHeaders = [
 
 // ChatGPT Ads landing pages (/lp/*): static HTML that embeds the Cognito seamless form and the
 // OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site, with
-// only those two origins added, plus noindex so previews never reach search.
+// only those origins added, plus noindex so previews never reach search. The email campaign pages
+// in the same folder also load GTM on the live domain, so GTM/GA are allowed here too.
 const cognito = 'https://www.cognitoforms.com https://services.cognitoforms.com'
 const openai = 'https://bzrcdn.openai.com https://bzr.openai.com'
 const lpCsp = [
@@ -72,11 +73,11 @@ const lpCsp = [
   "object-src 'none'",
   "frame-ancestors 'self'",
   "form-action 'self' https://www.cognitoforms.com https://services.cognitoforms.com",
-  "img-src 'self' data: blob: " + cognito + ' ' + openai,
-  "script-src 'self' 'unsafe-inline' " + cognito + ' ' + openai,
+  "img-src 'self' data: blob: " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
+  "script-src 'self' 'unsafe-inline' " + cognito + ' ' + openai + ' ' + gtm,
   "style-src 'self' 'unsafe-inline' " + cognito,
   "font-src 'self' data: " + cognito,
-  "connect-src 'self' " + cognito + ' ' + openai,
+  "connect-src 'self' " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
   "frame-src 'self' " + cognito,
   "worker-src 'self' blob:",
   "manifest-src 'self'",
