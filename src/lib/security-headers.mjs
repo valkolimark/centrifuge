@@ -65,7 +65,9 @@ export const securityHeaders = [
 // OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site, with
 // only those origins added, plus noindex so previews never reach search. The email campaign pages
 // in the same folder also load GTM on the live domain, so GTM/GA are allowed here too.
-const cognito = 'https://www.cognitoforms.com https://services.cognitoforms.com'
+// static.cognitoforms.com serves the script chunks for the seamless (script) embed. Without it the form is blank.
+const cognito =
+  'https://www.cognitoforms.com https://services.cognitoforms.com https://static.cognitoforms.com'
 const openai = 'https://bzrcdn.openai.com https://bzr.openai.com'
 const lpCsp = [
   "default-src 'self'",

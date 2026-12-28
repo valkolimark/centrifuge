@@ -13,7 +13,7 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates ar
 - `public/lp/shared/`: logo and the site's own Archivo and Inter files.
 
 **Changed**
-- `/lp/*` Content-Security-Policy now also allows GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
+- `/lp/*` Content-Security-Policy now also allows `static.cognitoforms.com` (needed by Cognito's script embed), GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
 
 ## 2026-12-17
 
