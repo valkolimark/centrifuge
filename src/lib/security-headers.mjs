@@ -61,22 +61,25 @@ export const securityHeaders = [
   { key: 'X-DNS-Prefetch-Control', value: 'on' },
 ]
 
-// ChatGPT Ads landing pages (/lp/*): static HTML that embeds the Cognito seamless form and the
-// OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site, with
-// only those two origins added, plus noindex so previews never reach search.
-const cognito = 'https://www.cognitoforms.com https://services.cognitoforms.com'
+// Static landing pages (/lp/*): HTML that embeds the Cognito seamless form and, on the two ChatGPT Ads
+// pages, the OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site,
+// with only those origins added. The email campaign pages in the same folder also load GTM on the live
+// domain, so GTM/GA are allowed here too. Only the two ads pages are kept out of search (noindexHeaders).
+// static.cognitoforms.com serves the script chunks for the seamless (script) embed. Without it the form is blank.
+const cognito =
+  'https://www.cognitoforms.com https://services.cognitoforms.com https://static.cognitoforms.com'
 const openai = 'https://bzrcdn.openai.com https://bzr.openai.com'
-const lpCsp = [
+const lpCspFor = (extraScript = '') => [
   "default-src 'self'",
   "base-uri 'self'",
   "object-src 'none'",
   "frame-ancestors 'self'",
   "form-action 'self' https://www.cognitoforms.com https://services.cognitoforms.com",
-  "img-src 'self' data: blob: " + cognito + ' ' + openai,
-  "script-src 'self' 'unsafe-inline' " + cognito + ' ' + openai,
+  "img-src 'self' data: blob: " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
+  "script-src 'self' 'unsafe-inline' " + extraScript + cognito + ' ' + openai + ' ' + gtm,
   "style-src 'self' 'unsafe-inline' " + cognito,
   "font-src 'self' data: " + cognito,
-  "connect-src 'self' " + cognito + ' ' + openai,
+  "connect-src 'self' " + cognito + ' ' + openai + ' ' + gtm + ' ' + ga,
   "frame-src 'self' " + cognito,
   "worker-src 'self' blob:",
   "manifest-src 'self'",
@@ -84,7 +87,7 @@ const lpCsp = [
 ].join('; ')
 
 export const lpSecurityHeaders = [
-  { key: 'Content-Security-Policy', value: lpCsp },
+  { key: 'Content-Security-Policy', value: lpCspFor() },
   ...(httpsDeploy
     ? [{ key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' }]
     : []),
@@ -92,5 +95,13 @@ export const lpSecurityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()' },
-  { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
 ]
+
+// Email campaign pages only. Cognito's script embed compiles its form templates in the browser with
+// new Function(), so without 'unsafe-eval' the form silently renders nothing. These are static pages with
+// no login or user data, and the exception does not reach the main site, /admin, or the two ads pages.
+export const campaignCspHeaders = [
+  { key: 'Content-Security-Policy', value: lpCspFor("'unsafe-eval' ") },
+]
+
+export const noindexHeaders = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]

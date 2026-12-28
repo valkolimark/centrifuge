@@ -114,6 +114,36 @@ export function TextareaField({
   )
 }
 
+export function CheckboxField({
+  id,
+  label,
+  hint,
+  ...props
+}: Pick<Base, 'id' | 'label' | 'hint'> & Omit<InputHTMLAttributes<HTMLInputElement>, 'type'>) {
+  const rid = useId()
+  const fieldId = id ?? rid
+  const hintId = `${fieldId}-hint`
+  return (
+    <div>
+      <label htmlFor={fieldId} className="flex min-h-[44px] cursor-pointer items-center gap-3 text-sm font-medium text-steel-700">
+        <input
+          id={fieldId}
+          type="checkbox"
+          aria-describedby={hint ? hintId : undefined}
+          className="h-5 w-5 shrink-0 accent-blue"
+          {...props}
+        />
+        {label}
+      </label>
+      {hint ? (
+        <p id={hintId} className="text-xs text-steel-500">
+          {hint}
+        </p>
+      ) : null}
+    </div>
+  )
+}
+
 export function SelectField({
   id,
   label,

@@ -1,5 +1,6 @@
 import { withPayload } from '@payloadcms/next/withPayload'
-import { securityHeaders, lpSecurityHeaders } from './src/lib/security-headers.mjs'
+import { securityHeaders, lpSecurityHeaders, campaignCspHeaders, noindexHeaders } from './src/lib/security-headers.mjs'
+import { campaignPages } from './src/lib/campaign-pages.mjs'
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -45,14 +46,24 @@ const nextConfig = {
   async headers() {
     return [
       {
-        // Everything except the ChatGPT Ads landing pages (/lp/), which carry their own CSP below.
+        // Everything except the static landing pages (/lp/), which carry their own CSP below.
         source: '/:path((?!lp/).*)',
         headers: securityHeaders,
       },
       {
-        // Staged ChatGPT Ads landing pages (static HTML in public/lp/). Preview only, never indexed.
+        // Static landing pages in public/lp/. The email campaign pages are open to search and AI crawlers.
         source: '/lp/:path*',
         headers: lpSecurityHeaders,
+      },
+      {
+        // Overrides the CSP above on the email campaign pages so the Cognito script embed can render.
+        source: `/lp/:page(${campaignPages.map((p) => p.slug).join('|')})/:path*`,
+        headers: campaignCspHeaders,
+      },
+      {
+        // The two ChatGPT Ads pages stay out of search: they repeat the main service pages.
+        source: '/lp/:page(decanter-centrifuge-repair|basket-centrifuge-repair)/:path*',
+        headers: noindexHeaders,
       },
     ]
   },
@@ -62,6 +73,11 @@ const nextConfig = {
       beforeFiles: [
         { source: '/lp/decanter-centrifuge-repair/', destination: '/lp/decanter-centrifuge-repair/index.html' },
         { source: '/lp/basket-centrifuge-repair/', destination: '/lp/basket-centrifuge-repair/index.html' },
+        // 2027 repair email campaign: one page per email (CHANGELOG 2026-12-28).
+        ...campaignPages.map(({ slug }) => ({
+          source: `/lp/${slug}/`,
+          destination: `/lp/${slug}/index.html`,
+        })),
       ],
       afterFiles: [],
       fallback: [],

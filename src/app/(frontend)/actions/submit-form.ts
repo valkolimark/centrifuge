@@ -5,7 +5,7 @@ import { headers } from 'next/headers'
 import { getPayloadClient } from '@/lib/payload'
 import { validateSubmission } from '@/lib/forms/schema'
 import { verifyTurnstile } from '@/lib/forms/turnstile'
-import { getFormConfig, EQUIPMENT_OPTIONS, BRAND_OPTIONS, URGENCY_OPTIONS, CONDITION_OPTIONS } from '@/lib/forms/config'
+import { getFormConfig, smsOptInValue, SMS_OPT_IN, EQUIPMENT_OPTIONS, BRAND_OPTIONS, URGENCY_OPTIONS, CONDITION_OPTIONS } from '@/lib/forms/config'
 import { getInventoryItem } from '@/lib/inventory'
 import { machineContext } from '@/lib/inventory-machine'
 import { SITE_URL } from '@/lib/site'
@@ -28,6 +28,7 @@ function composeDetails(data: Record<string, string>, photoCount: number): strin
     ['Urgency', optLabel(URGENCY_OPTIONS, data.urgency)],
     ['Condition', optLabel(CONDITION_OPTIONS, data.condition)],
     ['Asking price', data.askingPrice],
+    ['Text messages', data.smsOptIn],
   ]
   const lines = rows.filter(([, v]) => v && String(v).trim()).map(([k, v]) => `${k}: ${v}`)
   if (photoCount) lines.push(`Photos attached: ${photoCount}`)
@@ -78,6 +79,8 @@ export async function submitForm(_prev: FormState, formData: FormData): Promise<
       raw[key] = value
     }
   }
+  // Record the text message choice on every lead, so an unchecked box is stored as No.
+  raw[SMS_OPT_IN.key] = smsOptInValue(raw[SMS_OPT_IN.key])
   // Apply locked field values (e.g. emergency urgency).
   if (config.locked) for (const [k, v] of Object.entries(config.locked)) raw[k] = v
 

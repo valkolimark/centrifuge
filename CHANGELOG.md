@@ -3,6 +3,32 @@
 All notable changes to the Centrifuge.com rebuild are recorded here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are ISO (YYYY-MM-DD).
 
+## 2026-12-28
+
+### Landing pages for the 2027 repair email campaign
+
+**Added**
+- **Nine static landing pages** in `public/lp/`, one per Centrifuge World email: `worn-scroll`, `rebuild-or-replace`, `emergency-ready` (decanter); `when-it-shakes`, `basket-integrity`, `aging-equipment` (basket); `running-cloudy`, `bowl-wont-close`, `rebuilt-as-a-system` (disc stack). Same setup as the existing `/lp/` pages: static HTML with rewrites in `next.config.mjs`. Open to search and AI crawlers, and listed in the sitemap.
+- **Search and AI content on all nine pages**: a question heading with a 40 to 60 word direct answer, four visible FAQs, links between related guides, a unique title (60 characters or fewer) and description (155 or fewer), Open Graph tags, and JSON-LD (`WebPage`, `Service`, `FAQPage`, `BreadcrumbList`) generated with the builders in `src/lib/schema/`.
+- `src/lib/campaign-pages.mjs`: one list of the nine pages, used by the rewrites, `sitemap.ts` and a new "Repair guides" group in the related links on the decanter, basket and disc stack service pages.
+- `src/lib/__tests__/campaign-pages.test.ts`: checks index status, canonical, title and description length, and that the JSON-LD matches the visible text.
+- Each page embeds **Cognito form 35** ("Centrifuge World Email Campaign 2027", a copy of form 34 plus photo upload and an unchecked, optional text message opt-in). UTM tags from the URL are saved in the form's hidden UTM fields.
+- `public/lp/shared/`: logo and the site's own Archivo and Inter files.
+
+**Changed**
+- `/lp/*` Content-Security-Policy now also allows `static.cognitoforms.com` (needed by Cognito's script embed), GTM and Google Analytics. The new pages load GTM on centrifuge.com only (not on previews) and send `phone_click`, `cta_click` and `form_submit`. The two ChatGPT Ads pages are unchanged and still do not load GTM.
+- The nine campaign pages also allow `'unsafe-eval'` in `script-src`. Cognito's script embed needs it to draw the form; without it the form area is blank. The main site, `/admin` and the two ads pages do not get it.
+- `X-Robots-Tag: noindex, nofollow` now applies only to the two ChatGPT Ads pages (`/lp/decanter-centrifuge-repair/`, `/lp/basket-centrifuge-repair/`), which repeat the main service pages.
+
+### Text message opt-in on every site form
+
+**Added**
+- **Optional "send me mobile notifications by text" checkbox** on all lead forms (quote, emergency, free inspection, sell, contact, send photos). Unchecked by default, never required, with consent terms (company name, STOP and HELP, message and data rates, not a condition of purchase). Wording lives in `SMS_OPT_IN` in `src/lib/forms/config.ts`.
+- The choice is saved as Yes or No in the lead and form submission `payload`, in the readable details, and shows as "Text messages" in the new lead email. No database change.
+
+**Notes**
+- This only records consent. Nothing sends a text.
+
 ## 2026-12-17
 
 ### Interactive 3D basket centrifuge on /resources/how-it-works/basket/
