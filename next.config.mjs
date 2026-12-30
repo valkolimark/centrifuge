@@ -1,5 +1,5 @@
 import { withPayload } from '@payloadcms/next/withPayload'
-import { securityHeaders, lpSecurityHeaders, campaignCspHeaders, noindexHeaders } from './src/lib/security-headers.mjs'
+import { securityHeaders, publicMeasurementHeaders, lpSecurityHeaders, campaignCspHeaders, noindexHeaders } from './src/lib/security-headers.mjs'
 import { campaignPages } from './src/lib/campaign-pages.mjs'
 
 /** @type {import('next').NextConfig} */
@@ -49,6 +49,12 @@ const nextConfig = {
         // Everything except the static landing pages (/lp/), which carry their own CSP below.
         source: '/:path((?!lp/).*)',
         headers: securityHeaders,
+      },
+      {
+        // Extend only public native pages with Google measurement endpoints.
+        // Keep /admin, /api and both static landing-page policies unchanged.
+        source: '/:path((?!lp/|lp$|admin/|admin$|api/|api$|_next/).*)',
+        headers: publicMeasurementHeaders,
       },
       {
         // Static landing pages in public/lp/. The email campaign pages are open to search and AI crawlers.
