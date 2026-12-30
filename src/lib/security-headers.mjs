@@ -65,11 +65,13 @@ export const securityHeaders = [
 // Keep Google measurement endpoints explicit and out of the admin/API policy.
 // Google documents these origins for Ads conversion and conversion-linking:
 // https://developers.google.com/tag-platform/security/guides/csp#google-ads
-// US and Canada are the active campaign markets.
+// US and Canada are the active campaign markets. The live container diagnostics also
+// identify analytics.google.com and stats.g.doubleclick.net as required connections
+// and googleads.g.doubleclick.net as a script origin on the homepage.
 const adsMeasurementOrigins = {
-  'script-src': ['https://www.googleadservices.com', 'https://www.google.com'],
+  'script-src': ['https://www.googleadservices.com', 'https://www.google.com', 'https://googleads.g.doubleclick.net'],
   'img-src': ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com', 'https://www.google.com', 'https://www.google.ca'],
-  'connect-src': ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com', 'https://www.google.com', 'https://www.google.ca', 'https://ad.doubleclick.net'],
+  'connect-src': ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com', 'https://www.google.com', 'https://www.google.ca', 'https://ad.doubleclick.net', 'https://analytics.google.com', 'https://stats.g.doubleclick.net'],
   'frame-src': [gtm],
 }
 const publicMeasurementCsp = csp.split('; ').map((directive) => {

@@ -37,13 +37,19 @@ describe('native public measurement CSP', () => {
     const legacyPolicy = csp(securityHeaders)
     const origins = directive(publicPolicy, 'connect-src')
     for (const host of ['https://ad.doubleclick.net', 'https://www.google.com', 'https://www.google.ca',
-      'https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com']) {
+      'https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com',
+      'https://analytics.google.com', 'https://stats.g.doubleclick.net']) {
       expect(origins).toContain(host)
       expect(directive(legacyPolicy, 'connect-src')).not.toContain(host)
       expect(directive(csp(lpSecurityHeaders), 'connect-src')).not.toContain(host)
       expect(directive(csp(campaignCspHeaders), 'connect-src')).not.toContain(host)
     }
-    expect(directive(publicPolicy, 'script-src')).toContain('https://www.googleadservices.com')
+    for (const host of ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net']) {
+      expect(directive(publicPolicy, 'script-src')).toContain(host)
+      expect(directive(legacyPolicy, 'script-src')).not.toContain(host)
+      expect(directive(csp(lpSecurityHeaders), 'script-src')).not.toContain(host)
+      expect(directive(csp(campaignCspHeaders), 'script-src')).not.toContain(host)
+    }
     expect(directive(publicPolicy, 'frame-src')).toContain('https://www.googletagmanager.com')
     expect(directive(publicPolicy, 'object-src')).toEqual(["'none'"])
     expect(directive(publicPolicy, 'frame-ancestors')).toEqual(["'self'"])
