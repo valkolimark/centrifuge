@@ -15,9 +15,10 @@ describe('native quote measurement', () => {
     ])
   })
 
-  it.each<Exclude<FormType, 'request_quote'>>([
+  const otherTypes: Exclude<FormType, 'request_quote'>[] = [
     'emergency_service', 'free_inspection', 'sell_centrifuge', 'contact', 'send_photos',
-  ])('does not classify %s as a quote request', (type) => {
+  ]
+  it.each(otherTypes)('does not classify %s as a quote request', (type) => {
     const dataLayer: unknown[] = []
     vi.stubGlobal('window', { dataLayer })
     trackFormSubmit(type, '/contact-cw/')
