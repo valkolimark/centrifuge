@@ -14,6 +14,7 @@ declare global {
 
 export type GA4Event =
   | { event: 'form_submit'; form_type: FormType; page_source?: string }
+  | { event: 'cw_quote_submit' }
   | { event: 'phone_click'; phone_role: string; phone_number: string }
   | { event: 'email_click'; email: string }
   | { event: 'cta_click'; cta_label: string; cta_location?: string }
@@ -42,5 +43,10 @@ export const trackEmailClick = (email: string) =>
 export const trackCtaClick = (cta_label: string, cta_location?: string) =>
   trackEvent({ event: 'cta_click', cta_label, cta_location })
 
-export const trackFormSubmit = (form_type: FormType, page_source?: string) =>
+export const trackFormSubmit = (form_type: FormType, page_source?: string) => {
   trackEvent({ event: 'form_submit', form_type, page_source })
+  // LeadForm calls this only after the server confirms the request. Keep the
+  // advertising event distinct from automatic form interaction and click events.
+  // No contact details, revenue, or supposed qualification are sent.
+  if (form_type === 'request_quote') trackEvent({ event: 'cw_quote_submit' })
+}

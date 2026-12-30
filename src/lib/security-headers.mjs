@@ -61,6 +61,27 @@ export const securityHeaders = [
   { key: 'X-DNS-Prefetch-Control', value: 'on' },
 ]
 
+// Public native pages use the isolated Google Analytics / Ads container.
+// Keep Google measurement endpoints explicit and out of the admin/API policy.
+// Google documents these origins for Ads conversion and conversion-linking:
+// https://developers.google.com/tag-platform/security/guides/csp#google-ads
+// US and Canada are the active campaign markets.
+const adsMeasurementOrigins = {
+  'script-src': ['https://www.googleadservices.com', 'https://www.google.com'],
+  'img-src': ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com', 'https://www.google.com', 'https://www.google.ca'],
+  'connect-src': ['https://www.googleadservices.com', 'https://googleads.g.doubleclick.net', 'https://pagead2.googlesyndication.com', 'https://www.google.com', 'https://www.google.ca', 'https://ad.doubleclick.net'],
+  'frame-src': [gtm],
+}
+const publicMeasurementCsp = csp.split('; ').map((directive) => {
+  const [name, ...sources] = directive.split(' ')
+  const additional = adsMeasurementOrigins[name]
+  return additional ? [name, ...new Set([...sources, ...additional])].join(' ') : directive
+}).join('; ')
+
+export const publicMeasurementHeaders = [
+  { key: 'Content-Security-Policy', value: publicMeasurementCsp },
+]
+
 // Static landing pages (/lp/*): HTML that embeds the Cognito seamless form and, on the two ChatGPT Ads
 // pages, the OpenAI Measurement Pixel (inert until a real Pixel ID is set). Same hardening as the site,
 // with only those origins added. The email campaign pages in the same folder also load GTM on the live
