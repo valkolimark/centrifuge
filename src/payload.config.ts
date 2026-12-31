@@ -151,7 +151,11 @@ export default buildConfig({
   globals: [SiteSettings, HeaderNav, FooterNav, LeadRouting, QuoteDefaults],
   db: postgresAdapter({
     pool: { connectionString, ...(ssl ? { ssl } : {}) },
-    push: process.env.NODE_ENV !== 'production',
+    // Schema push is opt-in. Local dev used to push to whatever database .env.local named, and on
+    // the shared Neon DB that meant an interactive prompt to DROP users.login_attempts / lock_until
+    // (login lockout is off outside production, so dev's schema lacks them) — one "y" would break
+    // production logins. Set PAYLOAD_PUSH=1 only against a throwaway Neon branch or local Postgres.
+    push: process.env.NODE_ENV !== 'production' && process.env.PAYLOAD_PUSH === '1',
   }),
   ...(emailAdapter ? { email: emailAdapter } : {}),
   plugins: [...storagePlugins],
