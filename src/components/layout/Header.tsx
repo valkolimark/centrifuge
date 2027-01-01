@@ -75,6 +75,7 @@ export function Header() {
             alt="Centrifuge World"
             width={300}
             height={100}
+            sizes="(max-width: 720px) 135px, 176px"
             priority
           />
         </Link>

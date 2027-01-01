@@ -1,3 +1,4 @@
+import {firstPose} from '@/lib/poster'
 import { serviceSummaries } from '@/content/service-summaries'
 import { EngineeringIcon } from '@/components/blocks/EngineeringIcon'
 import type { Metadata } from 'next'
@@ -138,7 +139,7 @@ export default async function HomePage() {
         ]}
       />
 
-      <MachineTour trustBar={trustBar} />
+      <MachineTour poster={firstPose("tour")} trustBar={trustBar} />
       <ShopGallery />
       <Section>
         <div className="mb-8 max-w-2xl">

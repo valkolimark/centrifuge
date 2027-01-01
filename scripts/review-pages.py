@@ -78,9 +78,11 @@ def evaluate(data):
     desc = summary['description']
     title = tidy(p.title)
     heading = tidy(' '.join(p.heading))
+    if title.lower().endswith(' | centrifuge'): bad.append('incomplete site name')
     if len(title)>60: bad.append('title length')
     if len(desc)>155: bad.append('description length')
     if desc and desc[-1] not in '.?!…': bad.append('unfinished description')
+    if 'TODO(' in ' '.join(p.main): bad.append('visible editorial note')
     if p.alt: bad.append('missing image alt attribute')
     name = brands.get(path.split('/')[2]) if path.startswith('/brands/') else ''
     if name:

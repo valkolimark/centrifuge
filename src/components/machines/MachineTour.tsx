@@ -23,7 +23,13 @@ function statIcon({ value, label }: TrustItem) {
   if (/brands|OEM/i.test(text)) return 'gear'
   return 'award'
 }
-export function MachineTour({ trustBar = defaults }: { trustBar?: TrustItem[] }) {
+export function MachineTour({
+  poster,
+  trustBar = defaults,
+}: {
+  poster?: string
+  trustBar?: TrustItem[]
+}) {
   const root = useRef<HTMLDivElement>(null)
   useEffect(() => {
     let disposed = false
@@ -35,7 +41,7 @@ export function MachineTour({ trustBar = defaults }: { trustBar?: TrustItem[] })
         if (!disposed && root.current) cleanup = mountTour(root.current)
       })
       .catch(() => {
-        /* The service links and decanter illustration remain usable. */
+        if (!disposed) root.current?.classList.add('cw-still')
       })
     return () => {
       disposed = true
@@ -55,9 +61,10 @@ export function MachineTour({ trustBar = defaults }: { trustBar?: TrustItem[] })
             ></canvas>
             <div className="cw-machine" role="group" aria-label="Explore the machine">
               <Image
-                src="/images/decanter-3d/first-frame.webp"
-                priority
+                src={poster || '/images/decanter-3d/first-frame.webp'}
+                loading="eager"
                 fetchPriority="high"
+                decoding={poster ? 'sync' : 'async'}
                 unoptimized
                 fill
                 className="cw-equipment-image"

@@ -128,7 +128,7 @@ export function InventoryBrowser({ items }: { items: Listing[] }) {
             </svg>
             Clear filters
           </button>
-          <Link href="/used-centrifuges/">
+          <Link prefetch={false} href="/used-centrifuges/">
             Shop by type <span aria-hidden="true">→</span>
           </Link>
         </div>
@@ -151,7 +151,7 @@ export function InventoryBrowser({ items }: { items: Listing[] }) {
             {filters.q.trim()
               ? 'Check the model number, clear a filter or '
               : 'Try another manufacturer or type, or '}
-            <Link href="/cw-ez-quote-for-sales/">request a machine</Link>.
+            <Link prefetch={false} href="/cw-ez-quote-for-sales/">request a machine</Link>.
           </p>
         </div>
       )}

@@ -1,3 +1,5 @@
+import { firstPose } from '@/lib/poster'
+import { slideNames } from './names'
 import Link from 'next/link'
 import Image from 'next/image'
 import { Blueprint } from '@/components/ui/Blueprint'
@@ -37,10 +39,13 @@ export function EquipmentHero({
               {primary.label}{' '}
               <span aria-hidden="true">{primary.href.startsWith('#') ? '↓' : '→'}</span>
             </Link>
-            <Link prefetch={false} href={secondary.href}>{secondary.label}</Link>
+            <Link prefetch={false} href={secondary.href}>
+              {secondary.label}
+            </Link>
           </div>
         </div>
         <MachinePreview
+          poster={firstPose(slideNames.indexOf(showcase.model))}
           model={showcase.model}
           alternate={showcase.alternate}
           image={photo(showcase.image)}

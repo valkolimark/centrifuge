@@ -23,6 +23,7 @@ function Icon({ name }: { name: string }) {
   )
 }
 interface StageProps {
+  poster?: string
   name: string
   system: boolean
   slug: string
@@ -32,6 +33,7 @@ interface StageProps {
   choices: { name: string; slug: string }[]
 }
 export function BrandStage({
+  poster,
   name,
   slug,
   system,
@@ -50,6 +52,7 @@ export function BrandStage({
   const select = useEquipmentSelection()?.select
   const [selected, setSelected] = useState(0)
   const current = equipment[selected]
+  const pose = selected === 0 ? poster : undefined
   const { spin: active, image } = current
   const [ready, setReady] = useState(false)
   useEffect(() => {
@@ -160,14 +163,16 @@ export function BrandStage({
               )}
               {!ready && (
                 <Image
-                  src={image.src}
-                  alt={image.alt}
+                  src={pose ?? image.src}
+                  alt={pose ? current.label + ' illustration' : image.alt}
                   fill
                   sizes="(max-width:700px) 94vw, 44vw"
-                  priority
+                  priority={!pose}
+                  loading={pose ? 'eager' : undefined}
                   fetchPriority="high"
+                  decoding={pose ? 'sync' : 'async'}
                   quality={active === null ? 75 : 60}
-                  className="object-contain p-5"
+                  className={pose ? 'object-contain' : 'object-contain p-5'}
                 />
               )}
               {active !== null && (
@@ -237,7 +242,7 @@ export function BrandStage({
               ))}
             </div>
             <div className="cw-example-note" aria-live="polite">
-              {ready
+              {ready || pose
                 ? current.label + ' illustration. Details vary by model.'
                 : image.caption}
             </div>

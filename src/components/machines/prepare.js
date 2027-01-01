@@ -1,4 +1,4 @@
-import { models } from './mechanics'
+import { models } from './mechanics.js'
 
 // The largest assembly has over 300k vertices. Build it off the UI thread.
 // On unsupported browsers the viewer falls back to its normal synchronous getMesh.

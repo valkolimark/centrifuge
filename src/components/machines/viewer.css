@@ -2410,8 +2410,12 @@
 .cw-viewer:not(.cw-rendered) .cw-open-mobile {
   visibility: hidden;
 }
-.cw-viewer:not(.cw-rendered) .cw-run::after {
-  height: 0;
+/* Reserve the scroll track from first paint so content below it never jumps
+   when the model finishes preparing. A static fallback needs no scroll track. */
+@media (scripting: none) {
+  .cw-viewer:not(.cw-rendered) .cw-run::after {
+    height: 0;
+  }
 }
 .cw-viewer.cw-full .cw-modal:not([open]) {
   display: none;
