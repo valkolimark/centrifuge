@@ -21,6 +21,28 @@ export function Turnstile({ onToken, resetSignal = 0 }: { onToken?: (token: stri
   const ref = useRef<HTMLDivElement>(null)
   const widgetId = useRef<string | null>(null)
   const [ready, setReady] = useState(false)
+  const [near, setNear] = useState(false)
+  useEffect(() => {
+    const form = ref.current?.closest('form')
+    if (!siteKey || !form) return
+    if (!('IntersectionObserver' in window)) {
+      setNear(true)
+      return
+    }
+    const activate = () => setNear(true)
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        activate()
+        observer.disconnect()
+      }
+    }, { rootMargin: '900px 0px' })
+    observer.observe(form)
+    form.addEventListener('focusin', activate)
+    return () => {
+      form.removeEventListener('focusin', activate)
+      observer.disconnect()
+    }
+  }, [siteKey])
 
   useEffect(() => {
     if (!siteKey || !ready || !ref.current || !window.turnstile) return
@@ -55,11 +77,11 @@ export function Turnstile({ onToken, resetSignal = 0 }: { onToken?: (token: stri
 
   return (
     <>
-      <Script
-        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+      {near && <Script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
         strategy="lazyOnload"
         onReady={() => setReady(true)}
-      />
+      />}
       <div ref={ref} className="cf-turnstile" />
     </>
   )

@@ -3,6 +3,7 @@
 // a file is absent so templates can fall back gracefully.
 import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+import { brands, brandBySlug } from './site'
 
 const ROOT = join(process.cwd(), 'content-migration')
 
@@ -66,15 +67,25 @@ export async function getBrandContent(slug: string): Promise<BrandContent | null
   } catch {
     /* DB unavailable → fall back to JSON */
   }
-  return readJson<BrandContent>(`oem/${slug}.json`)
+  const snapshot = readJson<BrandContent>(`oem/${slug}.json`)
+  if (snapshot) return snapshot
+  // Authored equipment guides have no scraped WordPress or Payload record.
+  const b = brandBySlug(slug)
+  if (!b?.guide) return null
+  return {
+    name: b.name, slug,
+    relatedBrands: (b.related ?? []).flatMap(key => {
+      const related = brandBySlug(key)
+      return related ? [{ label: related.name, href: '/brands/' + related.slug + '/' }] : []
+    }),
+  }
 }
 
 export function listBrandContentSlugs(): string[] {
   const dir = join(ROOT, 'oem')
-  if (!existsSync(dir)) return []
-  return readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
-    .map((f) => f.replace(/\.json$/, ''))
+  const authored = brands.filter(b => b.guide).map(b => b.slug)
+  const existing = existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : []
+  return Array.from(new Set([...existing, ...authored]))
 }
 
 // ── Industries (single array file) ────────────────────────────

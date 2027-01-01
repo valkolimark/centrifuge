@@ -5,27 +5,21 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { VideoFacade } from '@/components/blocks/VideoFacade'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { JsonLd } from '@/components/JsonLd'
-import { videoObjectSchema, breadcrumbSchema } from '@/lib/schema'
+import { videoObjectSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
-import { SITE_URL } from '@/lib/site'
 import { CHANNEL_VIDEOS, CHANNEL_URL, toVideoSource, youtubeEmbedUrl } from '@/lib/videos'
 
 export const metadata: Metadata = buildMetadata(
   {
     title: 'Centrifuge Repair Videos | Centrifuge World',
     description:
-      'Shop tours and centrifuge repair videos from Centrifuge World — decanter, basket, disc-stack, and brand-specific rebuilds for Sharples, Alfa Laval, Westfalia, Andritz, and more.',
+      'Watch Centrifuge World rebuild decanters, baskets and disc stack separators. See shop footage of Sharples, Alfa Laval, Westfalia and Andritz equipment.',
   },
   '/resources/videos/',
 )
 
 export default function VideosPage() {
   const schema = [
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'Resources', url: `${SITE_URL}/resources/` },
-      { name: 'Videos', url: `${SITE_URL}/resources/videos/` },
-    ]),
     ...CHANNEL_VIDEOS.map((v) =>
       videoObjectSchema({
         name: `${v.title} — Centrifuge World`,

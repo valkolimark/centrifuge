@@ -1,229 +1,163 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { navigation, featuredBrands, type NavItem } from '@/lib/site'
-import { ButtonLink } from '@/components/ui/Button'
+import { usePathname } from 'next/navigation'
+import { navigation, type NavItem } from '@/lib/site'
+import { SearchBox } from '@/components/search/SearchBox'
 import { EmergencyBar } from './EmergencyBar'
 import { MobileMenu } from './MobileMenu'
-import { cn } from '@/lib/cn'
+import { Icon, inSection, NavContent, Quote } from './NavContent'
+import s from './header.module.css'
 
-function Logo() {
-  return (
-    <Link href="/" className="inline-flex items-center" aria-label="Centrifuge World — home">
-      <Image
-        src="/logo/cw-logo-black.webp"
-        alt="Centrifuge World"
-        width={300}
-        height={100}
-        priority
-        className="h-10 w-auto sm:h-11"
-      />
-    </Link>
-  )
-}
+type Section = NavItem['id']
 
 export function Header() {
-  const [open, setOpen] = useState<string | null>(null)
-  const [mobileOpen, setMobileOpen] = useState(false)
-  const navRef = useRef<HTMLElement>(null)
+  const path = usePathname()
+  const [open, setOpen] = useState<Section | null>(null)
+  const selected = useRef<Section | null>(null)
+  const timer = useRef<number | undefined>(undefined)
+  const nav = useRef<HTMLElement>(null)
+  const search = useRef<HTMLInputElement>(null)
 
-  useEffect(() => {
-    function onKey(e: KeyboardEvent) {
-      if (e.key === 'Escape') setOpen(null)
-    }
-    function onClick(e: MouseEvent) {
-      if (navRef.current && !navRef.current.contains(e.target as Node)) setOpen(null)
-    }
-    document.addEventListener('keydown', onKey)
-    document.addEventListener('click', onClick)
-    return () => {
-      document.removeEventListener('keydown', onKey)
-      document.removeEventListener('click', onClick)
-    }
+  const close = useCallback(() => {
+    window.clearTimeout(timer.current)
+    selected.current = null
+    setOpen(null)
   }, [])
 
-  return (
-    <header className="sticky top-0 z-40 bg-white shadow-sm">
-      <EmergencyBar />
-      <div className="border-b border-steel-300">
-        <div className="container-cw flex items-center justify-between gap-4 py-3">
-          <Logo />
+  useEffect(() => {
+    close()
+    function outside(e: PointerEvent) {
+      if (!nav.current?.contains(e.target as Node)) close()
+    }
+    const desktop = window.matchMedia('(min-width:1024px)')
+    desktop.addEventListener('change', close)
+    document.addEventListener('pointerdown', outside)
+    return () => {
+      window.clearTimeout(timer.current)
+      desktop.removeEventListener('change', close)
+      document.removeEventListener('pointerdown', outside)
+    }
+  }, [close, path])
 
-          <nav ref={navRef} aria-label="Primary" className="hidden items-center gap-1 lg:flex">
-            {navigation.header.map((item) => (
-              <NavEntry key={item.label} item={item} open={open} setOpen={setOpen} />
-            ))}
-          </nav>
+  useEffect(() => {
+    if (!open) return
+    function escape(e: KeyboardEvent) {
+      if (e.key !== 'Escape') return
+      if (nav.current?.contains(document.activeElement)) {
+        nav.current
+          .querySelector<HTMLButtonElement>('button[aria-expanded="true"]')
+          ?.focus()
+      }
+      close()
+    }
+    document.addEventListener('keydown', escape)
+    return () => document.removeEventListener('keydown', escape)
+  }, [open, close])
 
-          <div className="flex items-center gap-2">
-            <ButtonLink href="/cw-ez-quote-for-sales/" className="hidden sm:inline-flex" size="md">
-              Request a Quote
-            </ButtonLink>
-            <button
-              type="button"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-button border border-steel-300 text-navy lg:hidden"
-              aria-expanded={mobileOpen}
-              aria-controls="mobile-menu"
-              onClick={() => setMobileOpen(true)}
-            >
-              <span className="sr-only">Open menu</span>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-              </svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
-    </header>
-  )
-}
-
-function NavEntry({
-  item,
-  open,
-  setOpen,
-}: {
-  item: NavItem
-  open: string | null
-  setOpen: (v: string | null) => void
-}) {
-  if ('href' in item && item.href) {
-    return (
-      <Link href={item.href} className="rounded px-3 py-2 text-[0.95rem] font-medium text-steel-700 hover:text-navy">
-        {item.label}
-      </Link>
-    )
+  // Hover previews the menu. The first click keeps that preview open.
+  function activate(id: Section) {
+    window.clearTimeout(timer.current)
+    if (selected.current === id) return close()
+    selected.current = id
+    setOpen(id)
   }
 
-  const isOpen = open === item.label
-  const panelId = `nav-${item.label.replace(/\s+/g, '-').toLowerCase()}`
-
   return (
-    <div
-      className="relative"
-      onMouseEnter={() => setOpen(item.label)}
-      onMouseLeave={() => setOpen(null)}
-    >
-      <button
-        type="button"
-        className={cn(
-          'flex items-center gap-1 rounded px-3 py-2 text-[0.95rem] font-medium hover:text-navy',
-          isOpen ? 'text-navy' : 'text-steel-700',
-        )}
-        aria-expanded={isOpen}
-        aria-controls={panelId}
-        onClick={() => setOpen(isOpen ? null : item.label)}
-      >
-        {item.label}
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-        </svg>
-      </button>
-
-      {isOpen ? (
-        <div
-          id={panelId}
-          className="absolute left-0 top-full z-50 mt-1 rounded-card border border-steel-300 bg-white p-4 shadow-lg"
-          role="group"
-          aria-label={item.label}
-        >
-          <MenuPanel item={item} onNavigate={() => setOpen(null)} />
-        </div>
-      ) : null}
-    </div>
-  )
-}
-
-function MenuPanel({ item, onNavigate }: { item: NavItem; onNavigate: () => void }) {
-  if (!('type' in item)) return null
-  if (item.type === 'megamenu' && 'groups' in item && item.groups) {
-    return (
-      <div className="grid w-[46rem] grid-cols-3 gap-6">
-        {item.groups.map((group) => (
-          <div key={group.heading}>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-steel-500">
-              {group.heading}
-            </p>
-            <ul className="space-y-1">
-              {group.items.map((leaf) => (
-                <li key={leaf.label}>
-                  <MenuLink leaf={leaf} onNavigate={onNavigate} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
-    )
-  }
-
-  if (item.type === 'megamenu' && item.label === 'Brands We Service') {
-    return (
-      <div className="w-[36rem]">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-steel-500">Featured Brands</p>
-        <ul className="grid grid-cols-2 gap-x-6 gap-y-1">
-          {featuredBrands.map((b) => (
-            <li key={b.slug}>
-              <Link
-                href={`/brands/${b.slug}/`}
-                className="block rounded px-2 py-1.5 text-sm text-steel-700 hover:bg-steel-100 hover:text-navy"
-                onClick={onNavigate}
-              >
-                {b.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <Link
-          href="/brands/"
-          className="mt-3 inline-block font-semibold text-link hover:text-navy"
-          onClick={onNavigate}
-        >
-          All 45+ Brands →
+    <header className={s.header}>
+      <EmergencyBar path={path} />
+      <div className={s.shell + ' ' + s.main}>
+        <Link href="/" prefetch={false} className={s.logo} aria-label="Centrifuge World — home">
+          <Image
+            src="/logo/cw-logo-black.webp"
+            alt="Centrifuge World"
+            width={300}
+            height={100}
+            priority
+          />
         </Link>
+        <nav
+          ref={nav}
+          aria-label="Primary"
+          className={s.primary}
+          onBlur={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget)) close()
+          }}
+        >
+          {navigation.header.map((item) => {
+            const active = open === item.id
+            const panel = 'nav-' + item.id
+            return (
+              <div
+                key={item.id}
+                className={item.type === 'dropdown' ? s.short : s.wide}
+                onPointerEnter={(e) => {
+                  if (
+                    e.pointerType !== 'mouse' ||
+                    search.current?.getAttribute('aria-expanded') === 'true'
+                  )
+                    return
+                  window.clearTimeout(timer.current)
+                  if (active || nav.current?.querySelector('[role="group"]:focus-within'))
+                    return
+                  timer.current = window.setTimeout(() => {
+                    selected.current = null
+                    setOpen(item.id)
+                  }, 125)
+                }}
+                onPointerLeave={(e) => {
+                  if (e.pointerType !== 'mouse') return
+                  window.clearTimeout(timer.current)
+                  if (!e.currentTarget.querySelector('[role="group"]:focus-within'))
+                    timer.current = window.setTimeout(close, 170)
+                }}
+              >
+                <button
+                  type="button"
+                  className={s.trigger}
+                  aria-expanded={active}
+                  aria-controls={panel}
+                  data-current={!open && inSection(item, path)}
+                  onFocus={() => {
+                    if (!active) close()
+                  }}
+                  onClick={() => activate(item.id)}
+                  onKeyDown={(e) => {
+                    if (e.key !== 'ArrowDown') return
+                    e.preventDefault()
+                    window.clearTimeout(timer.current)
+                    selected.current = item.id
+                    setOpen(item.id)
+                    requestAnimationFrame(() =>
+                      document
+                        .querySelector<HTMLAnchorElement>('#' + panel + ' a')
+                        ?.focus(),
+                    )
+                  }}
+                >
+                  {item.label} <Icon name="down" size={14} />
+                </button>
+                <div
+                  id={panel}
+                  className={s.panel}
+                  role="group"
+                  aria-label={item.label}
+                  hidden={!active}
+                >
+                  <NavContent item={item} path={path} onNavigate={close} />
+                </div>
+              </div>
+            )
+          })}
+        </nav>
+        <div className={s.actions}>
+          <SearchBox inputRef={search} onOpen={close} />
+          <Quote />
+          <MobileMenu path={path} onSearch={() => search.current?.focus()} />
+        </div>
       </div>
-    )
-  }
-
-  if (item.type === 'dropdown') {
-    return (
-      <ul className="w-64 space-y-1">
-        {item.items.map((leaf) => (
-          <li key={leaf.label}>
-            <MenuLink leaf={leaf} onNavigate={onNavigate} />
-          </li>
-        ))}
-      </ul>
-    )
-  }
-  return null
-}
-
-function MenuLink({
-  leaf,
-  onNavigate,
-}: {
-  leaf: { label: string; href: string; external?: boolean; style?: string }
-  onNavigate: () => void
-}) {
-  const cls = cn(
-    'block rounded px-2 py-1.5 text-sm hover:bg-steel-100',
-    leaf.style === 'emergency' ? 'font-semibold text-safety' : 'text-steel-700 hover:text-navy',
-  )
-  if (leaf.external) {
-    return (
-      <a href={leaf.href} className={cls} onClick={onNavigate}>
-        {leaf.label}
-      </a>
-    )
-  }
-  return (
-    <Link href={leaf.href} className={cls} onClick={onNavigate}>
-      {leaf.label}
-    </Link>
+    </header>
   )
 }

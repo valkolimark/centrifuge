@@ -1,3 +1,4 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -19,6 +20,7 @@ export default async function BlogIndex() {
   const posts = await getBlogPosts()
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="CollectionPage" items={posts.map(({title,slug})=>({name:title,href:'/resources/blog/'+slug+'/'}))} />
       <Breadcrumbs items={[{ name: 'Resources', url: '/resources/' }, { name: 'Blog', url: '/resources/blog/' }]} />
       <Section>
         <div className="max-w-2xl">
@@ -28,7 +30,7 @@ export default async function BlogIndex() {
         <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((p) => (
             <li key={p.slug}>
-              <Link href={`/resources/blog/${p.slug}/`} className="block h-full overflow-hidden rounded-card border border-steel-300 bg-white hover:border-blue hover:shadow-md">
+              <Link href={`/resources/blog/${p.slug}/`} className="cw-link-card block h-full overflow-hidden rounded-card border border-steel-300 bg-white hover:border-blue hover:shadow-md">
                 {p.hero ? (
                   <Image src={p.hero.src} alt={p.hero.alt} width={800} height={500} sizes="(max-width:1024px) 100vw, 33vw" className="aspect-[16/10] w-full object-cover" />
                 ) : null}

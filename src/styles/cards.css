@@ -1,0 +1,180 @@
+.cw-section-title {
+  margin-bottom: 1.55rem;
+  color: #071925;
+  font-size: clamp(2.05rem, 3.45vw, 3.1rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+.cw-section-title::after {
+  content: '.';
+  color: var(--color-blue-mid);
+}
+.cw-link-card,
+.cw-info-card,
+.cw-family-card,
+.cw-brand-card,
+.cw-stat {
+  border: 1px solid #cfdee7;
+  box-shadow: var(--shadow-sm);
+  background: white;
+  border-radius: var(--radius-card);
+  overflow-wrap: anywhere;
+}
+.cw-info-card,
+.cw-stat {
+  background: linear-gradient(120deg, #f6fbff, white 75%);
+  border-top: 3px solid var(--color-blue-mid);
+}
+.cw-info-card h3,
+.cw-link-card h3,
+.cw-link-card > .font-semibold:first-of-type {
+  font: 700 1.2rem/1.25 var(--font-heading);
+  letter-spacing: -0.02em;
+  color: #0a283b;
+}
+.cw-link-card {
+  height: 100%;
+}
+.cw-info-card > svg,
+.cw-link-card > svg,
+.cw-why > svg {
+  margin-bottom: 1.15rem;
+  color: var(--color-navy);
+}
+.cw-link-card,
+.cw-brand-card {
+  transition:
+    transform 0.2s ease-out,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.cw-link-card:is(:hover, :focus-visible),
+.cw-brand-card:is(:hover, :focus-visible) {
+  border-color: var(--color-blue);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  color: var(--color-blue);
+}
+.cw-link-card:is(:hover, :focus-visible) :is(h3, .font-semibold) {
+  color: var(--color-blue);
+}
+.cw-answer {
+  background: linear-gradient(110deg, #e2f3fd, #f3f8fa);
+  border-left-color: var(--color-blue-mid);
+  padding: clamp(1.25rem, 2vw, 1.7rem);
+}
+.cw-answer > p:first-child {
+  font: 700 1.17rem/1.3 var(--font-heading);
+  margin-bottom: 0.45rem;
+}
+.cw-questions {
+  border-color: #cfdee7;
+  box-shadow: var(--shadow-sm);
+}
+.cw-questions summary {
+  min-height: 4.1rem;
+  letter-spacing: -0.01em;
+}
+.cw-questions summary svg {
+  padding: 0.35rem;
+  width: 30px;
+  height: 30px;
+  color: var(--color-blue);
+  background: #e7f5fd;
+  border-radius: 50%;
+}
+.cw-questions details[open] summary svg {
+  color: white;
+  background: var(--color-blue);
+}
+.cw-questions details[open] {
+  background: #f3faff;
+  box-shadow: inset 3px 0 var(--color-blue-mid);
+}
+.cw-questions summary:hover {
+  color: var(--color-blue);
+}
+.cw-questions details p {
+  max-width: 74ch;
+  line-height: 1.6;
+}
+.cw-why {
+  --cw-detail: #5ad4ff;
+  background: linear-gradient(130deg, #ffffff10, #091f3545);
+  padding: 1.65rem;
+}
+.cw-why > svg {
+  color: white;
+}
+.cw-why h3 {
+  font-size: 1.35rem;
+}
+.cw-brand-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  height: 100%;
+  color: #0a283b;
+  padding: 1rem;
+}
+.cw-brand-thumb {
+  width: clamp(4.5rem, 7.2vw, 6rem);
+  aspect-ratio: 1.14;
+  display: grid;
+  place-content: center;
+  overflow: hidden;
+  background: #edf6fc;
+  color: var(--color-navy);
+  border-radius: 4px;
+}
+.cw-brand-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cw-brand-card > span:last-child {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.cw-family-card {
+  padding: clamp(0.8rem, 1.6vw, 1.35rem);
+}
+.cw-family-card > div {
+  padding: 0.3rem 0.45rem 0.55rem;
+}
+.cw-family-card h3 {
+  color: #071925;
+  font-size: 1.65rem;
+  letter-spacing: -0.035em;
+}
+.cw-family-card > div > div a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 440px) {
+  .cw-brand-card {
+    padding: 0.75rem;
+    gap: 0.65rem;
+  }
+  .cw-brand-thumb {
+    width: 3.75rem;
+  }
+}
+.cw-newsletter {
+  --focus-ring: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(105deg, #042337, #064262 52%, #063149);
+  border-bottom: 1px solid #3e748e;
+}
+.cw-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.cw-wrap > li {
+  flex: 1 1 calc(33.333% - 1rem);
+  min-width: min(100%, 16rem);
+}

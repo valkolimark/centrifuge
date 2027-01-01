@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { cn } from '@/lib/cn'
 
 // FileUpload (task 1.4): client-side image compression to <=1MB per image, max 6.
@@ -40,6 +40,7 @@ export function FileUpload({
   label?: string
   onChange?: (files: File[]) => void
 }) {
+  const inputId = useId()
   const [files, setFiles] = useState<File[]>([])
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string>()
@@ -69,10 +70,11 @@ export function FileUpload({
 
   return (
     <div>
-      <label className="mb-1 block text-sm font-medium text-steel-700">
+      <label htmlFor={inputId} className="mb-1 block text-sm font-medium text-steel-700">
         {label} <span className="text-steel-500">(up to {MAX_FILES}, ≤1MB each after compression)</span>
       </label>
       <input
+        id={inputId}
         type="file"
         name={name}
         accept="image/*"

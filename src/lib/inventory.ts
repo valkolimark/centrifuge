@@ -1,5 +1,8 @@
+import { inventoryBrandSlug } from './brand-paths'
 import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
+import archivedListings from '@/content/inventory-archive.json'
+import selectedPhotos from '@/content/inventory-photos.json'
 import { getPayloadClient } from './payload'
 
 export interface InventorySpec {
@@ -27,6 +30,7 @@ export interface InventoryItem {
   description?: string
   specs: InventorySpec[]
   images: InventoryImage[]
+  archivedGallery?: boolean
   featured?: boolean
   seoTitle?: string
   seoDescription?: string
@@ -84,6 +88,31 @@ export function mapItem(d: RawDoc): InventoryItem {
   }
 }
 
+// Use the verified original listing only if the live gallery is empty and every
+// identifier matches. New CMS photography always takes precedence.
+export function withOriginalGallery(item: InventoryItem): InventoryItem {
+  if (item.images.length || item.availability === 'sold') return item
+  const archive = archivedListings.find(
+    row => row.id === item.id && row.slug === item.slug && row.model === item.model,
+  )
+  return archive ? { ...item, images:archive.images, archivedGallery:true } : item
+}
+
+// Match the exact gallery asset. A model can have several different units for sale.
+const localPhotos: Record<string, string> = selectedPhotos
+export function inventoryPhoto(images: InventoryImage[]) {
+  const urls = images.map(({ url }) => url.replace(/^https:\/\/(?:www\.)?centrifuge\.com\//i, '/'))
+  for (const url of urls) {
+    if (Object.hasOwn(localPhotos, url)) return localPhotos[url]
+  }
+  // New listings can use the same photo hosts configured in next.config.mjs.
+  return urls.find((url) =>
+    url.startsWith('/images/') ||
+    url.startsWith('/api/media/file/') ||
+    /^https:\/\/(?:[\w-]+\.public\.blob\.vercel-storage\.com|centrifuge-im\.s3\.amazonaws\.com)\//i.test(url),
+  )
+}
+
 // Snapshot fallback, mirroring the other content loaders (src/lib/content.ts). Without
 // it a DB outage returned [], /inventory/[slug] called notFound(), and ISR cached that
 // 404 for an hour — the same failure that took out the service pages on 2026-07-24.
@@ -93,7 +122,16 @@ function readInventorySnapshot(): InventoryItem[] {
     const p = join(process.cwd(), 'content-migration', 'inventory.json')
     if (!existsSync(p)) return []
     const docs = JSON.parse(readFileSync(p, 'utf8')) as InventoryItem[]
-    return docs.filter((d) => d.availability !== 'sold')
+    const available = docs.filter((d) => d.availability !== 'sold').map(withOriginalGallery)
+    if (process.env.CW_SNAPSHOT_PREVIEW !== '1') return available
+    // The disconnected preview can't serve Payload uploads. Show the same selected
+    // photo when someone follows a search result to the inventory listing.
+    return available.map((d) => {
+      if (d.archivedGallery) return d
+      const url = inventoryPhoto(d.images)
+      const images = url?.startsWith('/images/') ? [{ url, alt: d.title }] : []
+      return { ...d, images }
+    })
   } catch {
     return []
   }
@@ -110,40 +148,21 @@ export async function getInventory(): Promise<InventoryItem[]> {
       depth: 1,
       limit: 300,
     })
-    if (res.docs.length) return res.docs.map((d) => mapItem(d as unknown as RawDoc))
+    // An intentionally empty catalogue must stay empty.
+    return res.docs.map((d) => withOriginalGallery(mapItem(d as unknown as RawDoc)))
   } catch {
     /* DB unavailable → snapshot */
   }
   return readInventorySnapshot()
 }
 
-// Available machines for a given OEM brand (CYCLE-INV-1 Phase 2). `brand` is a free-text field,
-// so match on a normalized comparison (case/space/hyphen/parenthetical-insensitive) — handles
-// "Krauss-Maffei" ↔ "Krauss Maffei" etc. Returns the most-recently-listed first + the full count.
-const normBrand = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^a-z0-9]+/g, '')
-export async function getInventoryByBrand(brandName: string, limit = 6): Promise<{ items: InventoryItem[]; total: number }> {
-  const target = normBrand(brandName || '')
-  if (!target) return { items: [], total: 0 }
-  try {
-    const payload = await getPayloadClient()
-    const res = await payload.find({
-      collection: 'inventory',
-      where: { and: [{ _status: { equals: 'published' } }, { availability: { equals: 'available' } }] },
-      sort: '-createdAt',
-      depth: 1,
-      limit: 300,
-    })
-    const matches = res.docs
-      .map((d) => mapItem(d as unknown as RawDoc))
-      .filter((i) => {
-        const b = normBrand(i.brand || '')
-        if (!b) return false
-        return b === target || (target.length >= 5 && (b.includes(target) || target.includes(b)))
-      })
-    return { items: matches.slice(0, limit), total: matches.length }
-  } catch {
-    return { items: [], total: 0 }
-  }
+// Mirror the catalogue on brand pages, including exact nameplate spelling variants.
+export async function getInventoryByBrand(brandName: string, limit = 6) {
+  const slug = inventoryBrandSlug(brandName)
+  const matches = slug ? (await getInventory()).filter(item =>
+    item.availability === 'available' && inventoryBrandSlug(item.brand) === slug
+  ) : []
+  return { items: matches.slice(0, limit), total: matches.length }
 }
 
 export async function getInventoryItem(slug: string): Promise<InventoryItem | null> {
@@ -158,7 +177,7 @@ export async function getInventoryItem(slug: string): Promise<InventoryItem | nu
     const doc = res.docs[0]
     // Only fall through to the snapshot when the DB is unreachable — a genuine
     // "no such machine" must stay a 404, not resurrect a deleted listing.
-    if (doc) return mapItem(doc as unknown as RawDoc)
+    if (doc) return withOriginalGallery(mapItem(doc as unknown as RawDoc))
     return null
   } catch {
     return readInventorySnapshot().find((i) => i.slug === slug) ?? null

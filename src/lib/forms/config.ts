@@ -30,6 +30,13 @@ export const EQUIPMENT_OPTIONS = [
   { value: 'pusher', label: 'Pusher' },
   { value: 'peeler', label: 'Peeler' },
   { value: 'gearbox', label: 'Gearbox' },
+  { value: 'tubular', label: 'Tubular bowl' },
+  { value: 'inverting', label: 'Inverting filter' },
+  { value: 'scroll', label: 'Screen scroll' },
+  { value: 'extractor', label: 'Centrifugal extractor' },
+  { value: 'vertical', label: 'Vertical solid bowl' },
+  { value: 'vibratory', label: 'Vibrating basket' },
+  { value: 'lab', label: 'Laboratory rotor' },
   { value: 'other', label: 'Other' },
 ]
 

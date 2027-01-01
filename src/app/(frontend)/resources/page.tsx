@@ -1,3 +1,5 @@
+import { PageSchema } from '@/components/PageSchema'
+import { EngineeringIcon } from '@/components/blocks/EngineeringIcon'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteShell } from '@/components/layout/SiteShell'
@@ -24,17 +26,19 @@ const RESOURCES = [
 export default function ResourcesIndex() {
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="CollectionPage" />
       <Breadcrumbs items={[{ name: 'Resources', url: '/resources/' }]} />
       <Section>
         <div className="max-w-2xl">
           <h1>Resources</h1>
           <p className="mt-3 text-steel-700">Videos, guides, and answers from our shop.</p>
         </div>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {RESOURCES.map((r) =>
+        <ul className="cw-wrap mt-8">
+          {RESOURCES.map((r, index) =>
             r.live ? (
               <li key={r.href}>
-                <Link href={r.href} className="block h-full rounded-card border border-steel-300 bg-white p-5 hover:border-blue hover:shadow-md">
+                <Link href={r.href} className="cw-link-card block h-full rounded-card border border-steel-300 bg-white p-5 hover:border-blue hover:shadow-md">
+                  <EngineeringIcon name={(['gear','quote','guide','inspect','plant'] as const)[index]} />
                   <p className="font-semibold text-navy">{r.label}</p>
                   <p className="mt-1 text-sm text-steel-500">{r.desc}</p>
                   <span className="mt-3 inline-block text-sm font-semibold text-link">View →</span>

@@ -1,3 +1,4 @@
+import { Blueprint } from '@/components/ui/Blueprint'
 import type { ElementType, ReactNode } from 'react'
 import { cn } from '@/lib/cn'
 
@@ -26,9 +27,21 @@ export function Section({
   children: ReactNode
   id?: string
 }) {
+  const technical = tone === 'navy' || tone === 'deep'
   return (
-    <As id={id} className={cn(tones[tone], 'py-[var(--space-8)]', className)}>
-      <div className={cn('container-cw', containerClassName)}>{children}</div>
+    <As
+      id={id}
+      className={cn(
+        tones[tone],
+        technical && 'relative',
+        'py-[var(--space-8)]',
+        className,
+      )}
+    >
+      {technical && <Blueprint surface="panel" />}
+      <div className={cn('container-cw', technical && 'relative', containerClassName)}>
+        {children}
+      </div>
     </As>
   )
 }

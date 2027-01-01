@@ -77,6 +77,7 @@ export function locationPhone(loc: Location): PhoneRole {
 export interface NavLeaf {
   label: string
   href: string
+  picture?: string
   external?: boolean
   style?: string
 }
@@ -84,15 +85,19 @@ export interface NavGroup {
   heading: string
   items: NavLeaf[]
 }
-export type NavItem =
-  | { label: string; type: 'megamenu'; groups?: NavGroup[]; featured_from?: string; footer_link?: NavLeaf }
-  | { label: string; type: 'dropdown'; items: NavLeaf[] }
-  | { label: string; href: string }
+export type NavItem = {
+  id: 'services' | 'equipment' | 'brands' | 'industries' | 'resources'
+  label: string
+  overview: NavLeaf
+} & (
+  | { type: 'megamenu'; groups?: NavGroup[]; featured_from?: string }
+  | { type: 'dropdown'; items: NavLeaf[] }
+)
 
 export const navigation = navJson as {
   header: NavItem[]
   header_utility: Array<{ label: string; phone?: string; href?: string; style: string; always_visible?: boolean }>
-  mobile_menu_order: string[]
+  secondary: NavLeaf[]
   footer: Record<string, unknown>
 }
 
@@ -102,6 +107,9 @@ export interface Brand {
   slug: string
   legacy_slugs: string[]
   legacy_misspellings?: string[]
+  aliases?: string[]
+  guide?: 'industrial' | 'system' | 'laboratory'
+  related?: string[]
   featured?: boolean
   models_seen?: string[]
   note?: string

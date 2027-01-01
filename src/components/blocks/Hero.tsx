@@ -1,3 +1,4 @@
+import { Blueprint } from '@/components/ui/Blueprint'
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { cn } from '@/lib/cn'
@@ -15,8 +16,10 @@ export function Hero({
   actions,
   image,
   media,
+  compact = false,
 }: {
   variant?: Variant
+  compact?: boolean
   eyebrow?: string
   title: ReactNode
   subtitle?: ReactNode
@@ -31,7 +34,7 @@ export function Hero({
   return (
     <section
       className={cn(
-        'relative overflow-hidden',
+        'relative isolate overflow-hidden',
         variant === 'home' && 'bg-blue-deep text-white',
         variant === 'emergency' && 'bg-safety text-white',
         variant === 'interior' && !image && 'bg-steel-100 text-body',
@@ -65,9 +68,17 @@ export function Hero({
         </div>
       ) : null}
 
-      <div className="container-cw relative py-[var(--space-9)]">
-        <div className={cn(media ? 'grid items-start gap-8 lg:grid-cols-2 lg:gap-12' : '')}>
-          <div className="max-w-2xl">
+      {!image && variant !== 'emergency' && <Blueprint surface={dark ? "panel" : "light"} />}
+      <div
+        className={cn(
+          'container-cw relative',
+          compact ? 'py-7 md:py-10' : 'py-[var(--space-9)]',
+        )}
+      >
+        <div
+          className={cn(media ? 'grid items-start gap-8 lg:grid-cols-2 lg:gap-12' : '')}
+        >
+          <div className={compact ? 'max-w-4xl' : 'max-w-2xl'}>
             {eyebrow ? (
               <p
                 className={cn(
@@ -78,11 +89,36 @@ export function Hero({
                 {eyebrow}
               </p>
             ) : null}
-            <h1 className={cn(dark && 'text-white')}>{title}</h1>
+            <h1
+              className={cn(
+                dark && 'text-white',
+                compact && 'text-[clamp(2rem,4.1vw,3.75rem)] tracking-tight',
+              )}
+            >
+              {title}
+            </h1>
             {subtitle ? (
-              <p className={cn('mt-4 text-lg', dark ? 'text-white/90' : 'text-steel-700')}>{subtitle}</p>
+              <p
+                className={cn(
+                  compact ? 'mt-3 text-base' : 'mt-4 text-lg',
+                  dark ? 'text-white/90' : 'text-steel-700',
+                )}
+              >
+                {subtitle}
+              </p>
             ) : null}
-            {actions ? <div className="mt-7 flex flex-wrap gap-3">{actions}</div> : null}
+            {actions ? (
+              <div
+                className={cn(
+                  'flex flex-wrap',
+                  compact
+                    ? 'mt-5 gap-2 [&>a]:px-3 [&>a]:text-sm sm:[&>a]:px-5'
+                    : 'mt-7 gap-3',
+                )}
+              >
+                {actions}
+              </div>
+            ) : null}
           </div>
           {media ? <div className="w-full lg:justify-self-end">{media}</div> : null}
         </div>

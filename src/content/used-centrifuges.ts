@@ -32,7 +32,7 @@ export const USED_HUB = {
   h1: 'Used Industrial Centrifuges for Sale — We Buy & Sell',
   seoTitle: 'Used Centrifuges for Sale | Buy & Sell | Centrifuge World',
   seoDescription:
-    'Buy reconditioned used industrial centrifuges or sell your machine to Centrifuge World. Decanters, baskets, disc-stack separators, pushers & peelers — 45+ brands.',
+    'Compare used industrial centrifuges by type, make and model. Browse inventory, request a quote or sell your machine to Centrifuge World.',
   answerQuestion: 'Where can I buy or sell used industrial centrifuges?',
   answerBox:
     'Centrifuge World buys and sells used industrial centrifuges. Since 1939 we have reconditioned and traded decanter, basket, disc-stack, pusher, and peeler machines across 45+ OEM brands. Buy an inspected, rebuilt machine or sell yours — nationwide, with a 24/7 line for urgent needs.',
@@ -76,7 +76,7 @@ export const USED_CATEGORIES: UsedCentrifugePage[] = [
     h1: 'Used Decanter Centrifuges for Sale',
     seoTitle: 'Used Decanter Centrifuges for Sale | Centrifuge World',
     seoDescription:
-      'Buy reconditioned used decanter centrifuges or sell yours to Centrifuge World. Solid-bowl decanters from Sharples, Alfa Laval, GEA Westfalia, Andritz, Bird, and more.',
+      'Compare used solid-bowl decanter centrifuges from Sharples, Alfa Laval and other manufacturers. Review listings or request a quote.',
     answerQuestion: 'Where can I buy a used decanter centrifuge?',
     answerBox:
       'Centrifuge World buys and sells used decanter (solid-bowl) centrifuges. We recondition — rebuilding bowls, scrolls, gearboxes, and bearings, then balancing and test-running — so a used decanter arrives ready to separate. We also buy decanters of most brands and conditions across the US.',
@@ -116,7 +116,7 @@ export const USED_CATEGORIES: UsedCentrifugePage[] = [
     h1: 'Used Basket Centrifuges for Sale',
     seoTitle: 'Used Basket Centrifuges for Sale | Centrifuge World',
     seoDescription:
-      'Buy reconditioned used basket centrifuges or sell yours to Centrifuge World. Peeler and manual-discharge basket machines from Tolhurst, Ametek, Sanborn, and more.',
+      'Compare used basket centrifuges by manufacturer, size and discharge method. Find batch filtration equipment or sell your machine.',
     answerQuestion: 'Where can I buy a used basket centrifuge?',
     answerBox:
       'Centrifuge World buys and sells used basket centrifuges, including peeler and manual-discharge machines. We recondition baskets, spindles, bearings, and drives, then balance and test-run the machine so a used basket centrifuge is ready for dependable batch separation. We buy machines of most brands and conditions.',
@@ -194,7 +194,7 @@ export const USED_CATEGORIES: UsedCentrifugePage[] = [
     h1: 'Used Pusher & Peeler Centrifuges for Sale',
     seoTitle: 'Used Pusher & Peeler Centrifuges for Sale | Centrifuge World',
     seoDescription:
-      'Buy reconditioned used pusher and peeler centrifuges or sell yours to Centrifuge World. Continuous and batch filtration machines from Siebtechnik, Krauss-Maffei, and more.',
+      'Compare used pushers for continuous filtration and peelers for batch separation. Browse current listings and request a quote.',
     answerQuestion: 'Where can I buy a used pusher or peeler centrifuge?',
     answerBox:
       'Centrifuge World buys and sells used pusher and peeler centrifuges. We recondition pusher mechanisms, peeler plows, baskets, screens, hydraulics, and drives, then balance and test-run the machine so continuous or batch filtration returns to reliable throughput. We buy most brands and conditions.',

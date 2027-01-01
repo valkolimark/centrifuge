@@ -12,7 +12,7 @@ import { RelatedLinks } from '@/components/blocks/RelatedLinks'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { QuoteForm } from '@/components/forms/QuoteForm'
 import { JsonLd } from '@/components/JsonLd'
-import { localBusinessSchema, breadcrumbSchema, faqPageSchema } from '@/lib/schema'
+import { localBusinessSchema, faqPageSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import { SITE_URL, locations, type Location } from '@/lib/site'
 
@@ -73,11 +73,6 @@ export default async function LocationPage({ params }: { params: Promise<{ id: s
   const schema = [
     localBusinessSchema(loc, url),
     faqPageSchema(faqs),
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'Locations', url: `${SITE_URL}/locations/` },
-      { name: display, url },
-    ]),
   ] as Record<string, unknown>[]
 
   return (

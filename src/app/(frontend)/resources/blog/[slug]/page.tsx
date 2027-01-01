@@ -8,7 +8,7 @@ import { Hero } from '@/components/blocks/Hero'
 import { FAQAccordion } from '@/components/blocks/FAQAccordion'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { JsonLd } from '@/components/JsonLd'
-import { articleSchema, faqPageSchema, breadcrumbSchema } from '@/lib/schema'
+import { articleSchema, faqPageSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import { SITE_URL } from '@/lib/site'
 import { getBlogPosts, getBlogPost } from '@/lib/content'
@@ -36,11 +36,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const schema = [
     articleSchema({ url, headline: p.title, description: p.seoDescription, image: p.hero?.src || 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2020/02/07193227/large-decanter.jpg', datePublished: p.publishedAt || '2026-07-01', dateModified: p.publishedAt || '2026-07-01' }),
     faqs.length ? faqPageSchema(faqs) : null,
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'Blog', url: `${SITE_URL}/resources/blog/` },
-      { name: p.title, url },
-    ]),
   ].filter(Boolean) as Record<string, unknown>[]
 
   return (
@@ -85,7 +80,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <div className="mx-auto max-w-3xl">
             <h2>FAQs</h2>
             <div className="mt-5">
-              <FAQAccordion items={faqs} />
+              <FAQAccordion items={faqs} emitSchema={false} />
             </div>
           </div>
         </Section>

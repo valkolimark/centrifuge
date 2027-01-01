@@ -34,7 +34,10 @@ describe('schema builders', () => {
   it('website: SearchAction present and references org as publisher', () => {
     const s = websiteSchema()
     expect(s['@type']).toBe('WebSite')
-    expect((s.potentialAction as Record<string, unknown>)['@type']).toBe('SearchAction')
+    expect(s.potentialAction).toMatchObject({
+      '@type': 'SearchAction',
+      target: { urlTemplate: 'https://centrifuge.com/search/?q={search_term_string}' },
+    })
     expect((s.publisher as Record<string, unknown>)['@id']).toBe(ORG_ID)
   })
 

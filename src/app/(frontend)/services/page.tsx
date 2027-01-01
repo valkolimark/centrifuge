@@ -1,3 +1,6 @@
+import { PageSchema } from '@/components/PageSchema'
+import { serviceSummaries } from '@/content/service-summaries'
+import { PhotoHero } from '@/components/machines/ShopGallery'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
@@ -14,7 +17,7 @@ export const metadata: Metadata = buildMetadata(
   {
     title: 'Centrifuge Repair & Rebuild Services | Centrifuge World',
     description:
-      'Industrial centrifuge repair, rebuilds, balancing, inspections, parts fabrication, gearbox repair, field service, and 24/7 emergency service for 45+ OEM brands.',
+      'Industrial centrifuge repair and rebuilds for 45+ brands. Get inspections, balancing, parts fabrication, gearbox work and 24/7 field service.',
   },
   '/services/',
 )
@@ -24,7 +27,12 @@ async function getServiceCards(): Promise<ServiceCardItem[]> {
   return docs.map((doc) => ({
     title: doc.title,
     href: `/services/${doc.slug}/`,
-    description: (doc.answerBox ?? '').split('. ')[0] + '.',
+    description:
+      serviceSummaries[doc.slug] ||
+      doc.seo?.description ||
+      doc.intro ||
+      doc.answerBox ||
+      '',
   }))
 }
 
@@ -32,13 +40,16 @@ export default async function ServicesIndexPage() {
   const services = await getServiceCards()
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="CollectionPage" items={services.map(({title,href})=>({name:title,href}))} />
       <Breadcrumbs items={[{ name: 'Services', url: '/services/' }]} />
-      <Section>
+      <PhotoHero />
+      <Section id="capabilities">
         <div className="max-w-2xl">
-          <h1>Centrifuge repair &amp; rebuild services</h1>
+          <h2>How can we help?</h2>
           <p className="mt-3 text-steel-700">
-            One shop for inspection, repair, rebuilds, balancing, parts fabrication, gearbox work,
-            field service, and 24/7 emergency response — across 45+ OEM brands.
+            One shop for inspection, repair, rebuilds, balancing, parts fabrication,
+            gearbox work, field service, and 24/7 emergency response — across 45+ OEM
+            brands.
           </p>
         </div>
         <div className="mt-8">
@@ -46,7 +57,7 @@ export default async function ServicesIndexPage() {
         </div>
       </Section>
       <EmergencyCallout />
-      <CTABanner secondary={{ label: 'Talk to a specialist', href: '/contact/' }} />
+      <CTABanner secondary={{ label: 'Talk to a specialist', href: '/contact-cw/' }} />
     </SiteShell>
   )
 }

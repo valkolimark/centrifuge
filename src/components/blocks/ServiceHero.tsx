@@ -1,3 +1,4 @@
+import { Blueprint } from '@/components/ui/Blueprint'
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { TrackedButtonLink } from '@/components/ui/TrackedButtonLink'
@@ -11,7 +12,7 @@ import { cn } from '@/lib/cn'
 // business facts; phone numbers come from nap.json through lib/site.
 const PROOF = [
   { value: 'Since 1939', label: 'Repairing centrifuges' },
-  { value: '45+ brands', label: 'Every make and model' },
+  { value: '45+ brands', label: 'Centrifuge brands serviced' },
   { value: '3 US shops', label: 'Houston and Chicago area' },
   { value: '24/7', label: 'Emergency response' },
 ]
@@ -73,6 +74,7 @@ export function ServiceHero({
         aria-hidden="true"
       />
 
+      {!image && <Blueprint surface="panel" />}
       <div className="container-cw relative pt-[var(--space-8)] pb-[var(--space-7)] lg:pt-[var(--space-9)]">
         <div className={cn(media ? 'grid items-center gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14' : '')}>
           <div className="flex max-w-2xl flex-col items-start">

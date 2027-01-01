@@ -1,8 +1,9 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
-import { Hero } from '@/components/blocks/Hero'
+import { PhotoHero, ShopGallery } from '@/components/machines/ShopGallery'
 import { StatsRow } from '@/components/blocks/StatsRow'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { EmergencyCallout } from '@/components/blocks/EmergencyCallout'
@@ -16,14 +17,11 @@ export const metadata: Metadata = buildMetadata(
 export default function AboutPage() {
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="AboutPage" />
       <Breadcrumbs items={[{ name: 'About', url: '/about/' }]} />
-      <Hero
-        variant="interior"
-        eyebrow="About us"
-        title="Industrial centrifuge specialists since 1939"
-        subtitle="The largest provider and rebuilder of industrial centrifuges in the US, built around getting your machines back to reliable production."
-      />
-      <Section>
+      <PhotoHero about />
+      <Section id="story">
+        <div className="mx-auto mb-5 max-w-3xl"><h2>One specialty across 45+ brands</h2></div>
         <div className="mx-auto max-w-3xl space-y-4 text-steel-700">
           <p>
             Centrifuge World repairs and rebuilds industrial centrifuges of every major type — decanter,
@@ -51,6 +49,7 @@ export default function AboutPage() {
           />
         </div>
       </Section>
+      <ShopGallery />
       <EmergencyCallout />
       <CTABanner secondary={{ label: 'See our services', href: '/services/' }} />
     </SiteShell>

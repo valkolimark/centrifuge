@@ -1,3 +1,4 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -19,6 +20,7 @@ export default async function CaseStudiesIndex() {
   const studies = await getCaseStudies()
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="CollectionPage" items={studies.map(({title,slug})=>({name:title,href:'/resources/case-studies/'+slug+'/'}))} />
       <Breadcrumbs items={[{ name: 'Resources', url: '/resources/' }, { name: 'Case Studies', url: '/resources/case-studies/' }]} />
       <Section>
         <div className="max-w-2xl">
@@ -28,7 +30,7 @@ export default async function CaseStudiesIndex() {
         <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {studies.map((c) => (
             <li key={c.slug}>
-              <Link href={`/resources/case-studies/${c.slug}/`} className="block h-full overflow-hidden rounded-card border border-steel-300 bg-white hover:border-blue hover:shadow-md">
+              <Link href={`/resources/case-studies/${c.slug}/`} className="cw-link-card block h-full overflow-hidden rounded-card border border-steel-300 bg-white hover:border-blue hover:shadow-md">
                 {c.hero ? (
                   <Image src={c.hero.src} alt={c.hero.alt} width={800} height={500} sizes="(max-width:1024px) 100vw, 33vw" className="aspect-[16/10] w-full object-cover" />
                 ) : null}

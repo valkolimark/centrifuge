@@ -5,9 +5,8 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { FAQAccordion } from '@/components/blocks/FAQAccordion'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { JsonLd } from '@/components/JsonLd'
-import { faqPageSchema, breadcrumbSchema } from '@/lib/schema'
+import { faqPageSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
-import { SITE_URL } from '@/lib/site'
 import { getFaqCategories } from '@/lib/content'
 
 export const revalidate = 86400
@@ -24,10 +23,6 @@ export default async function FaqHubPage() {
   const allQuestions = CATEGORIES.flatMap((c) => c.items)
   const schema = [
     faqPageSchema(allQuestions),
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'FAQs', url: `${SITE_URL}/resources/faqs/` },
-    ]),
   ] as Record<string, unknown>[]
 
   return (
