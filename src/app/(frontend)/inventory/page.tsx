@@ -1,3 +1,4 @@
+import previews from '@/content/stock-previews.json'
 import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
@@ -52,7 +53,7 @@ export default async function InventoryPage() {
           alt: 'Sanborn basket centrifuge',
           width: 560,
           height: 315,
-          optimizedFile: true,
+          inlineAvif: previews[HERO],
         }}
         actions={
           <>

@@ -30,6 +30,7 @@ export function InventoryCard({ item }: { item: InventoryItem }) {
             src={img.url}
             alt={img.alt}
             fill
+            fetchPriority="low"
             sizes="auto, (max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-contain"
           />

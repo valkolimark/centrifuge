@@ -20,7 +20,7 @@ export const palette = {
   black: '#000000',
   // Functional
   safety: '#DD1B24', // BRIGHT RED — emergencies & warnings (repurposed token)
-  success: '#1E8E5A',
+  success: '#137347',
   error: '#D32F2F',
   link: '#00719C',
 } as const
@@ -64,7 +64,8 @@ export const pairs: Pair[] = [
   { name: 'white on black', fg: palette.white, bg: palette.black, level: 'normal' },
   // Bright red reserved for emergencies/warnings — white CTA text verified at normal size.
   { name: 'white on safety/red (emergency CTA)', fg: palette.white, bg: palette.safety, level: 'normal' },
-  { name: 'white on success', fg: palette.white, bg: palette.success, level: 'large' },
+  { name: 'white on success', fg: palette.white, bg: palette.success, level: 'normal' },
+  { name: 'inventory status on white', fg: palette.success, bg: palette.white, level: 'normal' },
   { name: 'white on error', fg: palette.white, bg: palette.error, level: 'normal' },
   { name: 'muted (steel-500) on white', fg: palette.steel500, bg: palette.white, level: 'normal' },
 ]

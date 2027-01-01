@@ -1,3 +1,4 @@
+import previews from '@/content/stock-previews.json'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -102,7 +103,7 @@ export default async function InventoryItemPage({ params }: { params: Promise<{ 
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Left: gallery */}
           <div className="min-w-0 lg:col-span-5">
-            <InventoryGallery images={item.images} />
+            <InventoryGallery images={item.images} firstPhoto={item.images.length ? (previews as Record<string,string>)[item.images[0].url] : undefined} />
             {item.archivedGallery && (
               <p className="mt-3 text-sm text-steel-600">
                 Original listing photos. Ask our team for current condition and availability.
