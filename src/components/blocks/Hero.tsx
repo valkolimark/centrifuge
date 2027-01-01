@@ -24,7 +24,7 @@ export function Hero({
   title: ReactNode
   subtitle?: ReactNode
   actions?: ReactNode
-  image?: { src: string; alt: string; width: number; height: number; priority?: boolean }
+  image?: { src: string; alt: string; width: number; height: number; priority?: boolean; optimizedFile?: boolean }
   /** Optional media (e.g. a video) rendered in a right column, top-aligned. */
   media?: ReactNode
 }) {
@@ -46,6 +46,7 @@ export function Hero({
           <Image
             src={image.src}
             alt={image.alt}
+            unoptimized={image.optimizedFile}
             fill
             // The hero image is the above-the-fold LCP on every page → always high
             // priority (adds preload + fetchpriority=high).

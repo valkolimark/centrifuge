@@ -9,10 +9,12 @@ import { machines, slideNames } from './names'
 import s from './showcase.module.css'
 
 export function MachinePreview({
+  poster,
   model,
   alternate,
   image,
 }: {
+  poster?: string
   model: Illustration
   alternate?: Illustration
   image: ShopPhoto
@@ -60,19 +62,22 @@ export function MachinePreview({
             pusher: 'Pusher',
             'disc-stack': 'Disc stack',
           }[kind]
+  const pose = view === model && !failed ? poster : undefined
   const showPhoto = view === 'photo' || !ready
   return (
     <div className={s.preview}>
       <div className={s.previewMedia}>
         {showPhoto && (
           <Image
-            src={image.src}
-            alt={image.alt}
+            src={pose ?? image.src}
+            alt={pose ? label + ' illustration' : image.alt}
             width={image.width}
             height={image.height}
-            priority
+            priority={!pose}
+            loading={pose ? 'eager' : undefined}
             fetchPriority="high"
-            quality={view === "photo" || failed ? 75 : 60}
+            decoding={pose ? 'sync' : 'async'}
+            quality={view === 'photo' || failed ? 75 : 60}
             sizes="(max-width:900px) 90vw, 560px"
           />
         )}
@@ -87,7 +92,7 @@ export function MachinePreview({
       </div>
       <div className={s.caption}>
         {showPhoto ? (
-          <span>{image.caption}</span>
+          <span>{pose ? label : image.caption}</span>
         ) : (
           <span>
             <svg

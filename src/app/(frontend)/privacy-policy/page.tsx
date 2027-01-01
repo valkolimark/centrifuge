@@ -53,8 +53,8 @@ const sections: LegalSection[] = [
       <p>
         We use Google Tag Manager and Google Analytics 4 to understand how the site is used. These
         tools may set cookies and collect usage data. Some pages may include ad or tracking pixels.
-        You can control cookies through your browser settings. TODO(verify: confirm active ad/tracking
-        pixels and consent requirements with client).
+        You can control cookies through your browser settings.
+        {/* TODO(verify: confirm active ad/tracking pixels and consent requirements with client). */}
       </p>
     ),
   },
@@ -95,7 +95,7 @@ const sections: LegalSection[] = [
       <p>
         You may request access to, correction of, or deletion of the personal information you have
         submitted, subject to applicable law. To make a request, contact us using the details below.
-        TODO(verify: state-specific privacy rights disclosures with counsel).
+        {/* TODO(verify: state-specific privacy rights disclosures with counsel). */}
       </p>
     ),
   },
@@ -104,8 +104,8 @@ const sections: LegalSection[] = [
     body: (
       <p>
         Questions about this policy? Call {mainPhone.display} or reach us through our{' '}
-        <a href="/contact-cw/">contact page</a>. Public email contact: TODO(verify: confirm
-        public-facing email).
+        <a href="/contact-cw/">contact page</a>.
+        {/* TODO(verify: confirm public-facing email). */}
       </p>
     ),
   },

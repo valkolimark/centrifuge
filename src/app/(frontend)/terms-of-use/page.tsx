@@ -71,8 +71,8 @@ const sections: LegalSection[] = [
     body: (
       <p>
         To the fullest extent permitted by law, {org.name} is not liable for any indirect, incidental,
-        or consequential damages arising from your use of the site. TODO(verify: liability and
-        governing-law language with counsel).
+        or consequential damages arising from your use of the site.
+        {/* TODO(verify: liability and governing-law language with counsel). */}
       </p>
     ),
   },

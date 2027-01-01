@@ -50,8 +50,9 @@ export default async function InventoryPage() {
         image={{
           src: HERO,
           alt: 'Sanborn basket centrifuge',
-          width: 1600,
-          height: 900,
+          width: 560,
+          height: 315,
+          optimizedFile: true,
         }}
         actions={
           <>

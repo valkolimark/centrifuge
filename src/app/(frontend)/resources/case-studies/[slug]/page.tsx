@@ -20,11 +20,29 @@ export async function generateStaticParams() {
   return (await getCaseStudies()).map((c) => ({ slug: c.slug }))
 }
 
+// Some imported CMS entries end in the middle of a sentence or site name.
+// Keep complete editorial copy and use a scope-based summary for those imports.
+const studySummaries: Record<string,string> = {
+  'centrisys-cq5000-decanter-rebuild': 'Centrisys CQ5000 decanter rebuild for wastewater dewatering. Review the scope of inspection, reconditioning, balancing and testing.',
+  'alfa-laval-lynx-40-rebuild': 'Alfa Laval Lynx 40 decanter rebuild. See the inspection, reconditioning, balancing and test work included in the repair scope.',
+  'bird-hb-2500-decanter-rebuild': 'Bird HB-2500 decanter rebuild. Review the scope of weld repairs, wear part replacement, balancing and testing.',
+  'decanter-centrifuge-rebuild-before-after': 'Compare a decanter before and after a rebuild, including scroll refurbishment, bearing replacement, weld repairs, balancing and testing.',
+}
+
+function studyMetadata(c:{slug:string;title:string;seoDescription?:string;seoTitle?:string}) {
+  const description = c.seoDescription?.trim()
+  const title = c.seoTitle?.trim().replace(/ \| Centrifuge$/i,'')
+  return {
+    title:title || c.title + ' | Centrifuge World',
+    description: description && /[.?!]$/.test(description) ? description : studySummaries[c.slug] || description,
+  }
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const c = await getCaseStudy(slug)
   if (!c) return { title: 'Not found', robots: { index: false } }
-  return buildMetadata({ title: c.seoTitle || `${c.title} | Centrifuge World`, description: c.seoDescription }, `/resources/case-studies/${slug}/`)
+  return buildMetadata({ ...studyMetadata(c), ogImage:c.hero?.src }, `/resources/case-studies/${slug}/`)
 }
 
 export default async function CaseStudyPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -35,7 +53,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
   const gallery = (c.gallery ?? []).map((im) => ({ src: im.src, alt: im.alt, width: 800, height: 600 }))
 
   const schema = [
-    articleSchema({ url, headline: c.title, description: c.seoDescription, image: c.hero?.src || 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2021/12/07192728/after.jpg', datePublished: '2026-07-01', dateModified: '2026-07-01' }),
+    articleSchema({ url, headline: c.title, description: studyMetadata(c).description, image: c.hero?.src || 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2021/12/07192728/after.jpg', datePublished: '2026-07-01', dateModified: '2026-07-01' }),
   ] as Record<string, unknown>[]
 
   return (

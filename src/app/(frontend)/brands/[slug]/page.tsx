@@ -1,3 +1,4 @@
+import { firstPose } from '@/lib/poster'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
@@ -208,6 +209,7 @@ export default async function BrandPage({
         initial={equipment.length === 1 ? equipment[0].kind : undefined}
       >
         <BrandStage
+          poster={firstPose(equipment[0].spin)}
           key={slug}
           name={name}
           slug={slug}
