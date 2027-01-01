@@ -7,7 +7,7 @@ import { faqPageSchema, type QA } from '@/lib/schema'
 export function FAQAccordion({ items, emitSchema = true }: { items: QA[]; emitSchema?: boolean }) {
   if (items.length === 0) return null
   return (
-    <div className="divide-y divide-steel-300 rounded-card border border-steel-300 bg-white">
+    <div className="cw-questions divide-y divide-steel-300 rounded-card border border-steel-300 bg-white">
       {emitSchema ? <JsonLd data={faqPageSchema(items)} /> : null}
       {items.map((qa) => (
         <details key={qa.question} className="group px-5">

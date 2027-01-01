@@ -29,12 +29,13 @@ function truncate(s: string, n: number): string {
   return (sp > n * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s|,–-]+$/, '').trim()
 }
 
-/** Enforce ≤60 while preserving the " | Centrifuge World" suffix when present. */
+/** Enforce ≤60 while retaining complete subjects ahead of the optional site suffix. */
 function fitTitle(t: string): string {
   if (t.length <= 60) return t
   if (t.endsWith(BRAND_SUFFIX)) {
-    const head = truncate(t.slice(0, -BRAND_SUFFIX.length), 60 - BRAND_SUFFIX.length)
-    return head + BRAND_SUFFIX
+    // Prefer a complete subject over chopping a manufacturer, service or model number.
+    const subject = t.slice(0, -BRAND_SUFFIX.length)
+    return truncate(subject, 60)
   }
   return truncate(t, 60)
 }
@@ -44,8 +45,12 @@ export function buildMetadata(seo: SeoFields, path: string): Metadata {
   // Titles already include the brand ("… | Centrifuge World"); use `absolute` so
   // the layout template doesn't append the brand a second time. Enforce ≤60/≤155.
   const title = fitTitle(seo.title)
-  const description = seo.description ? truncate(seo.description, 155) : undefined
-  const ogImage = seo.ogImage || `${SITE_URL}/og-default.png`
+  const description = seo.description
+    ? seo.description.length > 155
+      ? truncate(seo.description, 154) + '…'
+      : seo.description
+    : undefined
+  const ogImage = absUrl(seo.ogImage || '/images/shop/decanter-rebuild.webp')
 
   return {
     title: { absolute: title },
@@ -53,7 +58,7 @@ export function buildMetadata(seo: SeoFields, path: string): Metadata {
     alternates: { canonical },
     robots: seo.noindex
       ? { index: false, follow: false }
-      : { index: true, follow: true },
+      : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
     openGraph: {
       title,
       description,

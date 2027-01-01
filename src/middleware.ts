@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server'
+import { brandHref } from './lib/brand-paths'
 import redirects from './lib/redirects-data.json'
 
 // 301 redirect layer (task 1.6). Source is data/redirects.csv + generated OEM
@@ -21,6 +22,8 @@ function normalize(pathname: string): string {
 export function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl
   let target = map[normalize(pathname)]
+  const canonical = brandHref(pathname)
+  if (!target && canonical !== pathname) target = canonical
   if (!target) {
     const lower = pathname.toLowerCase()
     const rule = prefixRules.find(([p]) => lower.startsWith(p))

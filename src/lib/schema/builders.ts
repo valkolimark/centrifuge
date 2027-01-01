@@ -85,7 +85,7 @@ export function websiteSchema(): Json {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/brands/?q={search_term_string}`,
+        urlTemplate: `${SITE_URL}/search/?q={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
     },
@@ -102,6 +102,48 @@ export function webPageSchema(input: { url: string; name: string; description?: 
     ...(input.description ? { description: input.description } : {}),
     isPartOf: { '@id': WEBSITE_ID },
     publisher: { '@id': ORG_ID },
+  }
+}
+
+export function equipmentGuideSchema(input: {
+  url: string
+  name: string
+  manufacturer: string
+  description: string
+  equipment: {kind:string; label:string; series:string; detail:string}[]
+}): Json {
+  return {
+    ...webPageSchema(input),
+    about: { '@type': 'Brand', name:input.manufacturer },
+    mainEntity: { '@id': input.url + '#service' },
+    mentions: input.equipment.map(({kind,label,series,detail}) => ({
+      '@type': 'Thing',
+      name: input.manufacturer + ' ' + label.toLowerCase(),
+      description: series + '. ' + detail,
+      url: input.url + '#family-' + kind,
+    })),
+  }
+}
+
+export function directorySchema(input: {
+  url: string
+  name: string
+  description?: string
+  type: 'WebPage'|'AboutPage'|'ContactPage'|'CollectionPage'
+  items?: {name:string;href:string}[]
+}): Json {
+  return {
+    ...webPageSchema(input),
+    '@type':input.type,
+    ...(input.items?.length ? {
+      mainEntity: {
+        '@type':'ItemList',
+        numberOfItems:input.items.length,
+        itemListElement:input.items.map(({name,href}, i)=>({
+          '@type':'ListItem',position:i+1,name,url:new URL(href,SITE_URL).href
+        })),
+      }
+    } : {}),
   }
 }
 
@@ -146,6 +188,15 @@ export function serviceSchema(input: {
   name: string
   serviceType: string
   description?: string
+  images?: {
+    src: string
+    width: number
+    height: number
+    alt: string
+    caption: string
+    reference?: string
+    sourceUrl?: string
+  }[]
 }): Json {
   return {
     '@context': 'https://schema.org',
@@ -153,6 +204,14 @@ export function serviceSchema(input: {
     '@id': `${input.url}#service`,
     name: input.name,
     serviceType: input.serviceType,
+    ...(input.images?.length ? {
+      image: input.images.map(({ src, width, height, alt, caption, reference, sourceUrl }) => ({
+        '@type': 'ImageObject',
+        contentUrl: new URL(src, SITE_URL).href,
+        width, height, caption, description: alt,
+        ...(reference && sourceUrl ? { creditText: reference, isBasedOn: sourceUrl } : {}),
+      })),
+    } : {}),
     ...(input.description ? { description: input.description } : {}),
     provider: { '@id': ORG_ID },
     areaServed: { '@type': 'Country', name: 'US' },

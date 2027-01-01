@@ -9,7 +9,7 @@ import { Gallery } from '@/components/blocks/Gallery'
 import { RelatedLinks } from '@/components/blocks/RelatedLinks'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { JsonLd } from '@/components/JsonLd'
-import { articleSchema, breadcrumbSchema } from '@/lib/schema'
+import { articleSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import { SITE_URL } from '@/lib/site'
 import { getCaseStudies, getCaseStudy } from '@/lib/content'
@@ -36,11 +36,6 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
   const schema = [
     articleSchema({ url, headline: c.title, description: c.seoDescription, image: c.hero?.src || 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2021/12/07192728/after.jpg', datePublished: '2026-07-01', dateModified: '2026-07-01' }),
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'Case Studies', url: `${SITE_URL}/resources/case-studies/` },
-      { name: c.title, url },
-    ]),
   ] as Record<string, unknown>[]
 
   return (

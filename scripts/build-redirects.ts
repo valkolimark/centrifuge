@@ -79,6 +79,8 @@ async function fromCollection(): Promise<Redirect[] | null> {
 }
 
 async function main() {
+  // Keep the versioned redirect map during local snapshot builds.
+  if (process.env.CW_SNAPSHOT_PREVIEW === '1') return
   const collection = await fromCollection()
   const entries = collection ?? fallbackEntries()
   console.log(`[build-redirects] source: ${collection ? 'CMS collection' : 'CSV + OEM fallback'} (${entries.length} entries)`)

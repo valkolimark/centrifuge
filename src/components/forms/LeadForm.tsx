@@ -14,6 +14,7 @@ import { PhoneLink } from '@/components/ui/PhoneLink'
 import { submitForm, type FormState } from '@/app/(frontend)/actions/submit-form'
 import { trackFormSubmit } from '@/lib/analytics'
 import { emergencyPhone } from '@/lib/site'
+import { useEquipmentSelection } from '@/components/machines/EquipmentSelection'
 import { cn } from '@/lib/cn'
 
 // The forms engine's UI (task 2.1). One component renders any of the six form
@@ -30,6 +31,7 @@ export function LeadForm({
   className,
   compact = false,
   config: configOverride,
+  familiesByBrand,
 }: {
   type: FormType
   prefill?: Partial<Record<string, string>>
@@ -38,8 +40,10 @@ export function LeadForm({
   compact?: boolean
   /** Optional presentation override (labels, field order, submit text) for the same form type. */
   config?: FormConfig
+  familiesByBrand?: Record<string, string[]>
 }) {
   const config = configOverride && configOverride.type === type ? configOverride : getFormConfig(type)
+  const selection = useEquipmentSelection()
   const [state, setState] = useState<FormState>({ status: 'idle' })
   const [pending, startTransition] = useTransition()
   const [photos, setPhotos] = useState<File[]>([])
@@ -53,6 +57,10 @@ export function LeadForm({
   const [values, setValues] = useState<Record<string, string>>(() =>
     Object.fromEntries(Object.entries(prefill ?? {}).filter(([, v]) => v != null)) as Record<string, string>,
   )
+
+  const families = familiesByBrand?.[values.brand]
+  const suggested = values.brand === prefill?.brand ? selection?.family : undefined
+  const defaultFamily = suggested ?? (families?.length === 1 ? families[0] : '')
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
@@ -168,12 +176,19 @@ export function LeadForm({
           const error = state.errors?.[field.key]
           const span = field.type === 'textarea' ? 'sm:col-span-2' : ''
           // Controlled iff this key was pre-filled (so Remove can clear it); else uncontrolled.
-          const controlled = prefillKeys.current.has(field.key)
+          const byFamily = familiesByBrand && field.key === 'equipment'
+          const controlled = byFamily || prefillKeys.current.has(field.key)
           const valueProps = controlled
             ? {
-                value: values[field.key] ?? '',
-                onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
-                  setValues((v) => ({ ...v, [field.key]: e.target.value })),
+                value: values[field.key] ?? (byFamily ? defaultFamily : ''),
+                onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
+                  const value = e.target.value
+                  setValues((v) => {
+                    const next = { ...v, [field.key]: value }
+                    if (familiesByBrand && field.key === 'brand') delete next.equipment
+                    return next
+                  })
+                },
               }
             : { defaultValue: prefill?.[field.key] }
           if (field.type === 'select') {
@@ -185,7 +200,9 @@ export function LeadForm({
                   required={field.required}
                   error={error}
                   placeholder={field.placeholder}
-                  options={field.options ?? []}
+                  options={byFamily && families
+                    ? (field.options ?? []).filter(opt => families.includes(opt.value) || opt.value === 'other')
+                    : field.options ?? []}
                   {...valueProps}
                 />
               </div>

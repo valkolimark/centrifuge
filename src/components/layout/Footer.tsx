@@ -1,15 +1,32 @@
+import Image from 'next/image'
+import { EngineeringIcon } from '@/components/blocks/EngineeringIcon'
+import { FooterColumn } from './FooterColumn'
+import s from './footer.module.css'
 import Link from 'next/link'
-import { navigation, featuredBrands, locations, locationPhone, hours, org, type NavItem } from '@/lib/site'
+import {
+  navigation,
+  featuredBrands,
+  locations,
+  hours,
+  org,
+  type NavItem,
+} from '@/lib/site'
 import { PhoneLink } from '@/components/ui/PhoneLink'
 
 function servicesLeaves() {
-  const services = navigation.header.find((i) => i.label === 'Services') as Extract<NavItem, { type: 'megamenu' }>
+  const services = navigation.header.find((i) => i.label === 'Services') as Extract<
+    NavItem,
+    { type: 'megamenu' }
+  >
   const all = services.groups?.flatMap((g) => g.items) ?? []
   return all.filter((l) => !l.external).slice(0, 8)
 }
 
 function industriesLeaves() {
-  const ind = navigation.header.find((i) => i.label === 'Industries') as Extract<NavItem, { type: 'dropdown' }>
+  const ind = navigation.header.find((i) => i.label === 'Industries') as Extract<
+    NavItem,
+    { type: 'dropdown' }
+  >
   return ind.items
 }
 
@@ -26,117 +43,119 @@ const companyLinks = [
   { label: 'Sell Your Centrifuge', href: '/sell-your-centrifuge/' },
 ]
 
-function FooterCol({ heading, children }: { heading: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <h2 className="mb-3 text-xs font-semibold uppercase tracking-wide text-steel-300">{heading}</h2>
-      {children}
-    </div>
-  )
-}
-
-const linkCls = 'text-steel-100 hover:text-white text-sm'
+const columns = [
+  {
+    title: 'Services',
+    links: servicesLeaves(),
+    all: { label: 'All services', href: '/services/' },
+  },
+  {
+    title: 'OEM brands',
+    links: featuredBrands.map((b) => ({
+      label: b.name,
+      href: '/brands/' + b.slug + '/',
+    })),
+    all: { label: 'All brands', href: '/brands/' },
+  },
+  {
+    title: 'Industries',
+    links: industriesLeaves(),
+    all: { label: 'All industries', href: '/industries/' },
+  },
+  { title: 'Company', links: companyLinks },
+]
 
 export function Footer() {
   return (
-    <footer id="site-footer" className="bg-blue-deep text-white">
-      <div className="container-cw py-[var(--space-8)]">
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
-          <FooterCol heading="Services">
-            <ul className="space-y-1.5">
-              {servicesLeaves().map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className={linkCls}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link href="/services/" className="text-sm font-semibold text-white">
-                  View All Services →
-                </Link>
-              </li>
-            </ul>
-          </FooterCol>
-
-          <FooterCol heading="Brands">
-            <ul className="space-y-1.5">
-              {featuredBrands.map((b) => (
-                <li key={b.slug}>
-                  <Link href={`/brands/${b.slug}/`} className={linkCls}>
-                    {b.name}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link href="/brands/" className="text-sm font-semibold text-white">
-                  All 45+ Brands →
-                </Link>
-              </li>
-            </ul>
-          </FooterCol>
-
-          <FooterCol heading="Industries">
-            <ul className="space-y-1.5">
-              {industriesLeaves().map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className={linkCls}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </FooterCol>
-
-          <FooterCol heading="Company">
-            <ul className="space-y-1.5">
-              {companyLinks.map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className={linkCls}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </FooterCol>
-
-          <FooterCol heading="Locations">
-            <ul className="space-y-4">
-              {locations.map((loc) => {
-                const p = locationPhone(loc)
-                return (
-                  <li key={loc.id} className="text-sm not-italic">
-                    <p className="font-semibold text-white">{loc.label}</p>
-                    <p className="text-steel-100">
-                      {loc.streetAddress}
-                      <br />
-                      {loc.addressLocality}, {loc.addressRegion} {loc.postalCode}
-                    </p>
-                    <PhoneLink role={loc.phone} className="text-blue-100 text-white underline underline-offset-2">
-                      {p.display}
-                    </PhoneLink>
-                  </li>
-                )
-              })}
-            </ul>
-          </FooterCol>
+    <footer id="site-footer" className={s.footer}>
+      <div className="container-cw">
+        <div className={s.identity}>
+          <Link href="/" aria-label="Centrifuge World home" className={s.logo}>
+            <Image
+              src="/logo/cw-logo-black.webp"
+              alt="Centrifuge World"
+              width={300}
+              height={100}
+            />
+          </Link>
+          <div className={s.contact}>
+            <div>
+              <span>Sales &amp; service</span>
+              <PhoneLink role="main" />
+            </div>
+            <div>
+              <span>24/7 emergency service</span>
+              <PhoneLink role="emergency" />
+            </div>
+          </div>
+          <a href="#top" className={s.top} aria-label="Back to top">
+            <svg
+              width="23"
+              height="23"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              <path d="M12 20V4m-7 7 7-7 7 7" />
+            </svg>
+          </a>
         </div>
-
-        <div className="mt-8 border-t border-white/15 pt-5 text-sm text-steel-100">
-          <p className="mb-2">
-            {hours.office.display} · {hours.oncall.display}
-          </p>
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <Link href="/privacy-policy/" className="text-steel-100 hover:text-white">
+        <nav className={s.nav} aria-label="Footer">
+          {columns.map((col) => (
+            <FooterColumn key={col.title} title={col.title}>
+              {col.links.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} prefetch={false}>
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+              {col.all && (
+                <li>
+                  <Link href={col.all.href} prefetch={false} className={s.more}>
+                    {col.all.label} <span aria-hidden="true">→</span>
+                  </Link>
+                </li>
+              )}
+            </FooterColumn>
+          ))}
+        </nav>
+        <section aria-label="Locations" className={s.locations}>
+          {locations.map((loc) => (
+            <address key={loc.id}>
+              <EngineeringIcon name="pin" size={28} />
+              <div>
+                <h2>
+                  <Link href={'/locations/' + loc.id + '/'} prefetch={false}>
+                    {loc.label} <span aria-hidden="true">↗</span>
+                  </Link>
+                </h2>
+                {loc.streetAddress}
+                <br />
+                {loc.addressLocality}, {loc.addressRegion} {loc.postalCode}
+                <PhoneLink role={loc.phone} />
+              </div>
+            </address>
+          ))}
+        </section>
+        <div className={s.hours}>
+          {hours.office.display} <span>·</span> {hours.oncall.display}
+        </div>
+        <div className={s.legal}>
+          <span>
+            © {org.name} · Since {org.foundingYear}
+          </span>
+          <div>
+            <Link href="/privacy-policy/" prefetch={false}>
               Privacy Policy
             </Link>
-            <Link href="/terms-of-use/" className="text-steel-100 hover:text-white">
+            <Link href="/terms-of-use/" prefetch={false}>
               Terms of Use
             </Link>
-            <a href="/sitemap.xml" className="text-steel-100 hover:text-white">
-              Sitemap
-            </a>
-            <span>© {org.name} · Since {org.foundingYear}</span>
+            <a href="/sitemap.xml">Sitemap</a>
           </div>
         </div>
       </div>

@@ -8,11 +8,15 @@ import { TrackedButtonLink } from '@/components/ui/TrackedButtonLink'
 import { PhoneLink } from '@/components/ui/PhoneLink'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { Hero } from '@/components/blocks/Hero'
+import { InsideButton } from '@/components/machines/InsideButton'
+import { FilterComparison } from '@/components/machines/FilterComparison'
 import { ServiceHero } from '@/components/blocks/ServiceHero'
 import { AnswerBox } from '@/components/blocks/AnswerBox'
+import { ServiceCapabilities } from '@/components/blocks/ServiceCapabilities'
 import { ProcessSteps } from '@/components/blocks/ProcessSteps'
 import { EmergencyCallout } from '@/components/blocks/EmergencyCallout'
 import { FAQAccordion } from '@/components/blocks/FAQAccordion'
+import { RelatedDirectory } from '@/components/blocks/RelatedDirectory'
 import { RelatedLinks } from '@/components/blocks/RelatedLinks'
 import { campaignPages } from '@/lib/campaign-pages.mjs'
 import { CTABanner } from '@/components/blocks/CTABanner'
@@ -20,7 +24,11 @@ import { QuoteForm } from '@/components/forms/QuoteForm'
 import { VideoFacade, type VideoSource } from '@/components/blocks/VideoFacade'
 import { FlyApartSection } from '@/components/blocks/FlyApartSection'
 import type { FlyApartModelKey } from '@/lib/flyapart-models'
-import { SERVICE_HERO, SERVICE_VIDEO } from '@/lib/page-media'
+import { SERVICE_VIDEO } from '@/lib/page-media'
+import { categories, photo, servicePhotos } from '@/content/equipment'
+import { profiles } from '@/content/oem-equipment'
+import { brandDirectory } from '@/lib/brand-paths'
+import { ShopPhotos } from '@/components/machines/EquipmentPhotos'
 import { toVideoSource } from '@/lib/videos'
 import { JsonLd } from '@/components/JsonLd'
 import { getService, getServices, stripTodo } from '@/lib/content'
@@ -114,6 +122,19 @@ export async function generateStaticParams() {
   return (await getServices()).map((s) => ({ slug: s.slug }))
 }
 
+const serviceIntake: Record<string,string> = {
+  'field-service': 'Include your location and the machine model when requesting a visit.',
+  'emergency-centrifuge-service': 'Have your location, model and fault message ready if available.',
+  'centrifuge-rentals': 'Include the material, expected flow rate and rental dates.',
+  'decanter-centrifuge-repair': 'Include the model, feed material and changes in solids or centrate.',
+  'preventive-maintenance': 'Share operating hours, past inspections and your next planned shutdown.',
+  'gearbox-repair': 'A photo of the gearbox plate helps identify the ratio and model.',
+}
+const conciseDescriptions: Record<string,string> = {
+  'centrifuge-rebuilds': 'Get a centrifuge rebuild with bowl and scroll restoration, new bearings and seals, dynamic balancing and a documented test run.',
+  'decanter-centrifuge-repair': 'Centrifuge World repairs decanter bowls, scrolls, gearboxes and bearings. Request an inspection, balancing and a test run for your decanter.',
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const service = await getService(slug)
@@ -121,8 +142,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return buildMetadata(
     {
       title: service.seo?.title || `${service.title} | Centrifuge World`,
-      description: service.seo?.description || service.answerBox?.slice(0, 155),
+      description: (service.seo?.description?.length ?? 0) <= 155 && /[.?!]$/.test(service.seo?.description || '')
+        ? service.seo?.description
+        : conciseDescriptions[slug] || service.seo?.description || service.answerBox,
       noindex: service.seo?.noindex,
+      ogImage: servicePhotos[slug]?.length ? photo(servicePhotos[slug][0]).src : undefined,
       canonicalOverride: service.seo?.canonicalOverride,
     },
     `/services/${service.slug}/`,
@@ -134,9 +158,20 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const service = await getService(slug)
   if (!service) notFound()
 
+  const images = (servicePhotos[slug] ?? []).map(photo)
+  const matchedBrands = brandDirectory.flatMap(brand => {
+    if (brandBySlug(brand.slug)?.guide === 'system') return []
+    const matches = profiles[brand.slug]?.equipment.filter(({ kind }) =>
+      categories[kind].used && categories[kind].service === '/services/' + slug + '/')
+    if (!matches?.length) return []
+    const anchor = matches.length === 1 ? '#family-' + matches[0].kind : '#equipment'
+    return [{ ...brand, href: '/brands/' + brand.slug + '/' + anchor }]
+  })
   const url = `${SITE_URL}/services/${service.slug}/`
   const h1 = service.h1 || service.title
-  const answerBox = service.answerBox ? stripTodo(service.answerBox) : undefined
+  const answer = service.answerBox ? stripTodo(service.answerBox).trim() : undefined
+  const answerBox = answer && answer.split(/\s+/).length < 40 && serviceIntake[slug]
+    ? answer + ' ' + serviceIntake[slug] : answer
   const intro = service.intro ? stripTodo(service.intro) : undefined
   const faqs = (service.faqs ?? [])
     .filter((f) => f.question && f.answer)
@@ -145,7 +180,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const relatedGroups = [
     guides.length ? { heading: 'Repair guides', links: guides } : null,
     service.relatedServices?.length ? { heading: 'Related services', links: service.relatedServices } : null,
-    service.relatedBrands?.length ? { heading: 'Brands we service', links: service.relatedBrands } : null,
+    matchedBrands.length ? (slug === 'decanter-centrifuge-repair' ? {
+      heading: 'Decanter brands', links: matchedBrands.map(({ name, href }) => ({ label: name, href })),
+    } : null) : service.relatedBrands?.length ? { heading: 'Brands we service', links: service.relatedBrands } : null,
     service.relatedIndustries?.length ? { heading: 'Industries', links: service.relatedIndustries } : null,
   ].filter(Boolean) as { heading: string; links: LinkItem[] }[]
 
@@ -158,9 +195,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   })
   const industryAlso = (extras?.industries.also ?? []).flatMap((s) => industry(s) ?? [])
   // Brand names always come from data/oem-brands.json (CLAUDE.md rule 4).
-  const brandChips = (extras?.brands.slugs ?? []).flatMap((s) => brandBySlug(s) ?? [])
+  const brandChips = matchedBrands.length ? matchedBrands : (extras?.brands.slugs ?? []).flatMap((slug) => {
+    const brand = brandBySlug(slug)
+    return brand ? [{ ...brand, href: '/brands/' + slug + '/' }] : []
+  })
 
   const heroMedia = extras?.heroMedia
+  const heroPhoto = !heroMedia && !service.emergencyVariant ? images[0] : undefined
+  const detailPhotos = heroPhoto ? images.slice(1) : images
   const lowerVideo =
     extras?.lowerVideo === false
       ? null
@@ -182,7 +224,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   // BreadcrumbList is emitted by <Breadcrumbs> and FAQPage only here, so each type
   // appears once on the page.
   const schema = [
-    serviceSchema({ url, name: service.title, serviceType: `${service.title} — industrial centrifuges`, description: answerBox }),
+    serviceSchema({ url, name: service.title, serviceType: `${service.title} — industrial centrifuges`, description: answerBox, images }),
     faqs.length ? faqPageSchema(faqs) : null,
   ].filter(Boolean) as Record<string, unknown>[]
 
@@ -199,9 +241,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           title={h1}
           lead={intro}
           points={extras?.heroPoints}
-          image={SERVICE_HERO[service.slug]}
           location={`service_hero_${service.slug}`}
-          mediaCaption={heroMedia?.caption}
+          mediaCaption={heroMedia?.caption ?? heroPhoto?.caption}
           media={
             heroMedia?.kind === 'video' ? (
               <VideoFacade video={heroVideo(heroMedia.videoId, heroMedia.title)} className="rounded-none border-0" />
@@ -216,6 +257,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 loading="eager"
                 className="aspect-[4/3] w-full object-cover"
               />
+            ) : heroPhoto ? (
+              <Image src={heroPhoto.src} alt={heroPhoto.alt} width={heroPhoto.width} height={heroPhoto.height}
+                priority sizes="(max-width:1023px) 94vw, 520px" className="aspect-[4/3] w-full object-cover" />
             ) : undefined
           }
         />
@@ -231,20 +275,22 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           ) : null}
 
-          {service.capabilities?.length ? (
-            <div className="mt-10">
-              <h2>{service.capabilitiesHeading || 'What we do'}</h2>
-              <ul className={`mt-4 grid gap-3 sm:grid-cols-2 ${extras ? 'lg:grid-cols-3' : ''}`}>
-                {service.capabilities.map((c) => (
-                  <li key={c.item} className="rounded-card border border-steel-300 bg-white p-4">
-                    <p className="font-semibold text-navy">{c.item}</p>
-                    {c.detail ? <p className="mt-1 text-sm text-steel-700">{c.detail}</p> : null}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
+          {detailPhotos.length > 0 && (
+            <section className="mt-10" aria-label="Shop photos">
+              <h2 className="text-2xl">{service.slug === 'centrifuge-rentals' ? 'Equipment examples' : 'Photos from the shop and field'}</h2>
+              <ShopPhotos images={detailPhotos} />
+            </section>
+          )}
+
+          {service.slug === 'pusher-peeler-centrifuge-repair' && <FilterComparison />}
+
         </div>
+        {service.capabilities?.length ? (
+          <section className="mt-14" aria-labelledby="service-capabilities">
+            <h2 id="service-capabilities" className="cw-section-title">{service.capabilitiesHeading || 'What we do'}</h2>
+            <ServiceCapabilities slug={service.slug} items={service.capabilities} />
+          </section>
+        ) : null}
       </Section>
 
       {extras ? (
@@ -256,7 +302,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
             <ul className="mt-6 grid gap-4 md:grid-cols-2">
               {extras.symptoms.rows.map((row) => (
-                <li key={row.symptom} className="rounded-card border border-steel-300 bg-white p-5">
+                <li key={row.symptom} className="cw-info-card rounded-card border border-steel-300 bg-white p-5">
                   <h3 className="text-[1.0625rem] tracking-normal text-navy">{row.symptom}</h3>
                   <dl className="mt-3 space-y-2 text-sm">
                     <div>
@@ -323,10 +369,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   {sec.links?.length ? (
                     <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
                       {sec.links.map((l) => (
-                        <li key={l.href}>
-                          <Link href={l.href} className="text-link hover:text-navy">
-                            {l.label} →
-                          </Link>
+                        <li key={l.label}>
+                          {'assembly' in l ? (
+                            <InsideButton model={l.assembly} className="text-link hover:text-navy">
+                              {l.label} ↗
+                            </InsideButton>
+                          ) : (
+                            <Link href={l.href} className="text-link hover:text-navy">
+                              {l.label} →
+                            </Link>
+                          )}
                         </li>
                       ))}
                     </ul>
@@ -389,8 +441,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
       {service.process?.length ? (
         <Section tone={tone()}>
-          <div className={`mx-auto ${wide}`}>
-            <h2>{service.processHeading || 'How it works'}</h2>
+          <div>
+            <h2 id="repair-process" className="cw-section-title">{service.processHeading || 'How it works'}</h2>
             <div className="mt-5">
               <ProcessSteps steps={service.process} />
             </div>
@@ -417,7 +469,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <li key={i.slug}>
                   <Link
                     href={i.href}
-                    className="block h-full rounded-card border border-steel-300 bg-white p-4 transition-colors duration-150 hover:border-blue"
+                    className="cw-link-card block h-full rounded-card border border-steel-300 bg-white p-4 transition-colors duration-150 hover:border-blue"
                   >
                     <span className="block font-semibold text-navy">{i.label}</span>
                     <span className="mt-1 block text-sm text-steel-700">{i.detail}</span>
@@ -451,26 +503,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>{extras.brands.heading}</h2>
               <p className="mt-2 text-steel-700">{extras.brands.intro}</p>
             </div>
-            <ul className="mt-6 flex flex-wrap gap-2">
-              {brandChips.map((b) => (
-                <li key={b.slug}>
-                  <Link
-                    href={`/brands/${b.slug}/`}
-                    className="inline-flex items-center rounded-pill border border-steel-300 bg-white px-4 py-2 text-sm font-medium text-navy hover:border-blue hover:text-blue"
-                  >
-                    {b.name}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link
-                  href="/brands/"
-                  className="inline-flex items-center rounded-pill bg-blue px-4 py-2 text-sm font-semibold text-white hover:bg-navy hover:text-white"
-                >
-                  All 45+ brands →
-                </Link>
-              </li>
-            </ul>
+            <div className="mt-6">
+              <RelatedDirectory group={{ heading: 'Manufacturers', links: brandChips.map(({ name, href }) => ({ label: name, href })) }} />
+            </div>
+            <Link href="/brands/" className="mt-4 inline-flex font-semibold text-link hover:underline">
+              View all brands →
+            </Link>
             <p className="mt-5 max-w-3xl text-sm text-steel-500">
               Centrifuge World is a repair and rebuild specialist and is not affiliated with these
               manufacturers. Brand names identify the equipment we service.

@@ -1,5 +1,6 @@
 import type { InventoryItem } from './inventory'
-import { brands, SITE_URL } from './site'
+import { inventoryBrandSlug } from './brand-paths'
+import { SITE_URL } from './site'
 
 // CYCLE-INV-1 Phase 3: pure (client-safe) helpers for pre-populating the quote form from an
 // inventory machine. Kept out of ./inventory (which pulls the Payload client) so the client
@@ -30,7 +31,7 @@ export const inventoryId = (id: string) => `INV-${String(id).replace(/\D/g, '').
 // Build the snapshot (stored on the lead) + the field prefills (equipment/brand/model/message).
 export function machineContext(item: InventoryItem): { snapshot: MachineSnapshot; prefill: Record<string, string> } {
   const invId = inventoryId(item.id)
-  const brandSlug = item.brand ? brands.find((b) => b.name.toLowerCase() === item.brand!.toLowerCase())?.slug : undefined
+  const brandSlug = inventoryBrandSlug(item.brand)
   const snapshot: MachineSnapshot = {
     inventoryId: invId,
     slug: item.slug,

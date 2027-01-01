@@ -30,7 +30,7 @@ export interface ServiceSection {
   body: string[]
   /** Optional bullet list rendered after the paragraphs. */
   list?: { term: string; detail: string }[]
-  links?: { label: string; href: string }[]
+  links?: ({ label: string; href: string } | { label: string; assembly: string })[]
   figure?: ServiceImage & { caption: string }
 }
 
@@ -297,7 +297,11 @@ export const SERVICE_PAGE_EXTRAS: Record<string, ServicePageExtras> = {
           'A basket centrifuge filters in batches. It accelerates, takes a charge of slurry, spins the cake dry, slows down, and unloads, then does it again. Each cycle stresses the basket shell, and the process liquor is often corrosive. Over years of service that combination thins the shell, enlarges perforations, and can start cracks at welds and hoops.',
           'The rest of the machine absorbs the consequences. A cake that builds unevenly throws the basket out of balance, and the spindle, bearings, and suspension take that load on every cycle. That is why a basket repair starts with the condition of the basket itself and works outward.',
         ],
-        links: [{ label: 'How a basket centrifuge works', href: '/resources/how-it-works/basket/' }],
+        links: [
+          { label: 'How a basket centrifuge works', href: '/resources/how-it-works/basket/' },
+          { label: 'Explore a vertical basket in 3D', assembly: 'vertical-basket' },
+          { label: 'Explore a horizontal basket in 3D', assembly: 'basket' },
+        ],
       },
       {
         heading: 'Basket centrifuge types we repair',
@@ -356,11 +360,8 @@ export const SERVICE_PAGE_EXTRAS: Record<string, ServicePageExtras> = {
     },
     brands: {
       heading: 'Basket centrifuge brands we repair',
-      intro: 'We repair every make of basket centrifuge, including machines whose manufacturers no longer support them.',
-      slugs: [
-        'tolhurst', 'western-states', 'broadbent', 'heinkel', 'rousselet-robatel', 'ametek', 'ketema', 'sharples',
-        'atm-delaval', 'heine', 'ferrum', 'siebtechnik', 'us-centrifuge', 'sanborn', 'tema', 'andritz',
-      ],
+      intro: 'Choose a manufacturer for machine photos, identification clues and repair information.',
+      slugs: [], // Filled from the reviewed OEM profiles.
     },
     quote: {
       heading: 'Request a basket centrifuge repair quote',
@@ -511,11 +512,8 @@ export const SERVICE_PAGE_EXTRAS: Record<string, ServicePageExtras> = {
     },
     brands: {
       heading: 'Disc stack separator brands we repair',
-      intro: 'We repair every make of disc stack centrifuge, from current models to machines built decades ago.',
-      slugs: [
-        'alfa-laval', 'westfalia', 'flottweg', 'andritz', 'atm-delaval', 'centrisys', 'carr',
-        'dorr-oliver-merco', 'broadbent', 'carl-padberg', 'us-centrifuge',
-      ],
+      intro: 'Choose a manufacturer for machine photos, identification clues and repair information.',
+      slugs: [], // Filled from the reviewed OEM profiles.
     },
     quote: {
       heading: 'Request a disc stack centrifuge repair quote',
@@ -669,11 +667,8 @@ export const SERVICE_PAGE_EXTRAS: Record<string, ServicePageExtras> = {
     },
     brands: {
       heading: 'Pusher and peeler centrifuge brands we repair',
-      intro: 'We repair every make of pusher and peeler centrifuge, including models the manufacturer no longer supports.',
-      slugs: [
-        'krauss-maffei', 'ferrum', 'escher-wyss', 'siebtechnik', 'heinkel', 'rousselet-robatel', 'ametek',
-        'bird', 'andritz', 'broadbent', 'tema', 'alfa-laval', 'westfalia', 'carl-padberg',
-      ],
+      intro: 'Choose a manufacturer for machine photos, identification clues and repair information.',
+      slugs: [], // Filled from the reviewed OEM profiles.
     },
     quote: {
       heading: 'Request a pusher or peeler centrifuge repair quote',

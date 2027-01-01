@@ -64,5 +64,5 @@ export function ButtonLink({
   if (external || href.startsWith('http') || href.startsWith('tel:') || href.startsWith('mailto:')) {
     return <a href={href} className={cls} {...props} />
   }
-  return <Link href={href} className={cls} {...props} />
+  return <Link href={href} prefetch={false} className={cls} {...props} />
 }

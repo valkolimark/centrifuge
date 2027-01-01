@@ -1,24 +1,38 @@
-// ProcessSteps: ordered process (e.g. Inspect → Quote → Rebuild → Balance → Test → Return).
+import { EngineeringIcon, type Mark } from './EngineeringIcon'
+import s from './cards.module.css'
+
 export interface Step {
   title: string
   description?: string
 }
 
+const marks: Record<string, Mark> = {
+  inspect: 'inspect',
+  quote: 'quote',
+  rebuild: 'tool',
+  balance: 'balance',
+  test: 'test',
+  return: 'return',
+  call: 'call',
+  diagnose: 'inspect',
+  'stabilize or pull': 'tool',
+  'return to service': 'return',
+}
+
 export function ProcessSteps({ steps }: { steps: Step[] }) {
   return (
-    <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ol className={s.process} data-count={steps.length}>
       {steps.map((step, i) => (
-        <li
-          key={step.title}
-          className="reveal flex gap-4 rounded-card border border-steel-300 bg-white p-5"
-          style={{ ['--reveal-index' as string]: i }}
-        >
-          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-pill bg-navy font-heading font-bold text-white">
-            {i + 1}
+        <li key={step.title} className={s.step}>
+          <div className={s.drawing}>
+            <EngineeringIcon name={marks[step.title.toLowerCase()] ?? 'gear'} size={48} />
+          </div>
+          <span aria-hidden="true" className={s.number}>
+            {String(i + 1).padStart(2, '0')}
           </span>
-          <div>
-            <h3 className="text-base text-navy">{step.title}</h3>
-            {step.description ? <p className="mt-1 text-sm text-steel-500">{step.description}</p> : null}
+          <div className={s.stepText}>
+            <h3>{step.title}</h3>
+            {step.description && <p>{step.description}</p>}
           </div>
         </li>
       ))}

@@ -1,3 +1,5 @@
+import { PageSchema } from '@/components/PageSchema'
+import { EngineeringIcon, capabilityIcon } from '@/components/blocks/EngineeringIcon'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteShell } from '@/components/layout/SiteShell'
@@ -18,16 +20,18 @@ export default async function HowItWorksIndex() {
   const items = await getHowItWorks()
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="CollectionPage" items={items.map(({title,slug})=>({name:title,href:'/resources/how-it-works/'+slug+'/'}))} />
       <Breadcrumbs items={[{ name: 'Resources', url: '/resources/' }, { name: 'How Centrifuges Work', url: '/resources/how-it-works/' }]} />
       <Section>
         <div className="max-w-2xl">
           <h1>How centrifuges work</h1>
           <p className="mt-3 text-steel-700">Clear guides to each centrifuge type — how it separates, and how to tell when it needs service.</p>
         </div>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="cw-wrap mt-8">
           {items.map((h) => (
             <li key={h.slug}>
-              <Link href={`/resources/how-it-works/${h.slug}/`} className="block h-full rounded-card border border-steel-300 bg-white p-5 hover:border-blue hover:shadow-md">
+              <Link href={`/resources/how-it-works/${h.slug}/`} className="cw-link-card block h-full rounded-card border border-steel-300 bg-white p-5 hover:border-blue hover:shadow-md">
+                <EngineeringIcon name={capabilityIcon(h.title)} />
                 <p className="font-semibold text-navy">{h.title}</p>
                 {h.answerBox ? <p className="mt-1 line-clamp-3 text-sm text-steel-500">{h.answerBox}</p> : null}
                 <span className="mt-3 inline-block text-sm font-semibold text-link">Read →</span>

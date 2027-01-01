@@ -1,3 +1,4 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
@@ -22,6 +23,7 @@ export const metadata: Metadata = buildMetadata(
 export default function ContactCwPage() {
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="ContactPage" />
       <Breadcrumbs items={[{ name: 'Contact', url: '/contact-cw/' }]} />
       <Section>
         <div className="grid gap-10 lg:grid-cols-[1fr_360px]">

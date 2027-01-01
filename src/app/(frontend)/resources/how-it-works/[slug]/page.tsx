@@ -1,4 +1,7 @@
+import { InsideButton } from '@/components/machines/InsideButton'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
@@ -11,7 +14,7 @@ import { CTABanner } from '@/components/blocks/CTABanner'
 import { VideoFacade } from '@/components/blocks/VideoFacade'
 import { InteractiveFacade } from '@/components/blocks/InteractiveFacade'
 import { JsonLd } from '@/components/JsonLd'
-import { articleSchema, faqPageSchema, breadcrumbSchema, videoObjectSchema } from '@/lib/schema'
+import { articleSchema, faqPageSchema, videoObjectSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import { SITE_URL } from '@/lib/site'
 import { getHowItWorks, getHowItWorksItem } from '@/lib/content'
@@ -41,12 +44,17 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
   const url = `${SITE_URL}/resources/how-it-works/${slug}/`
   const faqs = (h.faqs ?? []).filter((f) => f.question && f.answer)
 
+  const articlePhoto: Record<string, string> = {
+    peeler: '/images/shop/heinkel-filter.webp',
+    pusher: '/images/shop/pusher-screen.webp',
+  }
+  const illustration = INTERACTIVES[slug]?.poster.src || articlePhoto[slug]
   const schema = [
     articleSchema({
       url,
       headline: h.title,
       description: h.seoDescription,
-      image: 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2020/02/07193227/large-decanter.jpg',
+      image: illustration ? SITE_URL + illustration : 'https://centrifuge-im.s3.amazonaws.com/wp-content/uploads/2020/02/07193227/large-decanter.jpg',
       datePublished: '2026-07-01',
       dateModified: '2026-07-01',
     }),
@@ -59,11 +67,6 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
           embedUrl: youtubeEmbedUrl(h.videoId),
         })
       : null,
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'How Centrifuges Work', url: `${SITE_URL}/resources/how-it-works/` },
-      { name: h.title, url },
-    ]),
   ].filter(Boolean) as Record<string, unknown>[]
 
   return (
@@ -80,6 +83,19 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
             <h2 className="sr-only">{INTERACTIVES[slug].heading}</h2>
             <InteractiveFacade item={INTERACTIVES[slug]} location={`how-it-works/${slug}`} priority />
             <p className="mt-4 max-w-3xl text-steel-700">{INTERACTIVES[slug].intro}</p>
+            {slug === 'basket' && (
+              <div className="mt-5 max-w-3xl text-steel-700">
+                <p>In both designs, liquid passes through the cloth and perforated wall. Solids collect on the inner surface. Compare the two basket assemblies in 3D.</p>
+                <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-link">
+                  <InsideButton model="vertical-basket" className="py-2 hover:underline">
+                    Vertical basket drive ↗
+                  </InsideButton>
+                  <InsideButton model="basket" className="py-2 hover:underline">
+                    Horizontal basket filtration ↗
+                  </InsideButton>
+                </div>
+              </div>
+            )}
           </div>
         </Section>
       ) : null}
@@ -87,6 +103,21 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
       <Section>
         <div className="mx-auto max-w-3xl">
           {h.answerBox ? <AnswerBox question={h.title}>{h.answerBox}</AnswerBox> : null}
+
+          {(slug === 'peeler' || slug === 'pusher') && (
+            <div className="mt-6">
+              <Image width={1600} height={1200} src={articlePhoto[slug]} sizes="(max-width: 800px) 94vw, 768px" className="aspect-[2/1] w-full rounded-card object-cover"
+                alt={slug === 'peeler' ? 'Horizontal centrifuge with its round front cover closed' : 'Slotted pusher screen with a gap marked for inspection'} />
+              <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 font-semibold text-link">
+              <InsideButton model={slug} className="hover:underline">
+                {slug === 'peeler' ? 'Explore the peeler knife' : 'Explore the pusher stroke'} in 3D ↗
+              </InsideButton>
+              <Link href="/services/pusher-peeler-centrifuge-repair/#compare" className="hover:underline">
+                Compare the two discharge methods →
+              </Link>
+              </div>
+            </div>
+          )}
 
           {h.videoId ? (
             <div className="mt-8">
@@ -128,7 +159,7 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ slu
           <div className="mx-auto max-w-3xl">
             <h2>FAQs</h2>
             <div className="mt-5">
-              <FAQAccordion items={faqs} />
+              <FAQAccordion items={faqs} emitSchema={false} />
             </div>
           </div>
         </Section>

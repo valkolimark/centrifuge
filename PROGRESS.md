@@ -245,3 +245,46 @@ Nine static pages in `public/lp/` (see CHANGELOG 2026-12-28).
 - `/privacy-policy/` does not mention text messages, and every form now asks for texting consent. Add a section before text marketing is registered with carriers.
 - Photo on `/lp/basket-integrity/` shows an equipment tag. TODO(verify: customer is fine with it being public).
 - The two older ads pages (`/lp/decanter-centrifuge-repair/`, `/lp/basket-centrifuge-repair/`) embed form 34 as a plain iframe, so `window.Cognito` never exists there and the hidden UTM fields stay empty. Switching them to the script embed would fix it.
+
+## Equipment guide and photography update
+
+- The shared OEM template now covers 81 guides and 128 equipment entries. The manufacturer list added 26 industrial brands, 15 laboratory guides and one system guide. Search supports model numbers, older plate names and sector filters. Service links and quote choices use the same profiles.
+- The first pass over 52 photo gaps added 12 machine or rotor views and two placements of a CMI base. The broader search brought the OEM total to 37 machine views across 33 guides. The FLS VM exterior links to the FLS service sheet and retains the basket interior as a second view. The CMI and Elgin guides share an HVC reference. Stork-Werkspoor is the remaining gap. A [Stork archive record](https://n2t.net/ark:/18134/CO_4764562) needs a scan for verification. The OEM cards link to the source page or PDF and include credit in the structured data.
+- The 137 shop images include 37 new manufacturer files. Check publication rights and visible people before release. The private Machine photo review.html and Photo search.csv in the parent folder list the evidence and sources.
+- The local build retained all 158 baseline paths and added 42 guide URLs. Review the page copy, service scope and photo rights before launch. REDESIGN.md describes the editing workflow. The parent folder contains Manufacturer comparison.csv, Equipment review.csv and Search review.csv. The public site and CMS were left unchanged.
+
+## Site search
+
+- The header provides live suggestions, arrow-key navigation and a Ctrl K or ⌘K shortcut. [Search results](http://127.0.0.1:8876/search/?q=decanter) support shareable queries, category filters, spelling help and direct equipment links.
+- The compact index covers all 200 sitemap URLs and is cached in the browser. Local matching avoids requests for each keystroke. The results page and data endpoint are excluded from indexing. The WebSite structured data now points to the site search.
+- Search shows thumbnails in the live suggestions. Inventory results with a matching model lead the menu. All 45 listings in the local preview now show listing photos. The restored Sharples P3400CP ME S-D-C gallery uses the eight WordPress views linked to listing 14473990, stock 181-1. See the private Sharples P3400 photos.zip for the nameplate and photo records. Verify current ownership, serials and publication rights before launch. The full results retain every inventory entry. The versioned index URL prevents the old cached format from hiding thumbnails.
+
+## Shared header and navigation
+
+- Split Equipment from Services, linked Inventory directly and added photos to the desktop menus and mobile equipment list. The brand directory link follows the featured OEMs without a hard-coded count.
+- The mobile menu uses a native dialog with grouped sections and persistent call, text and quote actions. The header keeps the emergency line and model search available while browsing.
+- Tested the preview at phone, tablet and desktop widths from 320 to 1440 pixels. Verified keyboard focus, original inventory photos in suggestions and navigation to Sharples and Alfa Laval. All 138 tests and 21 text contrast checks passed.
+
+## Inventory suggestions, shared cards and footer
+
+- Inventory search shows photos for matches within the selected manufacturer and type. All 45 listings match their site search thumbnail in the snapshot.
+- The 14 service cards have short summaries in `src/content/service-summaries.ts`. Decanter repair has a part selector with five zoomable photos matched by name. Other services and unmatched CMS content use illustrated capability cards. The repair sequence stays in an ordered list.
+- Related groups longer than six links use a full-width directory. Above 12 entries, the remaining server-rendered links expand on request. Filtering searches the full group. The decanter page includes 35 OEM links.
+- The standard footer includes the official logo, both main and emergency contacts, collapsible mobile navigation and three facility links. The newsletter drawing has reduced-motion support and stops animating out of view.
+- The snapshot build passed type checks, 154 tests, 28 contrast checks and the 200-page search audit. Production remains unchanged.
+
+## Equipment, industry pages and in-page 3D views
+
+- The eight homepage assemblies now include an illustrative top-drive vertical basket. The spindle, cloth and basket rotate together in the drive cutaway. The horizontal basket retains its own filtration cycle.
+- The 3D stages, newsletter and graphic panels share a bearing drawing and particle field. Full-width shop photos keep the original photograph and contrast gradient.
+- Both directories, eight industry pages and four used-equipment categories pair interactive models with archive photos. Published, unsold listings populate the inventory preview. The seller page uses the existing sell_centrifuge form.
+- The shared See inside dialog keeps machine selection, URL and underlying page position. The homepage retains direct assembly links. The viewer loads on demand, respects reduced motion and includes a separate component inspector.
+- The local snapshot passed type checks, 157 tests and 28 palette contrast checks. The 200-page search audit reported no issues. The static HTML check found 81 pages with local 3D controls and no links back to a homepage disassembly. No changes were published.
+
+## Sitewide search review and release
+
+- Retained the 158 existing public URLs and added 42 equipment guides. The 81 brand pages distinguish industrial repair, laboratory inquiries and system identification. Titles lead with the nameplate and guide schema uses the same series, details and section links that appear in the page.
+- Directory markup describes actual links. Inventory cards and listings link to matching brands, and the Sharples archive can supply a missing gallery only when ID, model and slug all agree. The CMS gallery takes priority.
+- The homepage displays the decanter’s first frame during initialization. Model geometry is prepared in a worker with a synchronous fallback. Offscreen lead forms initialize verification as they approach the viewport or receive focus. Measurement and server-side verification stay enabled.
+- Review locally with `CW_SNAPSHOT_PREVIEW=1 pnpm verify`, `CW_SNAPSHOT_PREVIEW=1 pnpm build`, and the production preview on port 8876. Run `python3 scripts/check-search.py --port 8876` and `python3 scripts/review-pages.py http://127.0.0.1:8876 /tmp/preview.csv --expected 200`. The latter can also crawl https://centrifuge.com after deployment. Never set the preview flag on Vercel.
+- Continue checking Search Console for crawl status and OEM queries. Lighthouse scores depend on the device, network and third-party measurement. Newsletter requests are captured in Payload. Sending and list management remain separate. Confirm republication rights for third-party reference images with the respective sources.

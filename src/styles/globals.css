@@ -1,5 +1,7 @@
 @import 'tailwindcss';
 @import './tokens.css';
+@import './cards.css';
+@import './blueprint.css';
 
 /* Map the design tokens (defined as runtime CSS variables in tokens.css) into
    Tailwind's theme. `inline` means utilities reference var(--…) directly instead
@@ -179,3 +181,22 @@
     transform: none;
   }
 }
+
+/* Public site photography and navigation */
+:root { --cw-header-height: 116px; }
+@media (max-width: 1023px) {
+  :root { --cw-header-height: 108px; }
+}
+html:has(#mobile-menu[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+#main :is(section,[id]), #newsletter, #site-footer { scroll-margin-top: var(--cw-header-height); }
+#main :is(#related-links, #service-capabilities, #repair-process) { scroll-margin-top: calc(var(--cw-header-height) + 1.8rem); }
+.cw-kicker {display:flex;gap:.8em;align-items:center;font-weight:700;font-size:.79rem;text-transform:uppercase;letter-spacing:.14em;color:#006d96}
+.cw-kicker::before{content:"";width:2.65rem;height:2px;background:#00b8ff}
+.cw-photo-hero .cw-kicker{color:#00b8ff}
+.cw-photo-hero h1{font-size:clamp(3.3rem,7.3vw,8rem);line-height:.98;letter-spacing:-.058em}
+.cw-photo-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071420 0%,#081522ed 20%,#06121f9e 51%,#05111c0e 90%)}
+.cw-shop h2{font-size:clamp(2rem,4.4vw,4.25rem);letter-spacing:-.052em;color:#071925}
+@media(max-width:720px){.cw-photo-hero::after{background:linear-gradient(93deg,#061420f5,#061420a8 75%,#0614205a)}}

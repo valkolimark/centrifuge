@@ -1,3 +1,4 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
@@ -97,6 +98,7 @@ const sections: LegalSection[] = [
 export default function TermsOfUsePage() {
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} />
       <Breadcrumbs items={[{ name: 'Terms of Use', url: '/terms-of-use/' }]} />
       <Section>
         <LegalDoc title="Terms of Use" updated={UPDATED} sections={sections} />

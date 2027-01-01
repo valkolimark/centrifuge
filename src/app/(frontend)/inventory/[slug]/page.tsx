@@ -9,10 +9,11 @@ import { CTABanner } from '@/components/blocks/CTABanner'
 import { QuoteForm } from '@/components/forms/QuoteForm'
 import { ButtonLink } from '@/components/ui/Button'
 import { JsonLd } from '@/components/JsonLd'
-import { breadcrumbSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
-import { SITE_URL, org, brands } from '@/lib/site'
-import { getInventory, getInventoryItem, MACHINE_TYPE_LABELS, CONDITION_LABELS, type InventoryItem } from '@/lib/inventory'
+import { inventoryBrandSlug } from '@/lib/brand-paths'
+import { listingCopy } from '@/lib/listing-seo'
+import { SITE_URL, org } from '@/lib/site'
+import { getInventory, getInventoryItem, inventoryPhoto, MACHINE_TYPE_LABELS, CONDITION_LABELS, type InventoryItem } from '@/lib/inventory'
 import { machineContext } from '@/lib/inventory-machine'
 
 // 6h backstop — publish/delete revalidates this route on demand. See inventory/page.tsx.
@@ -28,8 +29,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!item) return { title: 'Not found', robots: { index: false } }
   return buildMetadata(
     {
-      title: item.seoTitle || `${item.title} for Sale | Centrifuge World`,
-      description: item.seoDescription || item.shortDescription || `${item.title} — used centrifuge for sale from Centrifuge World.`,
+      ...listingCopy(item),
+      ogImage: inventoryPhoto(item.images),
     },
     `/inventory/${slug}/`,
   )
@@ -62,12 +63,16 @@ function productSchema(item: InventoryItem, url: string): Record<string, unknown
   const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
+    '@id': url + '#machine',
+    url,
+    mainEntityOfPage: url,
+    ...(item.specs.length && {additionalProperty: item.specs.map(({label,value})=>({'@type':'PropertyValue', name:label, value}))}),
     name: item.title,
     description: item.description || item.shortDescription || item.title,
-    category: `${MACHINE_TYPE_LABELS[item.machineType] ?? 'Centrifuge'} centrifuge`,
+    category: item.machineType === 'other' ? item.title : MACHINE_TYPE_LABELS[item.machineType],
     offers: offer,
   }
-  if (item.images.length) schema.image = item.images.map((i) => i.url)
+  if (item.images.length) schema.image = item.images.map((i) => new URL(i.url, SITE_URL).href)
   if (item.brand) schema.brand = { '@type': 'Brand', name: item.brand }
   if (item.model) schema.model = item.model
   return schema
@@ -81,16 +86,11 @@ export default async function InventoryItemPage({ params }: { params: Promise<{ 
   // Phase 3: pre-populate the embedded quote form from this machine.
   const { snapshot: machineSnapshot, prefill: machinePrefill } = machineContext(item)
   const typeLabel = MACHINE_TYPE_LABELS[item.machineType] ?? 'Centrifuge'
-  const brandSlug = item.brand ? brands.find((b) => b.name.toLowerCase() === item.brand!.toLowerCase())?.slug : undefined
+  const brandSlug = inventoryBrandSlug(item.brand)
   const inStock = item.availability !== 'sale-pending'
 
   const schema = [
     productSchema(item, url),
-    breadcrumbSchema([
-      { name: 'Home', url: `${SITE_URL}/` },
-      { name: 'Inventory', url: `${SITE_URL}/inventory/` },
-      { name: item.title, url },
-    ]),
   ] as Record<string, unknown>[]
 
   return (
@@ -101,8 +101,13 @@ export default async function InventoryItemPage({ params }: { params: Promise<{ 
       <Section>
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Left: gallery */}
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <InventoryGallery images={item.images} />
+            {item.archivedGallery && (
+              <p className="mt-3 text-sm text-steel-600">
+                Original listing photos. Ask our team for current condition and availability.
+              </p>
+            )}
           </div>
 
           {/* Middle: details */}
@@ -111,7 +116,7 @@ export default async function InventoryItemPage({ params }: { params: Promise<{ 
             {item.brand ? (
               brandSlug ? (
                 <Link href={`/brands/${brandSlug}/`} className="mt-1 inline-block text-sm font-medium text-link hover:underline">
-                  Visit the {item.brand} page
+                  {item.brand} repair and equipment guide
                 </Link>
               ) : (
                 <span className="mt-1 inline-block text-sm text-steel-500">{item.brand}</span>

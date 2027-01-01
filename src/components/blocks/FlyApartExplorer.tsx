@@ -1,5 +1,6 @@
 'use client'
 
+import { Blueprint } from '@/components/ui/Blueprint'
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { cn } from '@/lib/cn'
@@ -190,6 +191,7 @@ export function FlyApartExplorer({
               'radial-gradient(85% 75% at 50% 42%, color-mix(in srgb, var(--color-navy) 82%, var(--color-blue-mid)) 0%, var(--color-blue-deep) 72%)',
           }}
         >
+          <Blueprint surface="inset" />
           <canvas
             ref={canvasRef}
             className={cn(

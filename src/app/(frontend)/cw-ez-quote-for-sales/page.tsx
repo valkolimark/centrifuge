@@ -1,3 +1,4 @@
+import { PageSchema } from '@/components/PageSchema'
 import type { Metadata } from 'next'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
@@ -27,6 +28,7 @@ export default async function EzQuotePage({ searchParams }: { searchParams: Prom
   const ctx = item && item.availability !== 'sold' ? machineContext(item) : null
   return (
     <SiteShell>
+      <PageSchema metadata={metadata} type="ContactPage" />
       <Breadcrumbs items={[{ name: 'EZ Quote', url: '/cw-ez-quote-for-sales/' }]} />
       <Section>
         <div className="mx-auto max-w-2xl">

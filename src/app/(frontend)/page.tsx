@@ -1,10 +1,9 @@
+import { serviceSummaries } from '@/content/service-summaries'
+import { EngineeringIcon } from '@/components/blocks/EngineeringIcon'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Section } from '@/components/ui/Section'
-import { TrackedButtonLink } from '@/components/ui/TrackedButtonLink'
-import { Hero } from '@/components/blocks/Hero'
-import { TrustBar } from '@/components/blocks/TrustBar'
 import { ServiceGrid, type ServiceCardItem } from '@/components/blocks/ServiceCard'
 import { EmergencyCallout } from '@/components/blocks/EmergencyCallout'
 import { ProcessSteps } from '@/components/blocks/ProcessSteps'
@@ -14,7 +13,6 @@ import { LocationCard } from '@/components/blocks/LocationCard'
 import { FAQAccordion } from '@/components/blocks/FAQAccordion'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { VideoFacade } from '@/components/blocks/VideoFacade'
-import { FlyApartFeature } from '@/components/blocks/FlyApartFeature'
 import { JsonLd } from '@/components/JsonLd'
 import { webPageSchema, videoObjectSchema } from '@/lib/schema'
 import { youtubeEmbedUrl } from '@/lib/videos'
@@ -23,6 +21,8 @@ import { SITE_URL, emergencyPhone, locations, org } from '@/lib/site'
 import { photos } from '@/lib/media'
 import { INDUSTRIES } from '@/lib/stubs'
 import { getPayloadClient } from '@/lib/payload'
+import { MachineTour } from '@/components/machines/MachineTour'
+import { ShopGallery } from '@/components/machines/ShopGallery'
 
 export const revalidate = 3600
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = buildMetadata(
   {
     title: 'Industrial Centrifuge Repair & Rebuilds | Centrifuge World',
     description:
-      'The largest US provider and rebuilder of industrial centrifuges. Repair, rebuilds, balancing, parts, gearbox work, field service, and 24/7 emergency for 45+ OEM brands. Since 1939.',
+      'Centrifuge World repairs and rebuilds industrial centrifuges across 45+ brands. Get shop service, balancing, parts, and 24/7 emergency field support.',
   },
   '/',
 )
@@ -38,12 +38,12 @@ export const metadata: Metadata = buildMetadata(
 const QUOTE_HREF = '/cw-ez-quote-for-sales/'
 
 const SERVICES: ServiceCardItem[] = [
-  { title: 'Centrifuge Repair', href: '/services/centrifuge-repair/', description: 'Diagnostics, teardown, and precision repair for all industrial centrifuge types.' },
-  { title: 'Centrifuge Rebuilds', href: '/services/centrifuge-rebuilds/', description: 'Full rebuilds that restore OEM performance at a fraction of replacement cost.' },
-  { title: 'Decanter Repair', href: '/services/decanter-centrifuge-repair/', description: 'Bowls, scroll conveyors, gearboxes, and bearings restored and balanced.' },
-  { title: 'Balancing & Testing', href: '/services/balancing-testing/', description: 'Dynamic hard-bearing balancing and full test-run before return.' },
-  { title: 'Parts & Fabrication', href: '/services/parts-fabrication/', description: 'In-house machining, hard-surfacing, carbide tiles, and gearbox parts.' },
-  { title: '24/7 Emergency Service', href: '/services/emergency-centrifuge-service/', description: 'On-call technicians and expedited turnaround when your machine is down.' },
+  { title: 'Centrifuge Repair', href: '/services/centrifuge-repair/', description: serviceSummaries['centrifuge-repair'] },
+  { title: 'Centrifuge Rebuilds', href: '/services/centrifuge-rebuilds/', description: serviceSummaries['centrifuge-rebuilds'] },
+  { title: 'Decanter Repair', href: '/services/decanter-centrifuge-repair/', description: serviceSummaries['decanter-centrifuge-repair'] },
+  { title: 'Balancing & Testing', href: '/services/balancing-testing/', description: serviceSummaries['balancing-testing'] },
+  { title: 'Parts & Fabrication', href: '/services/parts-fabrication/', description: serviceSummaries['parts-fabrication'] },
+  { title: '24/7 Emergency Service', href: '/services/emergency-centrifuge-service/', description: serviceSummaries['emergency-centrifuge-service'] },
 ]
 
 const TYPES = [
@@ -128,7 +128,7 @@ export default async function HomePage() {
     <SiteShell>
       <JsonLd
         data={[
-          webPageSchema({ url: `${SITE_URL}/`, name: `${org.name} — Home` }),
+          webPageSchema({ url: `${SITE_URL}/`, name: `${org.name} — Industrial Centrifuge Repair & Rebuilds` }),
           videoObjectSchema({
             name: photos.homeVideo.title,
             description: 'A fly-through look at industrial centrifuge repair and rebuilds at Centrifuge World.',
@@ -138,47 +138,8 @@ export default async function HomePage() {
         ]}
       />
 
-      <Hero
-        variant="home"
-        eyebrow="Industrial centrifuge repair & rebuilds since 1939"
-        title="Keep your centrifuges running."
-        subtitle="The largest provider and rebuilder of industrial centrifuges in the US — repair, rebuilds, balancing, parts, and 24/7 emergency service for 45+ OEM brands."
-        image={{ ...photos.shopHero, priority: true }}
-        media={
-          <div>
-            <VideoFacade video={photos.homeVideo} />
-            <div className="mt-3 text-right">
-              <Link
-                href="/resources/videos/"
-                className="text-sm font-semibold text-white/90 underline underline-offset-2 hover:text-white"
-              >
-                See all videos →
-              </Link>
-            </div>
-          </div>
-        }
-        actions={
-          <>
-            <TrackedButtonLink
-              href={`tel:${emergencyPhone.number}`}
-              variant="emergency"
-              size="lg"
-              ctaLabel="Hero — 24/7 Emergency"
-              ctaLocation="home_hero"
-              phoneRole="emergency"
-              phoneNumber={emergencyPhone.number}
-            >
-              24/7 Emergency Service
-            </TrackedButtonLink>
-            <TrackedButtonLink href={QUOTE_HREF} variant="on-dark" size="lg" ctaLabel="Hero — Request a Quote" ctaLocation="home_hero">
-              Request a Quote
-            </TrackedButtonLink>
-          </>
-        }
-      />
-
-      <TrustBar items={trustBar} />
-
+      <MachineTour trustBar={trustBar} />
+      <ShopGallery />
       <Section>
         <div className="mb-8 max-w-2xl">
           <h2>Full-service centrifuge repair and rebuilds</h2>
@@ -208,7 +169,16 @@ export default async function HomePage() {
         </div>
       </Section>
 
-      <FlyApartFeature model="decanter" />
+      <Section tone="deep">
+        <div className="grid items-center gap-10 lg:grid-cols-2">
+          <div>
+            <h2 className="text-white">Inside Centrifuge World</h2>
+            <p className="mt-4 max-w-lg text-white/90">See where our technicians inspect, rebuild, balance and test rotating assemblies.</p>
+            <Link href="/resources/videos/" className="mt-5 inline-flex font-semibold text-white underline underline-offset-4">See all videos →</Link>
+          </div>
+          <VideoFacade video={photos.homeVideo} />
+        </div>
+      </Section>
 
       <Section>
         <div className="mb-6 max-w-2xl">
@@ -229,7 +199,6 @@ export default async function HomePage() {
         <ProcessSteps steps={PROCESS} />
       </Section>
 
-      <FlyApartFeature model="basket" />
 
       <Section>
         <div className="mb-8 max-w-2xl">
@@ -249,8 +218,9 @@ export default async function HomePage() {
           <h2 className="text-white">Why Centrifuge World</h2>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {WHY.map((w) => (
-            <div key={w.title} className="rounded-card bg-white/5 p-5 ring-1 ring-white/10">
+          {WHY.map((w, index) => (
+            <div key={w.title} className="cw-why rounded-card bg-white/5 p-5 ring-1 ring-white/10">
+              <EngineeringIcon name={(['plant','gear','tool','balance','call','pin'] as const)[index]} />
               <h3 className="text-white">{w.title}</h3>
               <p className="mt-2 text-sm text-white/85">{w.body}</p>
             </div>
@@ -270,7 +240,6 @@ export default async function HomePage() {
         </div>
       </Section>
 
-      <FlyApartFeature model="discstack" />
 
       <Section tone="subtle">
         <div className="mb-6 max-w-2xl">

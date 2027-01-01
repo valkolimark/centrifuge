@@ -1,0 +1,1185 @@
+{
+  "separator-skid": {
+    "src": "/images/shop/separator-skid.webp",
+    "width": 1500,
+    "height": 932,
+    "alt": "BRPX 417 disc separator with stainless piping on a blue skid",
+    "caption": "BRPX 417 separator skid",
+    "source": "OEM archive"
+  },
+  "decanter-rebuild": {
+    "src": "/images/shop/decanter-rebuild.webp",
+    "width": 1680,
+    "height": 1250,
+    "alt": "Decanter assemblies with yellow guards on the shop floor",
+    "caption": "Decanters in the rebuild shop",
+    "source": "OEM archive"
+  },
+  "andritz-decanter": {
+    "src": "/images/shop/andritz-decanter.webp",
+    "width": 1680,
+    "height": 588,
+    "alt": "Blue Andritz horizontal decanter and drive assembly",
+    "caption": "Andritz decanter",
+    "source": "OEM archive"
+  },
+  "open-decanter": {
+    "src": "/images/shop/open-decanter.webp",
+    "width": 1075,
+    "height": 1440,
+    "alt": "Blue centrifuge housing open above the exposed rotor",
+    "caption": "Inside a decanter",
+    "source": "OEM archive"
+  },
+  "heinkel-filter": {
+    "src": "/images/shop/heinkel-filter.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Stainless horizontal centrifuge with pipework and a round front cover",
+    "caption": "Heinkel filter housing",
+    "source": "OEM archive"
+  },
+  "siebtechnik-centrifuge": {
+    "src": "/images/shop/siebtechnik-centrifuge.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Siebtechnik machine with inspection ports and a drive alongside",
+    "caption": "Siebtechnik housing and drive",
+    "source": "OEM archive"
+  },
+  "basket-pair": {
+    "src": "/images/shop/basket-pair.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Two blue upright basket centrifuges on the shop floor",
+    "caption": "Vertical basket housings",
+    "source": "OEM archive"
+  },
+  "sharples-decanter": {
+    "src": "/images/shop/sharples-decanter.webp",
+    "width": 1440,
+    "height": 874,
+    "alt": "Green Sharples horizontal decanter with orange drive hardware",
+    "caption": "Sharples decanter",
+    "source": "OEM archive"
+  },
+  "shop-floor": {
+    "src": "/images/shop/shop-floor.webp",
+    "width": 1680,
+    "height": 945,
+    "alt": "Rows of centrifuge rotors in the repair shop",
+    "caption": "Rotating assemblies",
+    "source": "Shop archive"
+  },
+  "centrifuge-inspection": {
+    "src": "/images/shop/centrifuge-inspection.webp",
+    "width": 1680,
+    "height": 1260,
+    "alt": "Technician inspecting an open separator bowl",
+    "caption": "Separator inspection",
+    "source": "Shop archive"
+  },
+  "scroll-conveyor": {
+    "src": "/images/shop/scroll-conveyor.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "Helical scroll conveyor suspended over its orange housing",
+    "caption": "Scroll conveyor",
+    "source": "Shop archive"
+  },
+  "decanter-bowl": {
+    "src": "/images/shop/decanter-bowl.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "Polished cylindrical decanter bowl on the shop floor",
+    "caption": "Decanter bowl surface",
+    "source": "Shop archive"
+  },
+  "perforated-basket": {
+    "src": "/images/shop/perforated-basket.webp",
+    "width": 1076,
+    "height": 1440,
+    "alt": "Technician inspecting a perforated basket through its open lid",
+    "caption": "Basket inspection",
+    "source": "Shop archive"
+  },
+  "separator-parts": {
+    "src": "/images/shop/separator-parts.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "Separator drive assembly on a shop bench",
+    "caption": "Separator drive components",
+    "source": "Shop archive"
+  },
+  "sharples-rotor": {
+    "src": "/images/shop/sharples-rotor.webp",
+    "width": 1680,
+    "height": 1260,
+    "alt": "Sharples rotor and frame secured for transport",
+    "caption": "Sharples rotating assembly",
+    "source": "Shop archive"
+  },
+  "separator-housing": {
+    "src": "/images/shop/separator-housing.webp",
+    "width": 1680,
+    "height": 1260,
+    "alt": "Disc separator with a polished hood on a blue drive base",
+    "caption": "Separator hood and drive",
+    "source": "Shop archive"
+  },
+  "pusher-screen": {
+    "src": "/images/shop/pusher-screen.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Detail of a slotted pusher screen with an inspection mark",
+    "caption": "Pusher screen slots",
+    "source": "Shop archive"
+  },
+  "alfa-laval-lynx-300": {
+    "src": "/images/shop/alfa-laval-lynx-300.webp",
+    "width": 1000,
+    "height": 774,
+    "alt": "Alfa Laval Lynx 300 decanter with the lid raised over its horizontal bowl",
+    "caption": "Lynx 300 decanter",
+    "source": "WordPress"
+  },
+  "alfa-bowl-inspection": {
+    "src": "/images/shop/alfa-bowl-inspection.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Technician examining a crated Alfa Laval assembly",
+    "caption": "Incoming inspection",
+    "source": "WordPress"
+  },
+  "andritz-drive": {
+    "src": "/images/shop/andritz-drive.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Andritz horizontal centrifuge on a blue frame with a white drive guard",
+    "caption": "Andritz drive and frame",
+    "source": "WordPress"
+  },
+  "delaval-basket": {
+    "src": "/images/shop/delaval-basket.webp",
+    "width": 933,
+    "height": 999,
+    "alt": "Light blue DeLaval vertical basket centrifuge with overhead motor",
+    "caption": "DeLaval basket centrifuge",
+    "source": "WordPress"
+  },
+  "bird-housing": {
+    "src": "/images/shop/bird-housing.webp",
+    "width": 1024,
+    "height": 768,
+    "alt": "Green Bird decanter housings and side drive motors",
+    "caption": "Bird decanters",
+    "source": "WordPress"
+  },
+  "cepa-baskets": {
+    "src": "/images/shop/cepa-baskets.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Pair of upright stainless centrifuges with top connections",
+    "caption": "Top-opening centrifuges",
+    "source": "WordPress"
+  },
+  "decanter-skid": {
+    "src": "/images/shop/decanter-skid.webp",
+    "width": 800,
+    "height": 500,
+    "alt": "Skid-mounted decanter with red belt guards and a drive motor",
+    "caption": "Decanter on a skid",
+    "source": "WordPress"
+  },
+  "centrisys-bowl": {
+    "src": "/images/shop/centrisys-bowl.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Two people alongside an exposed horizontal centrifuge bowl",
+    "caption": "Centrisys bowl inspection",
+    "source": "WordPress"
+  },
+  "derrick-assembly": {
+    "src": "/images/shop/derrick-assembly.webp",
+    "width": 1000,
+    "height": 637,
+    "alt": "Polished steel decanter bowl with orange pulleys on a green frame",
+    "caption": "Derrick bowl assembly",
+    "source": "WordPress"
+  },
+  "ferrum-housing": {
+    "src": "/images/shop/ferrum-housing.webp",
+    "width": 1440,
+    "height": 1073,
+    "alt": "Blue Ferrum centrifuge with a horizontal stainless housing",
+    "caption": "Ferrum drive and housing",
+    "source": "WordPress"
+  },
+  "open-peeler": {
+    "src": "/images/shop/open-peeler.webp",
+    "width": 530,
+    "height": 355,
+    "alt": "Open horizontal peeler showing the basket and tooling inside the door",
+    "caption": "Inside a horizontal peeler",
+    "source": "WordPress"
+  },
+  "hayes-decanter": {
+    "src": "/images/shop/hayes-decanter.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Open decanter with a silver bowl and red belt guard on the shop floor",
+    "caption": "Decanter with cover raised",
+    "source": "WordPress"
+  },
+  "field-installation": {
+    "src": "/images/shop/field-installation.webp",
+    "width": 800,
+    "height": 533,
+    "alt": "Decanter mounted beneath a steel structure at an industrial site",
+    "caption": "Installed decanter",
+    "source": "WordPress"
+  },
+  "ketema-basket": {
+    "src": "/images/shop/ketema-basket.webp",
+    "width": 1440,
+    "height": 1051,
+    "alt": "White Ketema basket housing between blue support columns",
+    "caption": "Ketema basket centrifuge",
+    "source": "WordPress"
+  },
+  "khd-drive": {
+    "src": "/images/shop/khd-drive.webp",
+    "width": 1414,
+    "height": 1230,
+    "alt": "Orange drive assembly on the end of a stainless rotor",
+    "caption": "Decanter drive connection",
+    "source": "WordPress"
+  },
+  "pod-rotor": {
+    "src": "/images/shop/pod-rotor.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Horizontal Podbielniak extractor rotor with bolted flanges on a white frame",
+    "caption": "Extractor rotor",
+    "source": "WordPress"
+  },
+  "tema-machine": {
+    "src": "/images/shop/tema-machine.webp",
+    "width": 971,
+    "height": 759,
+    "alt": "Horizontal Tema centrifuge with external pipework on a process platform",
+    "caption": "Tema centrifuge installation",
+    "source": "WordPress"
+  },
+  "tolhurst-basket": {
+    "src": "/images/shop/tolhurst-basket.webp",
+    "width": 923,
+    "height": 1230,
+    "alt": "Top-opening Tolhurst basket centrifuge on a blue base",
+    "caption": "Tolhurst basket housing",
+    "source": "WordPress"
+  },
+  "tomoe-decanter": {
+    "src": "/images/shop/tomoe-decanter.webp",
+    "width": 1208,
+    "height": 495,
+    "alt": "Tomoe decanter with a silver cover on a blue frame",
+    "caption": "Tomoe horizontal decanter",
+    "source": "WordPress"
+  },
+  "us-decanter": {
+    "src": "/images/shop/us-decanter.webp",
+    "width": 1440,
+    "height": 504,
+    "alt": "Horizontal centrifuge with a cream cover and dark drive guards",
+    "caption": "US Centrifuge decanter",
+    "source": "WordPress"
+  },
+  "westfalia-separator": {
+    "src": "/images/shop/westfalia-separator.webp",
+    "width": 1440,
+    "height": 1081,
+    "alt": "Westfalia disc stack separator with valves and piping on a skid",
+    "caption": "Westfalia separator",
+    "source": "WordPress"
+  },
+  "drive-inspection": {
+    "src": "/images/shop/drive-inspection.webp",
+    "width": 922,
+    "height": 1230,
+    "alt": "Technician inspecting an exposed orange coupling on a green machine",
+    "caption": "Drive coupling inspection",
+    "source": "WordPress"
+  },
+  "sanborn-centrifuge": {
+    "src": "/images/shop/sanborn-centrifuge.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Blue upright centrifuge with a Sanborn badge on the front",
+    "caption": "Sanborn centrifuge",
+    "source": "WordPress"
+  },
+  "drive-flange": {
+    "src": "/images/shop/drive-flange.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "Close view of an orange gearbox and machined bowl end",
+    "caption": "Gearbox mounting flange",
+    "source": "WordPress"
+  },
+  "disc-separator": {
+    "src": "/images/shop/disc-separator.webp",
+    "width": 800,
+    "height": 533,
+    "alt": "Conical stainless separator cover over a blue body and drive",
+    "caption": "Disc stack separator",
+    "source": "WordPress"
+  },
+  "workshop-repair": {
+    "src": "/images/shop/workshop-repair.webp",
+    "width": 800,
+    "height": 534,
+    "alt": "Repair technician working on a disassembled machine at a bench",
+    "caption": "Repair bench",
+    "source": "WordPress"
+  },
+  "rotor-test": {
+    "src": "/images/shop/rotor-test.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Technician examining the end of a rotor on a test stand",
+    "caption": "Test stand",
+    "source": "WordPress"
+  },
+  "machined-shafts": {
+    "src": "/images/shop/machined-shafts.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Two machined flanged shafts resting on wooden pallets",
+    "caption": "Machined shafts",
+    "source": "WordPress"
+  },
+  "rotor-inspection": {
+    "src": "/images/shop/rotor-inspection.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Technician inspecting the drive end of a stainless decanter rotor",
+    "caption": "Rotor inspection",
+    "source": "WordPress"
+  },
+  "rebuilt-scroll": {
+    "src": "/images/shop/rebuilt-scroll.webp",
+    "width": 923,
+    "height": 1230,
+    "alt": "Refurbished scroll conveyor on supports in the shop",
+    "caption": "Refurbished scroll",
+    "source": "WordPress"
+  },
+  "shop-welding": {
+    "src": "/images/shop/shop-welding.webp",
+    "width": 800,
+    "height": 534,
+    "alt": "Welding along the curved edge of a machined component",
+    "caption": "Component welding",
+    "source": "WordPress"
+  },
+  "roller-bearings": {
+    "src": "/images/shop/roller-bearings.webp",
+    "width": 800,
+    "height": 533,
+    "alt": "Rows of roller bearings on a red workbench",
+    "caption": "Bearing sets",
+    "source": "WordPress"
+  },
+  "escher-wyss-pusher": {
+    "src": "/images/shop/escher-wyss-pusher.webp",
+    "width": 1246,
+    "height": 497,
+    "alt": "Horizontal pusher housing with a blue flange and white guard",
+    "caption": "Pusher housing",
+    "source": "Shop archive"
+  },
+  "broadbent-drive": {
+    "src": "/images/shop/broadbent-drive.webp",
+    "width": 1440,
+    "height": 504,
+    "alt": "Open Broadbent decanter showing the bowl and bright orange drive",
+    "caption": "Broadbent decanter",
+    "source": "Shop archive"
+  },
+  "ellerwerk-filter": {
+    "src": "/images/shop/ellerwerk-filter.webp",
+    "width": 1440,
+    "height": 504,
+    "alt": "Polished stainless filter housing and circular front door",
+    "caption": "Ellerwerk filter centrifuge",
+    "source": "Shop archive"
+  },
+  "khd-decanter": {
+    "src": "/images/shop/khd-decanter.webp",
+    "width": 1246,
+    "height": 497,
+    "alt": "Horizontal KHD decanter with a long gray cover and green frame",
+    "caption": "KHD decanter",
+    "source": "Shop archive"
+  },
+  "cepa-housing": {
+    "src": "/images/shop/cepa-housing.webp",
+    "width": 1440,
+    "height": 504,
+    "alt": "Upper end of a narrow vertical centrifuge with a stainless cap",
+    "caption": "Cylindrical housing detail",
+    "source": "Shop archive"
+  },
+  "carr-powerfuge": {
+    "src": "/images/shop/carr-powerfuge.webp",
+    "width": 966,
+    "height": 704,
+    "alt": "Carr P12 with a narrow stainless rotor enclosure beside the controls",
+    "caption": "Powerfuge P12",
+    "source": "Shop archive"
+  },
+  "broadbent-basket": {
+    "src": "/images/shop/broadbent-basket.webp",
+    "width": 480,
+    "height": 640,
+    "alt": "Broadbent upright batch centrifuge with a circular gray housing",
+    "caption": "Broadbent basket",
+    "source": "Shop archive"
+  },
+  "krauss-maffei-peeler": {
+    "src": "/images/shop/krauss-maffei-peeler.webp",
+    "width": 1024,
+    "height": 682,
+    "alt": "Andritz Krauss-Maffei centrifuge with a round front and projecting tooling",
+    "caption": "Horizontal filter centrifuge",
+    "source": "Shop archive"
+  },
+  "robatel-basket": {
+    "src": "/images/shop/robatel-basket.webp",
+    "width": 550,
+    "height": 623,
+    "alt": "Open stainless vertical basket centrifuge behind a yellow handrail",
+    "caption": "Robatel top-opening basket",
+    "source": "Shop archive"
+  },
+  "ferrum-vertical": {
+    "src": "/images/shop/ferrum-vertical.webp",
+    "width": 369,
+    "height": 277,
+    "alt": "Stainless Ferrum vertical basket centrifuge with the lid raised",
+    "caption": "Ferrum vertical centrifuge",
+    "source": "Shop archive"
+  },
+  "ferrum-pusher": {
+    "src": "/images/shop/ferrum-pusher.webp",
+    "width": 369,
+    "height": 277,
+    "alt": "Blue Ferrum horizontal pusher centrifuge and motor",
+    "caption": "Ferrum pusher",
+    "source": "Shop archive"
+  },
+  "aldec-bowl": {
+    "src": "/images/shop/aldec-bowl.webp",
+    "width": 600,
+    "height": 400,
+    "alt": "Open blue centrifuge showing the polished bowl and orange drive end",
+    "caption": "ALDEC bowl and drive",
+    "source": "Shop archive"
+  },
+  "flottweg-decanter": {
+    "src": "/images/shop/flottweg-decanter.webp",
+    "width": 549,
+    "height": 454,
+    "alt": "Horizontal Flottweg P5 decanter mounted on a gray process frame",
+    "caption": "Flottweg P5",
+    "source": "Shop archive"
+  },
+  "western-states-basket": {
+    "src": "/images/shop/western-states-basket.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Steel basket cover with process connections and top fittings",
+    "caption": "Western States basket cover",
+    "source": "Shop archive"
+  },
+  "merco-separator": {
+    "src": "/images/shop/merco-separator.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Green Merco centrifugal separator with feed and discharge piping",
+    "caption": "Merco separator",
+    "source": "Shop archive"
+  },
+  "gear-train": {
+    "src": "/images/shop/gear-train.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Shaft and exposed gears between orange drive housings",
+    "caption": "Exposed gears and shaft",
+    "source": "Shop archive"
+  },
+  "krauss-maffei-pusher": {
+    "src": "/images/shop/krauss-maffei-pusher.webp",
+    "width": 919,
+    "height": 1230,
+    "alt": "Horizontal pusher centrifuge with feed pipes and blue support frame",
+    "caption": "Krauss-Maffei pusher",
+    "source": "Shop archive"
+  },
+  "ametek-basket": {
+    "src": "/images/shop/ametek-basket.webp",
+    "width": 743,
+    "height": 547,
+    "alt": "White Ametek Tolhurst center-slung basket centrifuge on a skid",
+    "caption": "Center-slung basket",
+    "source": "Shop archive"
+  },
+  "ihi-basket": {
+    "src": "/images/shop/ihi-basket.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Vertical IHI centrifuge with piping around a stainless casing",
+    "caption": "IHI vertical centrifuge",
+    "source": "Shop archive"
+  },
+  "duramatic-a420": {
+    "src": "/images/shop/duramatic-a420.webp",
+    "width": 560,
+    "height": 428,
+    "alt": "Duramatic A420 self-cleaning centrifuge and separate control cabinet",
+    "caption": "Duramatic A420",
+    "source": "Inventory"
+  },
+  "heine-basket": {
+    "src": "/images/shop/heine-basket.webp",
+    "width": 300,
+    "height": 400,
+    "alt": "Stainless Heine basket centrifuge on a red base with blue supports",
+    "caption": "Heine basket centrifuge",
+    "source": "Inventory"
+  },
+  "heinkel-hf-plate": {
+    "src": "/images/shop/heinkel-hf-plate.webp",
+    "width": 400,
+    "height": 300,
+    "alt": "Model plate on an HF-600.1 inverting filter centrifuge",
+    "caption": "HF-600.1 identification plate",
+    "source": "Inventory"
+  },
+  "sanborn-basket": {
+    "src": "/images/shop/sanborn-basket.webp",
+    "width": 560,
+    "height": 315,
+    "alt": "Sanborn perforated basket centrifuge supported by three blue columns",
+    "caption": "Sanborn basket",
+    "source": "Inventory"
+  },
+  "robatel-bxp-plate": {
+    "src": "/images/shop/robatel-bxp-plate.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Robatel BXP-800 extractor identification plate riveted to the housing",
+    "caption": "BXP-800 identification plate",
+    "source": "Inventory"
+  },
+  "western-states-perforated": {
+    "src": "/images/shop/western-states-perforated.webp",
+    "width": 416,
+    "height": 420,
+    "alt": "Stainless Western States basket machine with a central top drive",
+    "caption": "Western States basket centrifuge",
+    "source": "Inventory"
+  },
+  "swaco-414": {
+    "src": "/images/shop/swaco-414.webp",
+    "width": 560,
+    "height": 420,
+    "alt": "Orange M-I SWACO 414 with the upper enclosure lifted above the bowl",
+    "caption": "M-I SWACO 414 decanter",
+    "source": "Inventory"
+  },
+  "swaco-414-drive": {
+    "src": "/images/shop/swaco-414-drive.webp",
+    "width": 560,
+    "height": 420,
+    "alt": "SWACO 414 drive motors and closed stainless cover seen from the rear",
+    "caption": "414 drive arrangement",
+    "source": "Inventory"
+  },
+  "comi-cf-400": {
+    "src": "/images/shop/comi-cf-400.webp",
+    "width": 455,
+    "height": 377,
+    "alt": "Comi-Condor CF-400 stainless basket housing, support columns and external drive",
+    "caption": "Comi-Condor CF-400",
+    "source": "Inventory"
+  },
+  "comi-cf-lid": {
+    "src": "/images/shop/comi-cf-lid.webp",
+    "width": 457,
+    "height": 363,
+    "alt": "Top fittings and inspection port on the CF-400 lid",
+    "caption": "CF-400 lid and fittings",
+    "source": "Inventory"
+  },
+  "brandt-hs3400": {
+    "src": "/images/shop/brandt-hs3400.webp",
+    "width": 1280,
+    "height": 1115,
+    "alt": "Blue Brandt HS-3400 with raised hood and polished horizontal bowl",
+    "caption": "Brandt HS-3400",
+    "source": "Shop archive"
+  },
+  "brandt-hs3400-pulley": {
+    "src": "/images/shop/brandt-hs3400-pulley.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Pulley and bearing housing on the Brandt decanter frame",
+    "caption": "HS-3400 pulley end",
+    "source": "Shop archive"
+  },
+  "brandt-hs3400-bowl": {
+    "src": "/images/shop/brandt-hs3400-bowl.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Brandt HS-3400 rotor between the supports on a blue base",
+    "caption": "HS-3400 bowl assembly",
+    "source": "Shop archive"
+  },
+  "mitsubishi-sj10f": {
+    "src": "/images/shop/mitsubishi-sj10f.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Green Mitsubishi Selfjector SJ10F oil purifier and side-mounted motor",
+    "caption": "Mitsubishi SJ10F",
+    "source": "Shop archive"
+  },
+  "mitsubishi-sj-plate": {
+    "src": "/images/shop/mitsubishi-sj-plate.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Mitsubishi Selfjector plate on the green separator housing",
+    "caption": "Selfjector identification plate",
+    "source": "Shop archive"
+  },
+  "eppendorf-5810r": {
+    "src": "/images/shop/eppendorf-5810r.webp",
+    "width": 1480,
+    "height": 1277,
+    "alt": "Eppendorf 5810 R benchtop centrifuge with raised lid and front control panel",
+    "caption": "Eppendorf 5810 R",
+    "source": "Laboratory reference",
+    "credit": "Diane A. Reid, National Cancer Institute"
+  },
+  "beckman-avanti-j26": {
+    "src": "/images/shop/beckman-avanti-j26.webp",
+    "width": 990,
+    "height": 1320,
+    "alt": "Open Beckman Coulter Avanti J-26 XPI with a six-place rotor",
+    "caption": "Avanti J-26 XPI",
+    "source": "Laboratory reference",
+    "credit": "Ivangiesen, CC0"
+  },
+  "lab-rotor": {
+    "src": "/images/shop/lab-rotor.webp",
+    "width": 1480,
+    "height": 1046,
+    "alt": "Laboratory swing-out rotor with rectangular carriers inside the stainless chamber",
+    "caption": "Swing-out rotor and carriers",
+    "source": "Laboratory reference",
+    "credit": "Diane A. Reid, National Cancer Institute"
+  },
+  "lab-tube-rotor": {
+    "src": "/images/shop/lab-tube-rotor.webp",
+    "width": 1480,
+    "height": 1250,
+    "alt": "Compact laboratory centrifuge with circular tube openings and two control dials",
+    "caption": "Compact laboratory centrifuge",
+    "source": "Laboratory reference",
+    "credit": "Frankincense Diala, CC0"
+  },
+  "comi-horizontal-peeler": {
+    "src": "/images/shop/comi-horizontal-peeler.webp",
+    "width": 800,
+    "height": 600,
+    "alt": "Open Comi-Condor horizontal peeler with its basket, feed tube and scraper assembly visible",
+    "caption": "Comi-Condor horizontal peeler",
+    "source": "Manufacturer reference",
+    "reference": "Comi-Condor"
+  },
+  "comi-ht-gmp": {
+    "src": "/images/shop/comi-ht-gmp.webp",
+    "width": 800,
+    "height": 600,
+    "alt": "Comi-Condor HT/GMP inverting filter with its front housing open and the cloth extended",
+    "caption": "Comi-Condor HT/GMP",
+    "source": "Manufacturer reference",
+    "reference": "Comi-Condor"
+  },
+  "baker-perkins-pod": {
+    "src": "/images/shop/baker-perkins-pod.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Polished Baker Perkins extractor rotor on its white bearing frame with the casing open",
+    "caption": "Baker Perkins Podbielniak rotor",
+    "source": "WordPress"
+  },
+  "bp-pod-d36": {
+    "src": "/images/shop/bp-pod-d36.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "B&P Podbielniak extractor with curved steel cover, white base and lines to the end of the shaft",
+    "caption": "B&P Podbielniak D36",
+    "source": "Shop archive"
+  },
+  "pennwalt-p3400": {
+    "src": "/images/shop/pennwalt-p3400.webp",
+    "width": 1500,
+    "height": 1125,
+    "alt": "Teal Pennwalt Sharples P-3400 decanter with a polished cover and motors at the ends of its frame",
+    "caption": "Pennwalt Sharples P-3400",
+    "source": "Shop archive"
+  },
+  "pennwalt-as26": {
+    "src": "/images/shop/pennwalt-as26.webp",
+    "width": 600,
+    "height": 800,
+    "alt": "Sharples Pennwalt AS-26 with green overhead drive and upright stainless tubular bowl housing",
+    "caption": "Sharples Pennwalt AS-26",
+    "source": "Inventory reference",
+    "reference": "Perry Videx"
+  },
+  "baker-perkins-pusher": {
+    "src": "/images/shop/baker-perkins-pusher.webp",
+    "width": 537,
+    "height": 395,
+    "alt": "Baker Perkins pusher in a process line with feed piping at left and hydraulic drive at right",
+    "caption": "Baker Perkins 18-inch pusher",
+    "source": "Inventory reference",
+    "reference": "Perry Videx"
+  },
+  "elgin-1967-hd": {
+    "src": "/images/shop/elgin-1967-hd.webp",
+    "width": 560,
+    "height": 315,
+    "alt": "Elgin decanter with its cover raised, horizontal bowl exposed and a blue and yellow frame",
+    "caption": "Elgin 1967 HD Slimline",
+    "source": "Inventory reference",
+    "reference": "Machinio"
+  },
+  "pieralisi-m3": {
+    "src": "/images/shop/pieralisi-m3.webp",
+    "width": 560,
+    "height": 416,
+    "alt": "Pieralisi M3 decanter with blue drive covers, grey frame and red manufacturer strip across the casing",
+    "caption": "Pieralisi M3",
+    "source": "Inventory reference",
+    "reference": "Machinio"
+  },
+  "centrasep-cs2006": {
+    "src": "/images/shop/centrasep-cs2006.webp",
+    "width": 322,
+    "height": 420,
+    "alt": "CentraSep vertical solid bowl centrifuge with stainless housing and yellow guard on a black support frame",
+    "caption": "CentraSep CS-2006",
+    "source": "Inventory reference",
+    "reference": "Machinio"
+  },
+  "dmi-1860": {
+    "src": "/images/shop/dmi-1860.webp",
+    "width": 533,
+    "height": 440,
+    "alt": "White Decanter Machine Inc. solid bowl decanter with bolted cover and exposed end coupling",
+    "caption": "Decanter Machine 1860-460-75",
+    "source": "Inventory reference",
+    "reference": "Aaron Equipment"
+  },
+  "dmi-fls-1860": {
+    "src": "/images/shop/dmi-fls-1860.webp",
+    "width": 506,
+    "height": 337,
+    "alt": "Drive end and guard on a Decanter Machine Inc. 1860 solid bowl unit listed under FLSmidth",
+    "caption": "DMI 1860 · Legacy solid bowl",
+    "source": "Inventory reference",
+    "reference": "Aaron Equipment"
+  },
+  "cmi-ebr-base": {
+    "src": "/images/shop/cmi-ebr-base.webp",
+    "width": 1480,
+    "height": 850,
+    "alt": "Exposed CMI EBR 42B base, lower housing and outlet in an equipment yard",
+    "caption": "CMI EBR 42B base",
+    "source": "Shop archive"
+  },
+  "bp-littleford-pusher": {
+    "src": "/images/shop/bp-littleford-pusher.webp",
+    "width": 443,
+    "height": 477,
+    "alt": "B&P Littleford pusher centrifuge with the circular front opening and feed piping exposed",
+    "caption": "Continuous pusher · B&P Littleford",
+    "source": "OEM reference",
+    "reference": "B&P Littleford",
+    "sourceUrl": "https://www.bplittleford.com/pusher-centrifuge.html"
+  },
+  "bma-e-series": {
+    "src": "/images/shop/bma-e-series.webp",
+    "width": 1140,
+    "height": 560,
+    "alt": "Row of BMA batch centrifugals with blue drive covers and white supports on a sugar production line",
+    "caption": "BMA E series · Batch centrifugals",
+    "source": "OEM reference",
+    "reference": "BMA",
+    "sourceUrl": "https://www.bma-worldwide.com/centrifugation/batch-centrifugals.html"
+  },
+  "cmi-hvc": {
+    "src": "/images/shop/cmi-hvc.webp",
+    "width": 194,
+    "height": 188,
+    "alt": "Elgin CMI horizontal vibratory centrifuge with a white housing and side supports",
+    "caption": "CMI HVC · Horizontal vibratory centrifuge",
+    "source": "OEM reference",
+    "reference": "Elgin Separation Solutions",
+    "sourceUrl": "https://elginseparationsolutions.com/wp-content/uploads/2023/08/ESS-CMI-Product-Sheet-2018.pdf#page=1"
+  },
+  "centurion-pro-prp": {
+    "src": "/images/shop/centurion-pro-prp.webp",
+    "width": 1022,
+    "height": 1300,
+    "alt": "Centurion Scientific Pro PRP centrifuge with raised lid and digital panel",
+    "caption": "Centurion Scientific · Pro PRP",
+    "source": "OEM reference",
+    "reference": "Centurion Scientific",
+    "sourceUrl": "https://centurionscientificglobal.com/proprp-centrifuge/"
+  },
+  "drucker-horizon-6-flex": {
+    "src": "/images/shop/drucker-horizon-6-flex.webp",
+    "width": 950,
+    "height": 950,
+    "alt": "Drucker Diagnostics HORIZON 6 Flex centrifuge with the lid open and controls facing forward",
+    "caption": "Drucker HORIZON 6 Flex",
+    "source": "OEM reference",
+    "reference": "Drucker Diagnostics",
+    "sourceUrl": "https://druckerdiagnostics.com/product/horizon-6-flex/"
+  },
+  "fls-hfc1300": {
+    "src": "/images/shop/fls-hfc1300.webp",
+    "width": 966,
+    "height": 720,
+    "alt": "FLS HFC 1300 fine coal centrifuge with blue end cover and orange motor on a workshop floor",
+    "caption": "FLS HFC 1300 · Fine coal centrifuge",
+    "source": "OEM reference",
+    "reference": "FLS",
+    "sourceUrl": "https://prod.flsmidth.com/globalassets/frontify/2025/1/hfc1300_finecoalcentrifuge_serviceexchange_datasheet_en.pdf#page=2"
+  },
+  "fls-vm-basket": {
+    "src": "/images/shop/fls-vm-basket.webp",
+    "width": 961,
+    "height": 1089,
+    "alt": "View into an open FLS VM centrifuge basket with a technician on the service platform",
+    "caption": "FLS VM series · Basket interior",
+    "source": "OEM reference",
+    "reference": "FLS",
+    "sourceUrl": "https://prod.flsmidth.com/globalassets/frontify/2025/1/vm1500_vm1650_safetyplatform_centrifuges_datasheet_en.pdf#page=2"
+  },
+  "fives-zuka": {
+    "src": "/images/shop/fives-zuka.webp",
+    "width": 680,
+    "height": 383,
+    "alt": "Fives Cail and Fletcher ZUKA centrifugals installed side by side in a sugar factory",
+    "caption": "Cail & Fletcher ZUKA · Batch centrifugals",
+    "source": "OEM reference",
+    "reference": "Fives",
+    "sourceUrl": "https://www.fivesgroup.com/sugar/equipment-for-sugar-production/centrifugation"
+  },
+  "frautech-cream-separator": {
+    "src": "/images/shop/frautech-cream-separator.webp",
+    "width": 516,
+    "height": 557,
+    "alt": "Frautech dairy separator with a conical bowl cover, stainless base and enclosed drive",
+    "caption": "Frautech · Cream separator",
+    "source": "OEM reference",
+    "reference": "Frautech Separators",
+    "sourceUrl": "https://frautechseparators.com/dairy-separators/"
+  },
+  "gn-gnlw363": {
+    "src": "/images/shop/gn-gnlw363.webp",
+    "width": 742,
+    "height": 430,
+    "alt": "GN Solids Control horizontal decanter with red drive guards on a green frame",
+    "caption": "GN GNLW series · Drilling fluid decanter",
+    "source": "OEM reference",
+    "reference": "GN Solids Control",
+    "sourceUrl": "https://www.gnsolidscontrol.com/drilling/lgs-and-hgs-centrifuge/"
+  },
+  "gn-gnsd225": {
+    "src": "/images/shop/gn-gnsd225.webp",
+    "width": 800,
+    "height": 600,
+    "alt": "Two GN GNSD225 disc stack separators with stainless steel hoods and green bases",
+    "caption": "GN Separation GNSD225 · Disc stack",
+    "source": "OEM reference",
+    "reference": "GN Separation",
+    "sourceUrl": "https://www.gnseparation.com/news/3-phase-disc-stack-separator-for-overseas-vegetable-oil-separation"
+  },
+  "globe-gcm-mini": {
+    "src": "/images/shop/globe-gcm-mini.webp",
+    "width": 720,
+    "height": 720,
+    "alt": "Globe Scientific GCM mini centrifuge with blue lid raised above the eight-place rotor",
+    "caption": "Globe Scientific GCM-B · Mini centrifuge",
+    "source": "OEM reference",
+    "reference": "Globe Scientific",
+    "sourceUrl": "https://globescientific.com/products/centrifuge-mini-8-place-240v-50hz-blue-lid-7000rpm-fixed-speed-eu-plug"
+  },
+  "haus-dde-decanters": {
+    "src": "/images/shop/haus-dde-decanters.webp",
+    "width": 1440,
+    "height": 1080,
+    "alt": "HAUS DDE decanters installed alongside a grated walkway at a sludge dewatering plant",
+    "caption": "HAUS DDE series · Sludge dewatering",
+    "source": "OEM reference",
+    "reference": "HAUS Centrifuge Technologies",
+    "sourceUrl": "https://hausworld.com/blog-35-HAUS-DECANTERS-ARE-AT-PETRONAS-IN-JOHOR-MALAYSIA.html"
+  },
+  "haus-maxcream-30t": {
+    "src": "/images/shop/haus-maxcream-30t.webp",
+    "width": 1024,
+    "height": 768,
+    "alt": "HAUS MAXCREAM separator with stainless hood on display at a dairy trade fair",
+    "caption": "HAUS MAXCREAM 30T · Dairy separator",
+    "source": "OEM reference",
+    "reference": "HAUS Centrifuge Technologies",
+    "sourceUrl": "https://www.hausworld.com/blog-44-HAUS-ATTENDS-DAIRY--MEAT-INDUSTRY-2019-FAIR.html"
+  },
+  "hermle-z206a": {
+    "src": "/images/shop/hermle-z206a.webp",
+    "width": 700,
+    "height": 700,
+    "alt": "Hermle Z 206 A with closed lid and sloped front control panel",
+    "caption": "Hermle Z 206 A · Benchtop centrifuge",
+    "source": "OEM reference",
+    "reference": "Hermle Labortechnik",
+    "sourceUrl": "https://www.hermle-labortechnik.de/en/z-206-a/"
+  },
+  "hettich-rotofix-32a": {
+    "src": "/images/shop/hettich-rotofix-32a.webp",
+    "width": 427,
+    "height": 600,
+    "alt": "Blue Hettich ROTOFIX 32 A benchtop centrifuge with its lid raised",
+    "caption": "Hettich ROTOFIX 32 A",
+    "source": "OEM reference",
+    "reference": "Hettich",
+    "sourceUrl": "https://www.hettichlab.com/products/centrifuges/benchtop-centrifuges/rotofix-32-a/"
+  },
+  "hiller-decapress-dp45": {
+    "src": "/images/shop/hiller-decapress-dp45.webp",
+    "width": 745,
+    "height": 560,
+    "alt": "Hiller DecaPress DP45 decanter installed on a grated platform with pipework above",
+    "caption": "Hiller DecaPress DP45 · Installed decanter",
+    "source": "OEM reference",
+    "reference": "Hiller",
+    "sourceUrl": "https://www.hillerzentri.de/en/news/cranswick-poultry/"
+  },
+  "himac-ultracentrifuge": {
+    "src": "/images/shop/himac-ultracentrifuge.webp",
+    "width": 700,
+    "height": 373,
+    "alt": "Floor-standing himac ultracentrifuge with controls beside the top loading chamber",
+    "caption": "himac · Floor ultracentrifuge",
+    "source": "OEM reference",
+    "reference": "Eppendorf · himac",
+    "sourceUrl": "https://www.eppendorf.com/en/your-centrifuge-solution/himac-product-line/"
+  },
+  "ifs-mab102-skid": {
+    "src": "/images/shop/ifs-mab102-skid.webp",
+    "width": 234,
+    "height": 360,
+    "alt": "Industrial Fluid Systems MAB 102 micro skid with separator, control cabinet and beacon",
+    "caption": "IFS · MAB 102 oil purification skid",
+    "source": "OEM reference",
+    "reference": "Industrial Fluid Systems",
+    "sourceUrl": "https://www.industrialfluidsystems.com/turbine-oil-systems-oil-purification-oil-recycling-systems.php"
+  },
+  "kubota-centrimaster": {
+    "src": "/images/shop/kubota-centrimaster.webp",
+    "width": 1239,
+    "height": 585,
+    "alt": "Kubota sludge dewatering centrifuge with polished cylindrical housing and end drive",
+    "caption": "Kubota · Cylindrical bowl dewatering centrifuge",
+    "source": "OEM reference",
+    "reference": "Kubota",
+    "sourceUrl": "https://www.kubota.co.jp/amenity/japanese/shared/img/products/pdf/cat_0028.pdf#page=1"
+  },
+  "labstac-cen16-15": {
+    "src": "/images/shop/labstac-cen16-15.webp",
+    "width": 250,
+    "height": 250,
+    "alt": "Labstac CEN16-15 tabletop centrifuge with a closed lid and digital display",
+    "caption": "Labstac CEN16-15 · Tabletop centrifuge",
+    "source": "OEM reference",
+    "reference": "Labstac",
+    "sourceUrl": "https://labstac.com/Tabletop-Centrifuge/p/CEN16-15"
+  },
+  "mitsubishi-dz": {
+    "src": "/images/shop/mitsubishi-dz.webp",
+    "width": 300,
+    "height": 200,
+    "alt": "Mitsubishi Kakoki DZ vane decanter with stainless horizontal housing and drive on a common base",
+    "caption": "Mitsubishi Kakoki DZ · Vane decanter",
+    "source": "OEM reference",
+    "reference": "Mitsubishi Kakoki",
+    "sourceUrl": "https://www.kakoki.co.jp/en/products/list/m-021.html"
+  },
+  "ohaus-frontier-5306": {
+    "src": "/images/shop/ohaus-frontier-5306.webp",
+    "width": 720,
+    "height": 720,
+    "alt": "OHAUS Frontier 5000 Series Mini centrifuge with transparent dome and red rotor",
+    "caption": "OHAUS Frontier 5306 · Mini centrifuge",
+    "source": "OEM reference",
+    "reference": "OHAUS",
+    "sourceUrl": "https://ohaus.com/us/en/centrifuges/mini-centrifuges/c/frontier-5000-series-mini"
+  },
+  "pieralisi-bravo": {
+    "src": "/images/shop/pieralisi-bravo.webp",
+    "width": 798,
+    "height": 846,
+    "alt": "Pieralisi BRAVO olive oil separator with a blue motor and two outlets on the bowl cover",
+    "caption": "Pieralisi BRAVO · Vertical oil separator",
+    "source": "OEM reference",
+    "reference": "Pieralisi",
+    "sourceUrl": "https://www.pieralisi.com/media/959/d-1/t-file/Pieralisi-Separation-olive-oil.pdf#page=8"
+  },
+  "polat-olive-decanter": {
+    "src": "/images/shop/polat-olive-decanter.webp",
+    "width": 1500,
+    "height": 989,
+    "alt": "Polat Makina horizontal decanter and feed equipment installed in an olive mill",
+    "caption": "Polat Makina · Olive paste decanter",
+    "source": "OEM reference",
+    "reference": "Polat Makina",
+    "sourceUrl": "https://oliveoil.polatmakina.com/en/continuous-lines/boutique-systems/products-sections/decanters/"
+  },
+  "polat-oil-separator": {
+    "src": "/images/shop/polat-oil-separator.webp",
+    "width": 600,
+    "height": 1300,
+    "alt": "Polat vertical olive oil separator with a stainless bowl cover and overhead control enclosure",
+    "caption": "Polat Makina · Vertical oil separator",
+    "source": "OEM reference",
+    "reference": "Polat Makina",
+    "sourceUrl": "https://oliveoil.polatmakina.com/en/engineering-insights/reference-projects/flawless-clarity-and-impeccable-presentation-near-zero-sediment-in-premium-olive-oil-with-high-speed-separator-technology/"
+  },
+  "seital-se75x": {
+    "src": "/images/shop/seital-se75x.webp",
+    "width": 1029,
+    "height": 1080,
+    "alt": "Seital SE75X disc separator with stainless bowl cover on a raised base",
+    "caption": "Seital SE75X · Dairy separator",
+    "source": "OEM reference",
+    "reference": "ITT Flow Technologies · Seital",
+    "sourceUrl": "https://www.ittflowtechnologies.com/seital/products/self-cleaning-separators/"
+  },
+  "sweco-cd600": {
+    "src": "/images/shop/sweco-cd600.webp",
+    "width": 500,
+    "height": 230,
+    "alt": "SWECO CD600 decanter with stainless housing and drive on an orange base",
+    "caption": "SWECO CD600 · Decanter centrifuge",
+    "source": "OEM reference",
+    "reference": "SWECO",
+    "sourceUrl": "https://sweco.com/separation/sifter-decanter-centrifuge.php"
+  },
+  "sigma-1-14": {
+    "src": "/images/shop/sigma-1-14.webp",
+    "width": 1280,
+    "height": 854,
+    "alt": "Sigma 1-14 laboratory microcentrifuge with open lid and blue keypad",
+    "caption": "Sigma 1-14 · Microcentrifuge",
+    "source": "OEM reference",
+    "reference": "Sigma Laborzentrifugen",
+    "sourceUrl": "https://www.sigma-zentrifugen.de/en/products/centrifuges/details/sigma-1-14"
+  },
+  "silver-weibull-batch": {
+    "src": "/images/shop/silver-weibull-batch.webp",
+    "width": 514,
+    "height": 900,
+    "alt": "Silver Weibull batch sugar centrifugal with overhead drive and blue vertical supports",
+    "caption": "Silver Weibull · Batch centrifugal",
+    "source": "OEM reference",
+    "reference": "Silver Weibull",
+    "sourceUrl": "https://www.silver-weibull.se/wp-content/uploads/2024/06/SW-ENG_web-2019-12-03-batch.pdf#page=1"
+  },
+  "sorvall-lynx": {
+    "src": "/images/shop/sorvall-lynx.webp",
+    "width": 709,
+    "height": 912,
+    "alt": "Sorvall LYNX floor centrifuge with an elevated touchscreen and front ventilation slots",
+    "caption": "Thermo Scientific Sorvall LYNX",
+    "source": "OEM reference",
+    "reference": "Thermo Fisher Scientific",
+    "sourceUrl": "https://documents.thermofisher.com/TFS-Assets/LED/manuals/50136519-h-Thermo%20Scientific%20Sorvall%20LYNX-en.pdf#page=1"
+  },
+  "thermo-general-purpose": {
+    "src": "/images/shop/thermo-general-purpose.webp",
+    "width": 644,
+    "height": 618,
+    "alt": "Thermo Scientific benchtop centrifuge with an open lid, loaded rotor and front touchscreen",
+    "caption": "Thermo Scientific · General purpose centrifuge",
+    "source": "OEM reference",
+    "reference": "Thermo Fisher Scientific",
+    "sourceUrl": "https://documents.thermofisher.com/TFS-Assets/LPD/brochures/6461r4_ThermoFisher_GP-Pro-eBro_Multi-Mega.pdf#page=2"
+  },
+  "trucent-dx": {
+    "src": "/images/shop/trucent-dx.webp",
+    "width": 817,
+    "height": 801,
+    "alt": "Trucent DX disc stack separation system with yellow bowl housing, skid and piping",
+    "caption": "Trucent CentraSep DX · Disc stack system",
+    "source": "OEM reference",
+    "reference": "Trucent",
+    "sourceUrl": "https://www.trucent.com/wp-content/uploads/2020/10/CentraSep-DX-Series.pdf#page=1"
+  },
+  "kubota-s500-series": {
+    "src": "/images/shop/kubota-s500-series.webp",
+    "width": 1134,
+    "height": 756,
+    "alt": "Kubota S500 series tabletop and floor centrifuges shown side by side",
+    "caption": "Kubota S500 series · Tabletop and floor models",
+    "source": "OEM reference",
+    "reference": "KUBOTA · Laboratory centrifuges",
+    "sourceUrl": "https://www.kubotacorp.co.jp/pdf/s500.pdf#page=1"
+  },
+  "lemitec-lab-decanter": {
+    "src": "/images/shop/lemitec-lab-decanter.webp",
+    "width": 600,
+    "height": 395,
+    "alt": "Lemitec continuous laboratory decanter on a test bench with a control cabinet and technician",
+    "caption": "Lemitec · Laboratory decanter in Berlin",
+    "source": "OEM reference",
+    "reference": "Lemitec",
+    "sourceUrl": "https://lemitec.com/en/services"
+  },
+  "nuaire-nuwind": {
+    "src": "/images/shop/nuaire-nuwind.webp",
+    "width": 360,
+    "height": 150,
+    "alt": "NuAire NUWIND centrifuge with a vented left panel and blue control column beside the lid",
+    "caption": "NuAire NUWIND · Benchtop centrifuge",
+    "source": "OEM reference",
+    "reference": "NuAire",
+    "sourceUrl": "https://www.nuaire.com/wp-content/uploads/2026/03/nuwind-nu-c200-nu-c200-e-nu-c300-nu-c300-e-centrifuge-service-manual-.pdf#page=1"
+  },
+  "fls-vm-exterior": {
+    "src": "/images/shop/fls-vm-exterior.webp",
+    "width": 1500,
+    "height": 767,
+    "alt": "Exterior of an FLS VM coarse coal centrifuge with white housing, orange vibration motor and yellow drive guard",
+    "caption": "FLS VM series · Vibrating basket centrifuge",
+    "source": "OEM reference",
+    "reference": "FLS",
+    "sourceUrl": "https://prod.flsmidth.com/globalassets/frontify/2025/1/vm-series_coarsecoalcentrifuges_serviceexchange_datasheet_en.pdf#page=1"
+  }
+}

@@ -1,0 +1,540 @@
+/* The photo fills the left column. On narrow screens it travels with its button. */
+.repairs {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  padding-left: 49%;
+}
+.repairs li {
+  min-width: 0;
+}
+.selectPart {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  text-align: left;
+  gap: clamp(0.7rem, 1.4vw, 1.35rem);
+  padding: clamp(0.85rem, 1.5vw, 1.3rem);
+  cursor: pointer;
+  border: 1px solid #d1dfe6;
+  border-radius: var(--radius-card);
+  color: var(--color-navy);
+  background: white;
+  transition:
+    background-color 0.18s,
+    border-color 0.18s;
+}
+.selectPart strong,
+.capabilities h3,
+.group h3,
+.directory h3,
+.service h3 {
+  display: block;
+  font: 700 clamp(1.15rem, 1.55vw, 1.4rem)/1.2 var(--font-heading);
+  color: #0a283b;
+  letter-spacing: -0.026em;
+  text-wrap: pretty;
+}
+.selectPart span span,
+.capabilities p,
+.stepText p,
+.service p {
+  display: block;
+  font-size: clamp(0.93rem, 1.1vw, 1rem);
+  line-height: 1.55;
+  color: #405965;
+  margin-top: 0.36rem;
+  text-wrap: pretty;
+}
+.selectPart > svg:last-child {
+  color: var(--color-blue);
+  transition: transform 0.18s;
+}
+.selectPart:hover,
+.selectPart:focus-visible {
+  background: #f1faff;
+  border-color: var(--color-blue-mid);
+}
+.selectPart[aria-pressed='true'] {
+  background: #073049;
+  border-color: #073049;
+  box-shadow: inset 4px 0 var(--color-blue-bright);
+  color: white;
+  --cw-detail: #54d9ff;
+}
+.selectPart[aria-pressed='true'] strong {
+  color: white;
+}
+.selectPart[aria-pressed='true'] span span,
+.stepText p {
+  color: #d3e3ee;
+}
+.selectPart[aria-pressed='true'] > svg:last-child {
+  color: #5ddbff;
+  transform: rotate(180deg);
+}
+.repairPhoto {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 47%;
+  border-radius: var(--radius-card);
+  background: #102e3d;
+  animation: revealPhoto 0.24s ease-out;
+}
+@keyframes revealPhoto {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.repairPhoto figure,
+.repairPhoto figure > button {
+  height: 100%;
+  width: 100%;
+  aspect-ratio: auto;
+}
+.repairPhoto figure > button > span {
+  z-index: 2;
+  bottom: 1.2rem;
+  right: 1.1rem;
+}
+.repairPhoto figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  margin: 0;
+  padding: 5rem 4.3rem 1.5rem 1.5rem;
+  color: white;
+  font: 600 clamp(1.1rem, 1.7vw, 1.45rem)/1.25 var(--font-heading);
+  letter-spacing: -0.015em;
+  pointer-events: none;
+  border-radius: inherit;
+  border-bottom-left-radius: var(--radius-card);
+  border-bottom-right-radius: var(--radius-card);
+  background: linear-gradient(transparent, rgba(3, 19, 31, 0.93));
+}
+.counter {
+  position: absolute;
+  top: 1.15rem;
+  left: 1.15rem;
+  padding: 0.4rem 0.65rem;
+  background: #041e30e6;
+  color: white;
+  font:
+    600 0.8rem/1.3 ui-monospace,
+    monospace;
+  letter-spacing: 0.08em;
+  border-radius: var(--radius-button);
+  pointer-events: none;
+}
+.capabilities,
+.services,
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+}
+.capabilities li,
+.group,
+.directory,
+.service {
+  min-width: 0;
+  border: 1px solid #d3e0e8;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  background: white;
+  padding: clamp(1.2rem, 2vw, 1.75rem);
+}
+.capabilities li,
+.service {
+  flex: 1 1 calc(33.333% - 1rem);
+}
+.capabilities[data-count='4'] li {
+  flex-basis: calc(50% - 1rem);
+}
+.capabilities li {
+  display: grid;
+  gap: 0 1rem;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  background: linear-gradient(115deg, #f6fbff, white 75%);
+}
+.symbol {
+  grid-row: span 2;
+  color: var(--color-navy);
+}
+.capabilities h3 {
+  font-size: 1.2rem;
+}
+.capabilities p {
+  grid-column: 2;
+}
+/* Each process is an ordered, single surface with a fine drafting grid. */
+.process {
+  --cw-detail: #52d6ff;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: linear-gradient(114deg, #09364e, #071e31 76%);
+  color: white;
+}
+.process[data-count='4'] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 1.1rem 1.5rem;
+  padding: clamp(1.45rem, 2.55vw, 2.15rem);
+  box-shadow:
+    1px 0 #ffffff30,
+    0 1px #ffffff30;
+}
+.step::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(#7cdaff1c 1px, transparent 1px),
+    linear-gradient(90deg, #7cdaff1c 1px, transparent 1px);
+  background-size: 17px 17px;
+  mask-image: radial-gradient(ellipse 155px 125px at 45px 40px, black, transparent);
+}
+.drawing {
+  position: relative;
+}
+.number {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font:
+    500 1rem/1 ui-monospace,
+    monospace;
+  letter-spacing: 0.08em;
+  color: #7bdeff;
+}
+.number::before {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, #7ddfff99, #7ddfff28);
+}
+.stepText {
+  grid-column: 1/-1;
+}
+.stepText h3 {
+  color: white;
+  font-size: clamp(1.35rem, 1.8vw, 1.6rem);
+  letter-spacing: -0.025em;
+}
+.stepText p {
+  max-width: 43ch;
+}
+/* Related content and OEM finder */
+.related {
+  display: grid;
+  gap: 1.15rem;
+}
+.group {
+  flex: 1 1 16rem;
+}
+.group h3,
+.directory h3 {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+.group h3 {
+  margin-bottom: 0.9rem;
+}
+.group h3 svg {
+  color: var(--color-navy);
+  flex-shrink: 0;
+}
+.group li {
+  border-top: 1px solid #dfe7ed;
+}
+.group a,
+.directory a {
+  color: var(--color-blue);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 46px;
+  padding-block: 0.6rem;
+  line-height: 1.4;
+  font-weight: 550;
+  font-size: 0.975rem;
+  overflow-wrap: anywhere;
+}
+:is(.group, .directory) a span {
+  transition: transform 0.2s;
+  line-height: 1;
+  font-size: 1.15rem;
+}
+:is(.group, .directory) a:hover,
+:is(.group, .directory) a:focus-visible {
+  color: var(--color-navy);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+:is(.group, .directory) a:is(:hover, :focus-visible) span {
+  transform: translateX(3px);
+}
+.directoryHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.1rem;
+}
+.directoryHead h3 span {
+  padding: 0.28rem 0.55rem;
+  background: #e4f5fd;
+  font: 600 0.86rem/1.15 var(--font-body);
+  letter-spacing: normal;
+  color: var(--color-navy);
+  border-radius: var(--radius-pill);
+}
+.directoryHead label {
+  position: relative;
+  width: min(100%, 19rem);
+}
+.directoryHead input {
+  width: 100%;
+  font-size: 1rem;
+  border: 1px solid #aac1cf;
+  border-radius: var(--radius-button);
+  padding: 0.6rem 0.75rem 0.6rem 2.5rem;
+  background: #f9fcfe;
+}
+.directoryHead svg {
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-blue);
+}
+.directory ul,
+.group:only-child ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 1.65rem;
+}
+.group:only-child ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+.directory li {
+  border-top: 1px solid #dfe7ed;
+}
+.directory a {
+  color: #14364a;
+  height: 100%;
+}
+.directory a span {
+  color: var(--color-blue);
+  font-size: 1rem;
+}
+.directory summary,
+.directory button {
+  color: var(--color-blue);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+.directory summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin-top: 0.65rem;
+  background: #eff8fd;
+  min-height: 44px;
+  border-radius: var(--radius-button);
+}
+.directory summary:hover {
+  background: #e0f2fb;
+  color: var(--color-navy);
+}
+.directory summary::-webkit-details-marker,
+.directory details:not([open]) summary span:nth-child(2),
+.directory details[open] summary span:first-child {
+  display: none;
+}
+.directory details[open] summary svg {
+  transform: rotate(180deg);
+}
+.directory details[open] summary {
+  margin-bottom: 0.75rem;
+}
+/* Service links */
+.service {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  transition:
+    transform 0.2s ease-out,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.serviceMedia {
+  position: relative;
+  aspect-ratio: 2.05;
+  overflow: hidden;
+  border-radius: 5px 5px 0 0;
+  background: var(--color-steel-100);
+}
+.serviceMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease-out;
+}
+.serviceBody {
+  position: relative;
+  padding: 1.45rem;
+}
+.serviceBody h3 {
+  padding-right: 1.1rem;
+}
+.serviceBody p {
+  margin-top: 0.65rem;
+}
+.serviceArrow {
+  position: absolute;
+  top: 0;
+  right: 1.1rem;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 50%;
+  background: var(--color-blue);
+  color: white;
+  border: 3px solid white;
+  transition: background-color 0.2s;
+}
+.service:is(:hover, :focus-visible) {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-blue);
+}
+.service:is(:hover, :focus-visible) img {
+  transform: scale(1.045);
+}
+.service:is(:hover, :focus-visible) h3 {
+  color: var(--color-blue);
+}
+.service:is(:hover, :focus-visible) .serviceArrow {
+  background: var(--color-navy);
+}
+@media (max-width: 960px) {
+  .capabilities li,
+  .service {
+    flex-basis: calc(50% - 1rem);
+  }
+  .process {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .directory ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 799px) {
+  .repairs {
+    padding: 0;
+  }
+  .repairs li {
+    scroll-margin-top: calc(var(--cw-header-height) + 0.6rem);
+  }
+  .selectPart {
+    height: auto;
+  }
+  .selectPart[aria-pressed='true'] > svg:last-child {
+    transform: rotate(90deg);
+  }
+  .repairPhoto {
+    position: relative;
+    width: 100%;
+    margin-top: 0.45rem;
+    aspect-ratio: 16/10;
+  }
+  .repairPhoto figure {
+    position: absolute;
+    inset: 0;
+  }
+  .repairPhoto figcaption {
+    padding: 4rem 4rem 1.2rem 1.15rem;
+  }
+  .directory ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .capabilities,
+  .groups,
+  .services {
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .capabilities li,
+  .service,
+  .group {
+    flex-basis: auto;
+  }
+  .selectPart > svg:first-child {
+    width: 32px;
+  }
+  .selectPart > svg:last-child {
+    width: 15px;
+  }
+  .selectPart {
+    padding: 0.88rem 0.75rem;
+    gap: 0.62rem;
+  }
+  .process,
+  .process[data-count='4'] {
+    grid-template-columns: 1fr;
+  }
+  .step {
+    display: flex;
+    gap: 1rem;
+    padding: 1.3rem 1.15rem;
+  }
+  .stepText {
+    flex: 1;
+  }
+  .drawing svg {
+    width: 37px;
+    height: 37px;
+  }
+  .number {
+    position: absolute;
+    top: 1.55rem;
+    right: 1.15rem;
+    font-size: 0.85rem;
+  }
+  .stepText h3 {
+    padding-right: 2.1rem;
+  }
+  .directoryHead label {
+    width: 100%;
+  }
+}
+@media (max-width: 530px) {
+  .directory ul {
+    grid-template-columns: 1fr;
+  }
+}

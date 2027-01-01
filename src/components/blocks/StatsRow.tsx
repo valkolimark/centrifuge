@@ -11,7 +11,7 @@ export function StatsRow({ stats }: { stats: Stat[] }) {
       {stats.map((s, i) => (
         <div
           key={s.label}
-          className="reveal rounded-card bg-white p-5 text-center"
+          className="cw-stat reveal rounded-card bg-white p-5 text-center"
           style={{ ['--reveal-index' as string]: i }}
         >
           <dt className="sr-only">{s.label}</dt>

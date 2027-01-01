@@ -38,6 +38,17 @@ export interface Pair {
 }
 
 export const pairs: Pair[] = [
+  { name: 'repair step copy on process panel', fg: '#d3e3ee', bg: '#09364e', level: 'normal' },
+  { name: 'process numbers on navy', fg: '#7bdeff', bg: '#09364e', level: 'normal' },
+  { name: 'service card description', fg: '#405965', bg: '#f6fbff', level: 'normal' },
+  { name: 'OEM directory control', fg: palette.blue, bg: '#eff8fd', level: 'normal' },
+  { name: 'footer links', fg: '#c1d5e2', bg: '#061825', level: 'normal' },
+  { name: 'footer facility phone', fg: '#69dbff', bg: '#0c2638', level: 'normal' },
+  { name: 'newsletter button', fg: '#041b2c', bg: palette.blueBright, level: 'normal' },
+  { name: 'emergency phone on utility bar', fg: '#5fd4ff', bg: '#071925', level: 'normal' },
+  { name: 'office hours on utility bar', fg: '#d1dfe7', bg: '#071925', level: 'normal' },
+  { name: 'header search hint', fg: '#425e6d', bg: '#f3f7f9', level: 'normal' },
+  { name: 'mobile menu overview', fg: '#00658c', bg: '#e8f5fb', level: 'normal' },
   { name: 'body text on white', fg: palette.steel700, bg: palette.white, level: 'normal' },
   { name: 'body text on steel-100', fg: palette.steel700, bg: palette.steel100, level: 'normal' },
   { name: 'heading (navy) on white', fg: palette.navy, bg: palette.white, level: 'normal' },

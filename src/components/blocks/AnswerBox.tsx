@@ -3,7 +3,7 @@
 // The answer text is also fed into the page's FAQPage/Service schema by the page.
 export function AnswerBox({ question, children }: { question: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-card border-l-4 border-blue bg-steel-100 p-5">
+    <div className="cw-answer rounded-card border-l-4 border-blue bg-steel-100 p-5">
       <p className="mb-1 text-sm font-semibold text-navy">{question}</p>
       <p className="text-[1.05rem] leading-relaxed text-steel-700">{children}</p>
     </div>

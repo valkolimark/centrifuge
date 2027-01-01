@@ -13,7 +13,7 @@ declare global {
 }
 
 export type GA4Event =
-  | { event: 'form_submit'; form_type: FormType; page_source?: string }
+  | { event: 'form_submit'; form_type: FormType | 'newsletter'; page_source?: string }
   | { event: 'cw_quote_submit' }
   | { event: 'phone_click'; phone_role: string; phone_number: string }
   | { event: 'email_click'; email: string }
