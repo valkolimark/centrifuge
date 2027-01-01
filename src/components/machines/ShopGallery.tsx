@@ -22,6 +22,7 @@ export function PhotoHero({ about = false }: { about?: boolean }) {
         className="-z-20 object-cover"
         sizes="100vw"
         priority
+        fetchPriority="high"
       />
       <div className="container-cw relative py-16 md:py-24 xl:py-32">
         <div className="cw-kicker">

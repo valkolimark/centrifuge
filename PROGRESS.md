@@ -295,3 +295,9 @@ Nine static pages in `public/lp/` (see CHANGELOG 2026-12-28).
 - The CMS supplies different text for several case studies. The template now handles four unfinished summaries and two partial site suffixes. Test the public pages with scripts/review-pages.py after each deployment. Draft disclosures stay visible. Move outstanding editorial prompts to comments.
 - Generate the first poses with `node scripts/render-decanter.mjs` after a geometry or framing change. The server sends only the initial model for a page. The live viewer still uses its full mesh. Reserve the scroll distance during loading to prevent the following section from moving.
 - First production Lighthouse sample covered nine mobile and desktop runs. SEO and accessibility were 100 throughout. Best Practices was 77 due to Google Ads test_cookie and its browser warning. Advertising measurement remains enabled.
+
+## Stock photo and availability follow-up
+
+- The extended live Lighthouse sample flagged the green availability copy at 4.14 to 1. The revised color reads at 5.88 to 1 against white and has a dedicated normal-text contrast check.
+- The main gallery photo has priority over the thumbnail rail. The compact inventory hero and verified P3400 lead photo include native-resolution AVIF sources with the original WebP fallback. Run `node scripts/stock-previews.mjs` when replacing either source. An updated CMS gallery continues to take precedence.
+- The second live release passed the full 200-page metadata crawl. All 81 OEM guides had contextual links. Recheck the listing and inventory on both phone and desktop after promotion.

@@ -24,7 +24,14 @@ export function Hero({
   title: ReactNode
   subtitle?: ReactNode
   actions?: ReactNode
-  image?: { src: string; alt: string; width: number; height: number; priority?: boolean; optimizedFile?: boolean }
+  image?: {
+    src: string
+    alt: string
+    width: number
+    height: number
+    priority?: boolean
+    inlineAvif?: string
+  }
   /** Optional media (e.g. a video) rendered in a right column, top-aligned. */
   media?: ReactNode
 }) {
@@ -43,21 +50,25 @@ export function Hero({
     >
       {image ? (
         <div className="absolute inset-0">
-          <Image
-            src={image.src}
-            alt={image.alt}
-            unoptimized={image.optimizedFile}
-            fill
-            // The hero image is the above-the-fold LCP on every page → always high
-            // priority (adds preload + fetchpriority=high).
-            priority={image.priority ?? true}
-            fetchPriority="high"
-            // The hero image sits at 40% opacity behind a dark overlay, so a low
-            // quality is invisible but meaningfully lighter for LCP.
-            quality={45}
-            sizes="100vw"
-            className="object-cover opacity-40"
-          />
+          <picture>
+            {image.inlineAvif && <source type="image/avif" srcSet={image.inlineAvif} />}
+            <Image
+              src={image.src}
+              alt={image.alt}
+              unoptimized={!!image.inlineAvif}
+              fill
+              // Avoid downloading the fallback as well as the selected picture source.
+              priority={!image.inlineAvif && (image.priority ?? true)}
+              loading={image.inlineAvif ? 'eager' : undefined}
+              decoding={image.inlineAvif ? 'sync' : 'async'}
+              fetchPriority="high"
+              // The hero image sits at 40% opacity behind a dark overlay, so a low
+              // quality is invisible but meaningfully lighter for LCP.
+              quality={45}
+              sizes="100vw"
+              className="object-cover opacity-40"
+            />
+          </picture>
           <div
             className={cn(
               'absolute inset-0',
@@ -69,7 +80,9 @@ export function Hero({
         </div>
       ) : null}
 
-      {!image && variant !== 'emergency' && <Blueprint surface={dark ? "panel" : "light"} />}
+      {!image && variant !== 'emergency' && (
+        <Blueprint surface={dark ? 'panel' : 'light'} />
+      )}
       <div
         className={cn(
           'container-cw relative',
